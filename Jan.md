@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Tulip Creative Computer - a portable Python synthesizer for music and graphics | Search code, repositories, users, issues, pull requests... | Navigation Menu | shorepine/tulipcc: The Tulip Creative Computer - a portable Python synthesizer for music and graphics](https://github.com/shorepine/tulipcc)
 * [A free, open source, and extensible speech-to-text application that works completely offline. | Search code, repositories, users, issues, pull requests... | Navigation Menu | cjpais/Handy: A free, open source, and extensible speech-to-text application that works completely offline.](https://github.com/cjpais/Handy)
 * [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | ahujasid/ableton-mcp](https://github.com/ahujasid/ableton-mcp?tab=readme-ov-file)
 * [ |  |  | Voice Composer](https://dioptre.github.io/tidal/)
