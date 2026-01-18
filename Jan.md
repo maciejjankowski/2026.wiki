@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Pocket TTS | Kyutai Pocket TTS | Pocket TTS: a high-quality TTS with voice cloning that runs on CPU](https://kyutai.org/blog/2026-01-13-pocket-tts)
 * [Lock picking robot | Search code, repositories, users, issues, pull requests... | Navigation Menu | etinaude/Lock-Picking-Robot: Lock picking robot](https://github.com/etinaude/Lock-Picking-Robot)
 * [ | Chroma Explorer | Features | Chroma Explorer - Modern ChromaDB Desktop Client](https://www.chroma-explorer.com/)
 * [ |  |  | Show HN: Engineering Schizophrenia: Trusting yourself through Byzantine faults | Hacker News](https://news.ycombinator.com/item?id=46580652)
