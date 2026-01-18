@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Chroma Explorer | Features | Chroma Explorer - Modern ChromaDB Desktop Client](https://www.chroma-explorer.com/)
 * [ |  |  | Show HN: Engineering Schizophrenia: Trusting yourself through Byzantine faults | Hacker News](https://news.ycombinator.com/item?id=46580652)
 * [The Tulip Creative Computer - a portable Python synthesizer for music and graphics | Search code, repositories, users, issues, pull requests... | Navigation Menu | shorepine/tulipcc: The Tulip Creative Computer - a portable Python synthesizer for music and graphics](https://github.com/shorepine/tulipcc)
 * [A free, open source, and extensible speech-to-text application that works completely offline. | Search code, repositories, users, issues, pull requests... | Navigation Menu | cjpais/Handy: A free, open source, and extensible speech-to-text application that works completely offline.](https://github.com/cjpais/Handy)
