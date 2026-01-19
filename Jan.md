@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | I Cut My Docker Image by 99.7% (846MB to 2.5MB). Here Is the Full Breakdown | The Real Problem: Choosing the Wrong Base Image | Hexplain | Write. Discuss. Get Hired By Your Work](https://www.hexplain.space/blog/42ZscpWSpYhH1vIhfMIY)
 * [ | Pocket TTS | Kyutai Pocket TTS | Pocket TTS: a high-quality TTS with voice cloning that runs on CPU](https://kyutai.org/blog/2026-01-13-pocket-tts)
 * [Lock picking robot | Search code, repositories, users, issues, pull requests... | Navigation Menu | etinaude/Lock-Picking-Robot: Lock picking robot](https://github.com/etinaude/Lock-Picking-Robot)
 * [ | Chroma Explorer | Features | Chroma Explorer - Modern ChromaDB Desktop Client](https://www.chroma-explorer.com/)
