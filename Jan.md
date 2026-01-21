@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | The Napoleon Technique: Postponing Things to Increase Productivity | History of the Napoleon technique | The Napoleon Technique: Postponing Things to Increase Productivity – Effectiviology](https://effectiviology.com/napoleon/)
 * [ | Emergent Behavior: When Skills Combine |  | Emergent Behavior: When Skills Combine - Vibe and Scribe](https://vibeandscribe.xyz/posts/2026-01-07-emergent-behavior.html)
 * [ | Sparrow-1: Human-Level Conversational Timing in Real-Time Voice | Timing Is the Hard Part | Sparrow-1: Human-Level Conversational Timing in Real-Time Voice](https://www.tavus.io/post/sparrow-1-human-level-conversational-timing-in-real-time-voice)
 * [Eigent: The Open Source Cowork Desktop to Unlock Your Exceptional Productivity. | Search code, repositories, users, issues, pull requests... | Navigation Menu | eigent-ai/eigent: Eigent: The Open Source Cowork Desktop to Unlock Your Exceptional Productivity.](https://github.com/eigent-ai/eigent)
