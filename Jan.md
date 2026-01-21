@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | The Gentle Seduction | ](http://www.skyhunter.com/marcs/GentleSeduction.html)
 * [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | vibesbench/docs/ai-sycophancy-panic.md at main · firasd/vibesbench](https://github.com/firasd/vibesbench/blob/main/docs/ai-sycophancy-panic.md)
 * [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | ahujasid/ableton-mcp](https://github.com/ahujasid/ableton-mcp?tab=readme-ov-file)
 * [ |  |  | Show HN: I used AI to recreate a $4000 piece of audio hardware as a plugin | Hacker News](https://news.ycombinator.com/item?id=46471648)
