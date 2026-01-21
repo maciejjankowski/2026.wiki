@@ -1,5 +1,7 @@
 worth checking:
 
+* [ |  | Naciśnij na znak zapytania, żeby zobaczyć skróty klawiszowe.
+Zobacz skróty klawiszowe | (10) xxchan w serwisie X: „Prompts, Now Programmable” / X](https://x.com/xiaoxxchan/status/2011825791408226618)
 * [ | AI in Rollercoaster Tycoon | We Put Claude Code in Rollercoaster Tycoon | AI Plays Rollercoaster Tycoon](https://labs.ramp.com/rct)
 * [ | I Cut My Docker Image by 99.7% (846MB to 2.5MB). Here Is the Full Breakdown | The Real Problem: Choosing the Wrong Base Image | Hexplain | Write. Discuss. Get Hired By Your Work](https://www.hexplain.space/blog/42ZscpWSpYhH1vIhfMIY)
 * [ | Pocket TTS | Kyutai Pocket TTS | Pocket TTS: a high-quality TTS with voice cloning that runs on CPU](https://kyutai.org/blog/2026-01-13-pocket-tts)
