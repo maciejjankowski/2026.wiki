@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  |  | Ask HN: How are you doing RAG locally? | Hacker News](https://news.ycombinator.com/item?id=46616529)
 * [ |  |  | Show HN: MailPilot – Freedom to go anywhere while your agents work | Hacker News](https://news.ycombinator.com/item?id=46629191)
 * [Browser automation via CLI — for humans and agents | Search code, repositories, users, issues, pull requests... | Navigation Menu | cosinusalpha/webctl: Browser automation via CLI — for humans and agents](https://github.com/cosinusalpha/webctl)
 * [ | Disaster planning for regular folks | 1. Introduction [link] | Disaster planning for regular folks: level-headed prepping tips](https://lcamtuf.coredump.cx/prep/index-old.shtml)
