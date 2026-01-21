@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Sparrow-1: Human-Level Conversational Timing in Real-Time Voice | Timing Is the Hard Part | Sparrow-1: Human-Level Conversational Timing in Real-Time Voice](https://www.tavus.io/post/sparrow-1-human-level-conversational-timing-in-real-time-voice)
 * [Eigent: The Open Source Cowork Desktop to Unlock Your Exceptional Productivity. | Search code, repositories, users, issues, pull requests... | Navigation Menu | eigent-ai/eigent: Eigent: The Open Source Cowork Desktop to Unlock Your Exceptional Productivity.](https://github.com/eigent-ai/eigent)
 * [ |  | Stop using natural language interfaces | Stop using natural language interfaces - Tidepool Heavy Industries](https://tidepool.leaflet.pub/3mcbegnuf2k2i)
 * [ | Best Practices for AI-Assisted Coding with Claude Code | Table of Contents | Best Practices for AI-Assisted Coding with Claude Code](https://antjanus.com/ai/claude-code-best-practices)
