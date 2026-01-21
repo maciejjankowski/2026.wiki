@@ -1,5 +1,6 @@
 worth checking:
 
+* [Browser automation via CLI — for humans and agents | Search code, repositories, users, issues, pull requests... | Navigation Menu | cosinusalpha/webctl: Browser automation via CLI — for humans and agents](https://github.com/cosinusalpha/webctl)
 * [ | Disaster planning for regular folks | 1. Introduction [link] | Disaster planning for regular folks: level-headed prepping tips](https://lcamtuf.coredump.cx/prep/index-old.shtml)
 * [ | Claude Code with Anthropic API compatibility | January 16, 2026 | Claude Code with Anthropic API compatibility · Ollama Blog](https://ollama.com/blog/claude)
 * [ |  | Naciśnij na znak zapytania, żeby zobaczyć skróty klawiszowe.
