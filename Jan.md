@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Claude Code with Anthropic API compatibility | January 16, 2026 | Claude Code with Anthropic API compatibility · Ollama Blog](https://ollama.com/blog/claude)
 * [ |  | Naciśnij na znak zapytania, żeby zobaczyć skróty klawiszowe.
 Zobacz skróty klawiszowe | (10) xxchan w serwisie X: „Prompts, Now Programmable” / X](https://x.com/xiaoxxchan/status/2011825791408226618)
 * [ | AI in Rollercoaster Tycoon | We Put Claude Code in Rollercoaster Tycoon | AI Plays Rollercoaster Tycoon](https://labs.ramp.com/rct)
