@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | Stop using natural language interfaces | Stop using natural language interfaces - Tidepool Heavy Industries](https://tidepool.leaflet.pub/3mcbegnuf2k2i)
 * [ | Best Practices for AI-Assisted Coding with Claude Code | Table of Contents | Best Practices for AI-Assisted Coding with Claude Code](https://antjanus.com/ai/claude-code-best-practices)
 * [ |  |  | Ask HN: How are you doing RAG locally? | Hacker News](https://news.ycombinator.com/item?id=46616529)
 * [ |  |  | Show HN: MailPilot – Freedom to go anywhere while your agents work | Hacker News](https://news.ycombinator.com/item?id=46629191)
