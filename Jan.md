@@ -1,5 +1,6 @@
 worth checking:
 
+* [Eigent: The Open Source Cowork Desktop to Unlock Your Exceptional Productivity. | Search code, repositories, users, issues, pull requests... | Navigation Menu | eigent-ai/eigent: Eigent: The Open Source Cowork Desktop to Unlock Your Exceptional Productivity.](https://github.com/eigent-ai/eigent)
 * [ |  | Stop using natural language interfaces | Stop using natural language interfaces - Tidepool Heavy Industries](https://tidepool.leaflet.pub/3mcbegnuf2k2i)
 * [ | Best Practices for AI-Assisted Coding with Claude Code | Table of Contents | Best Practices for AI-Assisted Coding with Claude Code](https://antjanus.com/ai/claude-code-best-practices)
 * [ |  |  | Ask HN: How are you doing RAG locally? | Hacker News](https://news.ycombinator.com/item?id=46616529)
