@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Best Practices for AI-Assisted Coding with Claude Code | Table of Contents | Best Practices for AI-Assisted Coding with Claude Code](https://antjanus.com/ai/claude-code-best-practices)
 * [ |  |  | Ask HN: How are you doing RAG locally? | Hacker News](https://news.ycombinator.com/item?id=46616529)
 * [ |  |  | Show HN: MailPilot – Freedom to go anywhere while your agents work | Hacker News](https://news.ycombinator.com/item?id=46629191)
 * [Browser automation via CLI — for humans and agents | Search code, repositories, users, issues, pull requests... | Navigation Menu | cosinusalpha/webctl: Browser automation via CLI — for humans and agents](https://github.com/cosinusalpha/webctl)
