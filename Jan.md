@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | vibesbench/docs/ai-sycophancy-panic.md at main · firasd/vibesbench](https://github.com/firasd/vibesbench/blob/main/docs/ai-sycophancy-panic.md)
 * [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | ahujasid/ableton-mcp](https://github.com/ahujasid/ableton-mcp?tab=readme-ov-file)
 * [ |  |  | Show HN: I used AI to recreate a $4000 piece of audio hardware as a plugin | Hacker News](https://news.ycombinator.com/item?id=46471648)
 * [ | The creator of Claude Code just revealed his workflow, and developers are losing their minds | How running five AI agents at once turns coding into a real-time strategy game | The creator of Claude Code just revealed his workflow, and developers are losing their minds | VentureBeat](https://venturebeat.com/technology/the-creator-of-claude-code-just-revealed-his-workflow-and-developers-are)
