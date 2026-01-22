@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | THE ECLECTIC LIGHT COMPANY | 25Comments | Can you slim macOS down? – The Eclectic Light Company](https://eclecticlight.co/2026/01/21/can-you-slim-macos-down/)
 * [ | Neural Networks: Zero to Hero | Syllabus | Neural Networks: Zero To Hero](https://karpathy.ai/zero-to-hero.html)
 * [ |  | The Gentle Seduction | ](http://www.skyhunter.com/marcs/GentleSeduction.html)
 * [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | vibesbench/docs/ai-sycophancy-panic.md at main · firasd/vibesbench](https://github.com/firasd/vibesbench/blob/main/docs/ai-sycophancy-panic.md)
