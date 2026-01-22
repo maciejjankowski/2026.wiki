@@ -1,5 +1,7 @@
 worth checking:
 
+* [ | A Social Filesystem | #
+Why Files Are Awesome | A Social Filesystem — overreacted](https://overreacted.io/a-social-filesystem/)
 * [ | From Zero to QED | Keyboard shortcuts | Introduction - From Zero to QED](https://sdiehl.github.io/zero-to-qed/01_introduction.html)
 * [ | Structured LLM outputs | Structured LLM outputs | Structured LLM outputs](https://nanonets.com/cookbooks/structured-llm-outputs)
 * [ | Skills | INSTALL IN ONE COMMAND | The Agent Skills Directory](https://skills.sh/)
