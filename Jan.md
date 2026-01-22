@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | interface-design | Installation | interface-design · Claude Code Plugin](https://interface-design.dev/)
 * [Algorithm powering the For You feed on X | Search code, repositories, users, issues, pull requests... | Navigation Menu | xai-org/x-algorithm: Algorithm powering the For You feed on X](https://github.com/xai-org/x-algorithm)
 * [ | A Social Filesystem | #
 Why Files Are Awesome | A Social Filesystem — overreacted](https://overreacted.io/a-social-filesystem/)
