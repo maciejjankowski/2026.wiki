@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Skills | INSTALL IN ONE COMMAND | The Agent Skills Directory](https://skills.sh/)
 * [ | The Agentic AI Handbook: Production-Ready Patterns | # The Christmas That Changed Everything | The Agentic AI Handbook: Production-Ready Patterns - Log - nibzard](https://www.nibzard.com/agentic-handbook)
 * [ | Every tool to handle
 PDFs | Featured Workflows | pdfwithlove - The Private Alternative to iLovePDF & Smallpdf](https://pdfwithlove.netlify.app/)
