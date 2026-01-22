@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Good To Go | The Problem No One Talks About | Good To Go | Deterministic PR readiness detection for AI coding agents](https://dsifry.github.io/goodtogo/)
 * [ | interface-design | Installation | interface-design · Claude Code Plugin](https://interface-design.dev/)
 * [Algorithm powering the For You feed on X | Search code, repositories, users, issues, pull requests... | Navigation Menu | xai-org/x-algorithm: Algorithm powering the For You feed on X](https://github.com/xai-org/x-algorithm)
 * [ | A Social Filesystem | #
