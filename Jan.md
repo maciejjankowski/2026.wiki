@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Structured LLM outputs | Structured LLM outputs | Structured LLM outputs](https://nanonets.com/cookbooks/structured-llm-outputs)
 * [ | Skills | INSTALL IN ONE COMMAND | The Agent Skills Directory](https://skills.sh/)
 * [ | The Agentic AI Handbook: Production-Ready Patterns | # The Christmas That Changed Everything | The Agentic AI Handbook: Production-Ready Patterns - Log - nibzard](https://www.nibzard.com/agentic-handbook)
 * [ | Every tool to handle
