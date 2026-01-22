@@ -1,5 +1,7 @@
 worth checking:
 
+* [ | Every tool to handle
+PDFs | Featured Workflows | pdfwithlove - The Private Alternative to iLovePDF & Smallpdf](https://pdfwithlove.netlify.app/)
 * [ | THE ECLECTIC LIGHT COMPANY | 25Comments | Can you slim macOS down? – The Eclectic Light Company](https://eclecticlight.co/2026/01/21/can-you-slim-macos-down/)
 * [ | Neural Networks: Zero to Hero | Syllabus | Neural Networks: Zero To Hero](https://karpathy.ai/zero-to-hero.html)
 * [ |  | The Gentle Seduction | ](http://www.skyhunter.com/marcs/GentleSeduction.html)
