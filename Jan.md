@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | The Agentic AI Handbook: Production-Ready Patterns | # The Christmas That Changed Everything | The Agentic AI Handbook: Production-Ready Patterns - Log - nibzard](https://www.nibzard.com/agentic-handbook)
 * [ | Every tool to handle
 PDFs | Featured Workflows | pdfwithlove - The Private Alternative to iLovePDF & Smallpdf](https://pdfwithlove.netlify.app/)
 * [ | THE ECLECTIC LIGHT COMPANY | 25Comments | Can you slim macOS down? – The Eclectic Light Company](https://eclecticlight.co/2026/01/21/can-you-slim-macos-down/)
