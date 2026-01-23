@@ -1,5 +1,6 @@
 worth checking:
 
+* [🌐 The open-source Agentic browser; privacy-first alternative to ChatGPT Atlas, Perplexity Comet, Dia. | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | browseros-ai/BrowserOS: 🌐 The open-source Agentic browser; privacy-first alternative to ChatGPT Atlas, Perplexity Comet, Dia.](https://github.com/browseros-ai/BrowserOS)
 * [ | Qwen3-TTS Family is Now Open Sourced: Voice Design, Clone, and Generation! | Model List | Qwen](https://qwen.ai/blog?id=qwen3tts-0115)
 * [ | Good To Go | The Problem No One Talks About | Good To Go | Deterministic PR readiness detection for AI coding agents](https://dsifry.github.io/goodtogo/)
 * [ | interface-design | Installation | interface-design · Claude Code Plugin](https://interface-design.dev/)
