@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Pushing Qwen3-Max-Thinking Beyond its Limits | Introduction | Qwen](https://qwen.ai/blog?id=qwen3-max-thinking)
 * [A native command-line interface for working with Apple Core ML models on macOS | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | schappim/coreml-cli: A native command-line interface for working with Apple Core ML models on macOS](https://github.com/schappim/coreml-cli)
 * [ | sweepai
 /
