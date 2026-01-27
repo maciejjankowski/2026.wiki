@@ -1,5 +1,13 @@
 worth checking:
 
+* [ | sweepai
+/
+sweep-next-edit-1.5B 
+like
+172
+Follow
+Sweep AI
+57 | Model Description | sweepai/sweep-next-edit-1.5B · Hugging Face](https://huggingface.co/sweepai/sweep-next-edit-1.5B)
 * [ | Design Thinking Books You Must Read (updated) | Design Thinking Books | Design Thinking Books You Must Read (updated)](https://www.designorate.com/design-thinking-books/)
 * [🌐 The open-source Agentic browser; privacy-first alternative to ChatGPT Atlas, Perplexity Comet, Dia. | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | browseros-ai/BrowserOS: 🌐 The open-source Agentic browser; privacy-first alternative to ChatGPT Atlas, Perplexity Comet, Dia.](https://github.com/browseros-ai/BrowserOS)
 * [ | Qwen3-TTS Family is Now Open Sourced: Voice Design, Clone, and Generation! | Model List | Qwen](https://qwen.ai/blog?id=qwen3tts-0115)
