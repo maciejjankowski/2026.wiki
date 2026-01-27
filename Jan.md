@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | skill.md: An open standard for agent skills | What belongs in skill.md | skill.md: An open standard for agent skills](https://www.mintlify.com/blog/skill-md)
 * [REPORTSEPTEMBER 2009
 Differential Sensitivity to Human Communication in Dogs, Wolves, and Human Infants
 TECHNICAL RESPONSEJULY 2010
