@@ -1,5 +1,6 @@
 worth checking:
 
+* [A native command-line interface for working with Apple Core ML models on macOS | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | schappim/coreml-cli: A native command-line interface for working with Apple Core ML models on macOS](https://github.com/schappim/coreml-cli)
 * [ | sweepai
 /
 sweep-next-edit-1.5B 
