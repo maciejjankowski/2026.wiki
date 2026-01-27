@@ -1,5 +1,15 @@
 worth checking:
 
+* [REPORTSEPTEMBER 2009
+Differential Sensitivity to Human Communication in Dogs, Wolves, and Human Infants
+TECHNICAL RESPONSEJULY 2010
+Response to Comments on “Differential Sensitivity to Human Communication in Dogs, Wolves, and Human Infants”
+TECHNICAL COMMENTJULY 2010
+Comment on “Differential Sensitivity to Human Communication in Dogs, Wolves, and Human Infants”
+REPORTOCTOBER 2010
+Evidence for a Collective Intelligence Factor in the Performance of Human Groups
+SPONSORED WEBINAR SCIENCE AND LIFE 18 DEC 2025
+Building a global community for rare disease: Accelerating treatments, access, and collaboration | Recent discoveries on the acquisition of the highest levels of human performance | Editor’s summary | Recent discoveries on the acquisition of the highest levels of human performance | Science](https://www.science.org/doi/abs/10.1126/science.adt7790)
 * [ | Why talking to LLMs has improved my thinking | Much of what we know is tacit | Why talking to LLMs has improved my thinking – Vallified](https://philipotoole.com/why-talking-to-llms-has-improved-my-thinking/)
 * [ | Pushing Qwen3-Max-Thinking Beyond its Limits | Introduction | Qwen](https://qwen.ai/blog?id=qwen3-max-thinking)
 * [A native command-line interface for working with Apple Core ML models on macOS | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | schappim/coreml-cli: A native command-line interface for working with Apple Core ML models on macOS](https://github.com/schappim/coreml-cli)
