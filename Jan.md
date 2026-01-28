@@ -1,5 +1,6 @@
 worth checking:
 
+* [2nd Gen MIDI controller using Raspberry Pi Pico or Pico 2 | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | rheslip/Twisty-2-MIDIController: 2nd Gen MIDI controller using Raspberry Pi Pico or Pico 2](https://github.com/rheslip/Twisty-2-MIDIController)
 * [ | skill.md: An open standard for agent skills | What belongs in skill.md | skill.md: An open standard for agent skills](https://www.mintlify.com/blog/skill-md)
 * [REPORTSEPTEMBER 2009
 Differential Sensitivity to Human Communication in Dogs, Wolves, and Human Infants
