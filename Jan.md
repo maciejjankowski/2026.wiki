@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Post-PARA: What Survived 4 Years of Real Use | Build, break, learn | Post-PARA: What Survived 4 Years of Real Use | Build, break, learn](https://cortwave.github.io/posts/post-para/)
 * [ | IKEA for software |  | IKEA for software | Tommaso Girotto](https://tommaso-girotto.co/blog/an-ikea-for-software)
 * [ | Your Friend's Guide to Agentic Engineering | TECH REFERENCED | Your Friend's Guide to Agentic Engineering](https://abrown.blog/posts/a-friends-guide-to-agentic-engineering/)
 * [ | Agent Psychosis: Are We Going Insane? | Our Little Dæmons | Agent Psychosis: Are We Going Insane? | Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org/2026/1/18/agent-psychosis/)
