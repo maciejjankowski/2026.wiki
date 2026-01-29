@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Your Friend's Guide to Agentic Engineering | TECH REFERENCED | Your Friend's Guide to Agentic Engineering](https://abrown.blog/posts/a-friends-guide-to-agentic-engineering/)
 * [ | Agent Psychosis: Are We Going Insane? | Our Little Dæmons | Agent Psychosis: Are We Going Insane? | Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org/2026/1/18/agent-psychosis/)
 * [ |  | People cannot "just pay attention" to (boring, routine) things | Chris's Wiki :: blog/tech/PeopleCannotPayAttention](https://utcc.utoronto.ca/~cks/space/blog/tech/PeopleCannotPayAttention)
 * [ | Kimi K2.5: Visual Agentic Intelligence ​ | Solution Found! | Kimi K2.5: Visual Agentic Intelligence | Technical Report](https://www.kimi.com/blog/kimi-k2-5.html)
