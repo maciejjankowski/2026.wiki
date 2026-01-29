@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | People cannot "just pay attention" to (boring, routine) things | Chris's Wiki :: blog/tech/PeopleCannotPayAttention](https://utcc.utoronto.ca/~cks/space/blog/tech/PeopleCannotPayAttention)
 * [ | Kimi K2.5: Visual Agentic Intelligence ​ | Solution Found! | Kimi K2.5: Visual Agentic Intelligence | Technical Report](https://www.kimi.com/blog/kimi-k2-5.html)
 * [2nd Gen MIDI controller using Raspberry Pi Pico or Pico 2 | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | rheslip/Twisty-2-MIDIController: 2nd Gen MIDI controller using Raspberry Pi Pico or Pico 2](https://github.com/rheslip/Twisty-2-MIDIController)
 * [ | skill.md: An open standard for agent skills | What belongs in skill.md | skill.md: An open standard for agent skills](https://www.mintlify.com/blog/skill-md)
