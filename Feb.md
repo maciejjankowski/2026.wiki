@@ -1,5 +1,6 @@
 Worth checking:
 
+* [ | Jampa.dev | Product and design are the new bottlenecks | The rise of one-pizza engineering teams - by Jampa Uchoa](https://www.jampa.dev/p/the-rise-of-one-pizza-engineering)
 * [ | Claude Composer | Write an original song | Claude Composer | Just Joshing](https://www.josh.ing/blog/claude-composer)
 * [ | Learning from context is harder than we thought | We need AI to be context learners | Tencent HY Research](https://hy.tencent.com/research/100025?langVersion=en)
 * [ | The Wyden Siren: Senator’s Cryptic CIA Letter Follows A Pattern That’s Never Been Wrong | Comments on “The Wyden Siren: Senator’s Cryptic CIA Letter Follows A Pattern That’s Never Been Wrong” | The Wyden Siren: Senator’s Cryptic CIA Letter Follows A Pattern That’s Never Been Wrong | Techdirt](https://www.techdirt.com/2026/02/05/the-wyden-siren-senators-cryptic-cia-letter-follows-a-pattern-thats-never-been-wrong/)
