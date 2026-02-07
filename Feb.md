@@ -1,5 +1,6 @@
 Worth checking:
 
+* [Excalidraw MCP App Server — hand-drawn diagrams for Claude | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | antonpk1/excalidraw-mcp-app: Excalidraw MCP App Server — hand-drawn diagrams for Claude](https://github.com/antonpk1/excalidraw-mcp-app)
 * [ | Jampa.dev | Product and design are the new bottlenecks | The rise of one-pizza engineering teams - by Jampa Uchoa](https://www.jampa.dev/p/the-rise-of-one-pizza-engineering)
 * [ | Claude Composer | Write an original song | Claude Composer | Just Joshing](https://www.josh.ing/blog/claude-composer)
 * [ | Learning from context is harder than we thought | We need AI to be context learners | Tencent HY Research](https://hy.tencent.com/research/100025?langVersion=en)
