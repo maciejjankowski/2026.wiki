@@ -1,5 +1,6 @@
 Worth checking:
 
+* [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | mdp/linkedin-extension-fingerprinting](https://github.com/mdp/linkedin-extension-fingerprinting)
 * [Use a R02 smart ring as a MIDI controller | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | mrfloydst/smartringmidi: Use a R02 smart ring as a MIDI controller](https://github.com/mrfloydst/smartringmidi)
 * [Excalidraw MCP App Server — hand-drawn diagrams for Claude | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | antonpk1/excalidraw-mcp-app: Excalidraw MCP App Server — hand-drawn diagrams for Claude](https://github.com/antonpk1/excalidraw-mcp-app)
 * [ | Jampa.dev | Product and design are the new bottlenecks | The rise of one-pizza engineering teams - by Jampa Uchoa](https://www.jampa.dev/p/the-rise-of-one-pizza-engineering)
