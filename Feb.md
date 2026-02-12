@@ -1,5 +1,6 @@
 Worth checking:
 
+* [Open-source AI coworker, with memory | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | rowboatlabs/rowboat: Open-source AI coworker, with memory](https://github.com/rowboatlabs/rowboat)
 * [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | hive/README.md at main · adenhq/hive](https://github.com/adenhq/hive/blob/main/README.md)
 * [ | Orchestrate teams of Claude Code sessions | ​
 When to use agent teams | Orchestrate teams of Claude Code sessions - Claude Code Docs](https://code.claude.com/docs/en/agent-teams)
