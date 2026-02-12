@@ -1,5 +1,7 @@
 Worth checking:
 
+* [ | Orchestrate teams of Claude Code sessions | ​
+When to use agent teams | Orchestrate teams of Claude Code sessions - Claude Code Docs](https://code.claude.com/docs/en/agent-teams)
 * [ | The Programmer's Paradox | Thursday, February 5, 2026 | The Programmer's Paradox: Systems Thinking](https://theprogrammersparadox.blogspot.com/2026/02/systems-thinking.html)
 * [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | mdp/linkedin-extension-fingerprinting](https://github.com/mdp/linkedin-extension-fingerprinting)
 * [Use a R02 smart ring as a MIDI controller | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | mrfloydst/smartringmidi: Use a R02 smart ring as a MIDI controller](https://github.com/mrfloydst/smartringmidi)
