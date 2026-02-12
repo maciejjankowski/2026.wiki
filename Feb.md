@@ -1,5 +1,6 @@
 Worth checking:
 
+* [A community trust management system based on explicit vouches to participate. | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | mitchellh/vouch: A community trust management system based on explicit vouches to participate.](https://github.com/mitchellh/vouch)
 * [ | Record & share your coding sessions | Play Recordings Inside Editor | CodeMic](https://codemic.io/#hn)
 * [Open-source AI coworker, with memory | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | rowboatlabs/rowboat: Open-source AI coworker, with memory](https://github.com/rowboatlabs/rowboat)
 * [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | hive/README.md at main · adenhq/hive](https://github.com/adenhq/hive/blob/main/README.md)
