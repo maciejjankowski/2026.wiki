@@ -1,5 +1,6 @@
 Worth checking:
 
+* [ | I Improved 15 LLMs At Coding In One Afternoon. Only The Harness Changed. | 0x0: The Wrong Question | I Improved 15 LLMs at Coding in One Afternoon. Only the Harness Changed. | Can.ac](https://blog.can.ac/2026/02/12/the-harness-problem/)
 * [ | Understanding Neural Network, Visually |  | Understanding Neural Network, Visually](https://visualrambling.space/neural-network/)
 * [A community trust management system based on explicit vouches to participate. | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | mitchellh/vouch: A community trust management system based on explicit vouches to participate.](https://github.com/mitchellh/vouch)
 * [ | Record & share your coding sessions | Play Recordings Inside Editor | CodeMic](https://codemic.io/#hn)
