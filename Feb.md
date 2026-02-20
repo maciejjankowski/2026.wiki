@@ -1,5 +1,7 @@
 Worth checking:
 
+* [ | Overview | ​
+Why Agent Skills? | Overview - Agent Skills](https://agentskills.io/home)
 * [ |  |  | Ask HN: Has anyone achieved recursive self-improvement with agentic tools? | Hacker News](https://news.ycombinator.com/item?id=46984452)
 * [ | I Improved 15 LLMs At Coding In One Afternoon. Only The Harness Changed. | 0x0: The Wrong Question | I Improved 15 LLMs at Coding in One Afternoon. Only the Harness Changed. | Can.ac](https://blog.can.ac/2026/02/12/the-harness-problem/)
 * [ | Understanding Neural Network, Visually |  | Understanding Neural Network, Visually](https://visualrambling.space/neural-network/)
