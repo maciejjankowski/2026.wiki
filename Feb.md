@@ -1,5 +1,6 @@
 Worth checking:
 
+* [ | Evaluating Multilingual, Context-Aware Guardrails: Evidence from a Humanitarian LLM Use Case | Methodology | Evaluating Multilingual Guardrails in Humanitarian AI](https://blog.mozilla.ai/evaluating-multilingual-context-aware-guardrails-evidence-from-a-humanitarian-llm-use-case/)
 * [ | Creating Agentic Workflows | ON THIS PAGE | Creating Agentic Workflows | GitHub Agentic Workflows](https://github.github.io/gh-aw/setup/creating-workflows/)
 * [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills)
 * [ | HACKADAY | 3 THOUGHTS ON “CHEAP SMART RING BECOMES MIDI CONTROLLER” | Cheap Smart Ring Becomes MIDI Controller | Hackaday](https://hackaday.com/2026/01/31/cheap-smart-ring-becomes-midi-controller/)
