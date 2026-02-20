@@ -1,5 +1,6 @@
 Worth checking:
 
+* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills)
 * [ | HACKADAY | 3 THOUGHTS ON “CHEAP SMART RING BECOMES MIDI CONTROLLER” | Cheap Smart Ring Becomes MIDI Controller | Hackaday](https://hackaday.com/2026/01/31/cheap-smart-ring-becomes-midi-controller/)
 * [ | Overview | ​
 Why Agent Skills? | Overview - Agent Skills](https://agentskills.io/home)
