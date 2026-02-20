@@ -1,5 +1,6 @@
 Worth checking:
 
+* [ | HACKADAY | 3 THOUGHTS ON “CHEAP SMART RING BECOMES MIDI CONTROLLER” | Cheap Smart Ring Becomes MIDI Controller | Hackaday](https://hackaday.com/2026/01/31/cheap-smart-ring-becomes-midi-controller/)
 * [ | Overview | ​
 Why Agent Skills? | Overview - Agent Skills](https://agentskills.io/home)
 * [ |  |  | Ask HN: Has anyone achieved recursive self-improvement with agentic tools? | Hacker News](https://news.ycombinator.com/item?id=46984452)
