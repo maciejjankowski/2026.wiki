@@ -1,5 +1,6 @@
 Worth checking:
 
+* [ | How I Use Claude Code | Table of Contents | How I Use Claude Code | Boris Tane](https://boristane.com/blog/how-i-use-claude-code/)
 * [ | We hid backdoors in ~40MB binaries and asked AI + Ghidra to find them | Background | We hid backdoors in ~40MB binaries and asked AI + Ghidra to find them - Quesma Blog](https://quesma.com/blog/introducing-binaryaudit/)
 * [ | Evaluating Multilingual, Context-Aware Guardrails: Evidence from a Humanitarian LLM Use Case | Methodology | Evaluating Multilingual Guardrails in Humanitarian AI](https://blog.mozilla.ai/evaluating-multilingual-context-aware-guardrails-evidence-from-a-humanitarian-llm-use-case/)
 * [ | Creating Agentic Workflows | ON THIS PAGE | Creating Agentic Workflows | GitHub Agentic Workflows](https://github.github.io/gh-aw/setup/creating-workflows/)
