@@ -1,5 +1,6 @@
 Worth checking:
 
+* [ | HACKADAY | 5 THOUGHTS ON “MODDED LIGHTBOX MAKES FOR ATTRACTIVE LED MATRIX DISPLAY” | Modded Lightbox Makes For Attractive LED Matrix Display | Hackaday](https://hackaday.com/2026/02/24/modded-lightbox-makes-for-attractive-led-matrix-display/)
 * [ | komputilo.nl | what? | komputilo.nl](https://komputilo.nl/texts/lightbox/)
 * [ | How I Use Claude Code | Table of Contents | How I Use Claude Code | Boris Tane](https://boristane.com/blog/how-i-use-claude-code/)
 * [ | We hid backdoors in ~40MB binaries and asked AI + Ghidra to find them | Background | We hid backdoors in ~40MB binaries and asked AI + Ghidra to find them - Quesma Blog](https://quesma.com/blog/introducing-binaryaudit/)
