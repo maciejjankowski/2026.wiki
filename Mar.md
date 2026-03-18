@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Nemotron 3 Nano 4B: A Compact Hybrid Model for Efficient Local AI | Training Recipe for Nemotron 3 Nano 4B | Nemotron 3 Nano 4B: A Compact Hybrid Model for Efficient Local AI](https://huggingface.co/blog/nvidia/nemotron-3-nano-4b)
 * [ | Ryugu asteroid samples contain all DNA and RNA building blocks, bolstering origin-of-life theories | "Unique" ammonia finding | Ryugu asteroid samples contain all DNA and RNA building blocks, bolstering origin-of-life theories](https://phys.org/news/2026-03-ryugu-asteroid-samples-dna-rna.html)
 * [ | LILYGO T-Glass | Overview | LILYGO T-Glass | Open Hardware Directory](https://openhardware.directory/devices/lilygo-t-glass)
 * [ | Open Hardware Directory | Find the Best Open Hardware for Your Ideas. | Open Hardware Directory — Flashable IoT Boards & Devices](https://openhardware.directory/?p=2&seed=2026-03-18T13%3A44%3A52)
