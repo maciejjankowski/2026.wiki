@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Ryugu asteroid samples contain all DNA and RNA building blocks, bolstering origin-of-life theories | "Unique" ammonia finding | Ryugu asteroid samples contain all DNA and RNA building blocks, bolstering origin-of-life theories](https://phys.org/news/2026-03-ryugu-asteroid-samples-dna-rna.html)
 * [ | LILYGO T-Glass | Overview | LILYGO T-Glass | Open Hardware Directory](https://openhardware.directory/devices/lilygo-t-glass)
 * [ | Open Hardware Directory | Find the Best Open Hardware for Your Ideas. | Open Hardware Directory — Flashable IoT Boards & Devices](https://openhardware.directory/?p=2&seed=2026-03-18T13%3A44%3A52)
 * [ | UAF researcher helps unravel cause of ancient city’s destruction |  | UAF researcher helps unravel cause of ancient city’s destruction | UAF news and information](https://www.uaf.edu/news/uaf-researcher-helps-unravel-cause-of-ancient-citys-destruction.php)
