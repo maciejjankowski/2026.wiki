@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Scientists discover a surprising way to quiet the anxious mind | Explore More | Scientists discover a surprising way to quiet the anxious mind | ScienceDaily](https://www.sciencedaily.com/releases/2025/10/251027023816.htm)
 * [ | Nemotron 3 Nano 4B: A Compact Hybrid Model for Efficient Local AI | Training Recipe for Nemotron 3 Nano 4B | Nemotron 3 Nano 4B: A Compact Hybrid Model for Efficient Local AI](https://huggingface.co/blog/nvidia/nemotron-3-nano-4b)
 * [ | Ryugu asteroid samples contain all DNA and RNA building blocks, bolstering origin-of-life theories | "Unique" ammonia finding | Ryugu asteroid samples contain all DNA and RNA building blocks, bolstering origin-of-life theories](https://phys.org/news/2026-03-ryugu-asteroid-samples-dna-rna.html)
 * [ | LILYGO T-Glass | Overview | LILYGO T-Glass | Open Hardware Directory](https://openhardware.directory/devices/lilygo-t-glass)
