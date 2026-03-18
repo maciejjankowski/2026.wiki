@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | LILYGO T-Glass | Overview | LILYGO T-Glass | Open Hardware Directory](https://openhardware.directory/devices/lilygo-t-glass)
 * [ | Open Hardware Directory | Find the Best Open Hardware for Your Ideas. | Open Hardware Directory — Flashable IoT Boards & Devices](https://openhardware.directory/?p=2&seed=2026-03-18T13%3A44%3A52)
 * [ | UAF researcher helps unravel cause of ancient city’s destruction |  | UAF researcher helps unravel cause of ancient city’s destruction | UAF news and information](https://www.uaf.edu/news/uaf-researcher-helps-unravel-cause-of-ancient-citys-destruction.php)
 * [ |  |  | RAG vs SKILL vs MCP vs RLM - Alex Ewerlöf Notes](https://blog.alexewerlof.com/p/rag-vs-skill-vs-mcp-vs-rlm)
