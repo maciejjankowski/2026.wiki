@@ -1,5 +1,8 @@
 worth checking:
 
+* [ | How to run OpenCode with LM Studio locally (Qwen3.5 on a 6-year-old MacBook M1)
+​ | What I tested
+​ | How to run OpenCode with LM Studio locally (Qwen3.5 on a 6-year-old MacBook M1) | Advanced Stack](https://advanced-stack.com/fields-notes/qwen35-opencode-lm-studio-agentic-coding-on-m1.html)
 * [ | microgpt | Dataset | microgpt](https://karpathy.github.io/2026/02/12/microgpt/)
 * [ | How I built a sub-500ms latency voice agent from scratch | Technical Takeaways | How I built a sub-500ms latency voice agent from scratch | Nick Tikhonov](https://www.ntik.me/posts/voice-agent)
 * [ | Mamba-3 | The Mamba-3 model | Mamba-3](https://www.together.ai/blog/mamba-3)
