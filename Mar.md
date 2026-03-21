@@ -1,9 +1,7 @@
 worth checking:
 
 
-
 * [ | How the Turner Twins Are Mythbusting Modern Gear | The Catalyst: A Broken Neck | How the Turner Twins Are Mythbusting Modern Gear - Carryology](https://www.carryology.com/insights/how-the-turner-twins-are-mythbusting-modern-gear/)
-
 * [ | I Predicted the 2008 Financial Crisis. What Is Coming May Be Worse. | Related Content | Opinion | I Predicted the 2008 Financial Crisis. What Is Coming May Be Worse. - The New York Times](https://www.nytimes.com/2026/03/16/opinion/financial-crisis-private-credit-ai-iran-taiwan.html)
 * [ | AI generates nude images that outrank real photographs in sexual appeal, study finds |  | AI generates nude images that outrank real photographs in sexual appeal, study finds](https://www.psypost.org/ai-generates-nude-images-that-outrank-real-photographs-in-sexual-appeal-study-finds/)
 * [ | 'Askers' vs. 'Guessers' | Site Navigation | 'Askers' vs. 'Guessers' - The Atlantic](https://www.theatlantic.com/national/2010/05/askers-vs-guessers/340891/)
