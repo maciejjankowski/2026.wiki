@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | fabraix/playground: A live environment to stress-test AI agent defenses through adversarial play 🧠](https://github.com/fabraix/playground)
 
 * [ | How the Turner Twins Are Mythbusting Modern Gear | The Catalyst: A Broken Neck | How the Turner Twins Are Mythbusting Modern Gear - Carryology](https://www.carryology.com/insights/how-the-turner-twins-are-mythbusting-modern-gear/)
 * [ | I Predicted the 2008 Financial Crisis. What Is Coming May Be Worse. | Related Content | Opinion | I Predicted the 2008 Financial Crisis. What Is Coming May Be Worse. - The New York Times](https://www.nytimes.com/2026/03/16/opinion/financial-crisis-private-credit-ai-iran-taiwan.html)
