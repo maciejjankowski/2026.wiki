@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  |  | RAG vs SKILL vs MCP vs RLM - Alex Ewerlöf Notes](https://blog.alexewerlof.com/p/rag-vs-skill-vs-mcp-vs-rlm)
 * [ | What I learned building an opinionated and minimal coding agent | { Mario Zechner } | What I learned building an opinionated and minimal coding agent](https://mariozechner.at/posts/2025-11-30-pi-coding-agent/)
 
 
