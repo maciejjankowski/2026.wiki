@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Mamba-3 | The Mamba-3 model | Mamba-3](https://www.together.ai/blog/mamba-3)
 * [ | The open source AI coding agent |  | OpenCode | The open source AI coding agent](https://opencode.ai/)
 * [ | Your AI Terminals,
 Orchestrated. | Features | Multi-Agent Terminal Office | Mato](https://mato.sh/)
