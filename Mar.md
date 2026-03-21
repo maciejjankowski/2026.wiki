@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | 'Askers' vs. 'Guessers' | Site Navigation | 'Askers' vs. 'Guessers' - The Atlantic](https://www.theatlantic.com/national/2010/05/askers-vs-guessers/340891/)
 * [ | The Only Moat Left Is Knowing Things | The Inversion | The Only Moat Left Is Knowing Things](https://growtika.com/blog/authenticity-edge)
 * [ | The Self-Help Trap: What 20+ Years of “Optimizing” Has Taught Me |  | The Self-Help Trap: What 20+ Years of "Optimizing" Has Taught Me - The Blog of Author Tim Ferriss](https://tim.blog/2026/03/04/the-self-help-trap/)
 * [ | Why XML Tags Are so Fundamental to Claude | Command Palette | Why XML Tags Are so Fundamental to Claude](https://glthr.com/XML-fundamental-to-Claude)
