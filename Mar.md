@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | How I built a sub-500ms latency voice agent from scratch | Technical Takeaways | How I built a sub-500ms latency voice agent from scratch | Nick Tikhonov](https://www.ntik.me/posts/voice-agent)
 * [ | Mamba-3 | The Mamba-3 model | Mamba-3](https://www.together.ai/blog/mamba-3)
 * [ | The open source AI coding agent |  | OpenCode | The open source AI coding agent](https://opencode.ai/)
 * [ | Your AI Terminals,
