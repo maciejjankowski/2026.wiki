@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | novatic14/MANPADS-System-Launcher-and-Rocket](https://github.com/novatic14/MANPADS-System-Launcher-and-Rocket)
 * [ | Introducing
 Mistral Small 4 | A new standard for multimodal, reasoning-optimized models | Introducing Mistral Small 4 | Mistral AI](https://mistral.ai/news/mistral-small-4)
 * [ | Make Claude Code listen to you. |  | Peek](https://www.gopeek.ai/)
