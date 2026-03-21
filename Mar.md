@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | The open source AI coding agent |  | OpenCode | The open source AI coding agent](https://opencode.ai/)
 * [ | Your AI Terminals,
 Orchestrated. | Features | Multi-Agent Terminal Office | Mato](https://mato.sh/)
 * [ |  | Introduction | Qwen](https://qwen.ai/blog?id=qwen3)
