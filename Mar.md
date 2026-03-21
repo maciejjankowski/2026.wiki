@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | The Self-Help Trap: What 20+ Years of “Optimizing” Has Taught Me |  | The Self-Help Trap: What 20+ Years of "Optimizing" Has Taught Me - The Blog of Author Tim Ferriss](https://tim.blog/2026/03/04/the-self-help-trap/)
 * [ | Why XML Tags Are so Fundamental to Claude | Command Palette | Why XML Tags Are so Fundamental to Claude](https://glthr.com/XML-fundamental-to-Claude)
 * [ |  |  | RAG vs SKILL vs MCP vs RLM - Alex Ewerlöf Notes](https://blog.alexewerlof.com/p/rag-vs-skill-vs-mcp-vs-rlm)
 * [ | What I learned building an opinionated and minimal coding agent | { Mario Zechner } | What I learned building an opinionated and minimal coding agent](https://mariozechner.at/posts/2025-11-30-pi-coding-agent/)
