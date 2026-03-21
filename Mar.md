@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | googleworkspace/cli: Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills.](https://github.com/googleworkspace/cli)
 * [ | How to run OpenCode with LM Studio locally (Qwen3.5 on a 6-year-old MacBook M1)
 ​ | What I tested
 ​ | How to run OpenCode with LM Studio locally (Qwen3.5 on a 6-year-old MacBook M1) | Advanced Stack](https://advanced-stack.com/fields-notes/qwen35-opencode-lm-studio-agentic-coding-on-m1.html)
