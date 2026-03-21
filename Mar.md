@@ -1,5 +1,7 @@
 worth checking:
 
+* [ | Introducing
+Mistral Small 4 | A new standard for multimodal, reasoning-optimized models | Introducing Mistral Small 4 | Mistral AI](https://mistral.ai/news/mistral-small-4)
 * [ | Make Claude Code listen to you. |  | Peek](https://www.gopeek.ai/)
 * [ | Water company wasted $200k on bad answers from an AI model – so built its own slop filtering system |  | Water company spins out homegrown AI after LLMs failed it • The Register](https://www.theregister.com/2026/03/18/rozum_ai/)
 * [ | Gamblers trying to win a bet on Polymarket are vowing to kill me if I don’t rewrite an Iran missile story | Bettors are using death threats to try to get The Times of Israel’s military correspondent to change his report on a missile impact in central Israel. This is his alarming account | Gamblers trying to win a bet on Polymarket are vowing to kill me if I don't rewrite an Iran missile story | The Times of Israel](https://www.timesofisrael.com/gamblers-trying-to-win-a-bet-on-polymarket-are-vowing-to-kill-me-if-i-dont-rewrite-an-iran-missile-story/)
