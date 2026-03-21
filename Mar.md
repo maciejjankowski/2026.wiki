@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | What I learned building an opinionated and minimal coding agent | { Mario Zechner } | What I learned building an opinionated and minimal coding agent](https://mariozechner.at/posts/2025-11-30-pi-coding-agent/)
 
 
 * [OSINT BigBodyCobain/Shadowbroker: Open-source intelligence for the global theater. Track everything from the corporate/private jets of the wealthy, and spy satellites, to seismic events in one unified interface. The knowledge is available to all but rarely aggregated in the open, until now.](https://github.com/BigBodyCobain/Shadowbroker)
