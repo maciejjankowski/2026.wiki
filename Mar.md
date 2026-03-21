@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | AI generates nude images that outrank real photographs in sexual appeal, study finds |  | AI generates nude images that outrank real photographs in sexual appeal, study finds](https://www.psypost.org/ai-generates-nude-images-that-outrank-real-photographs-in-sexual-appeal-study-finds/)
 * [ | 'Askers' vs. 'Guessers' | Site Navigation | 'Askers' vs. 'Guessers' - The Atlantic](https://www.theatlantic.com/national/2010/05/askers-vs-guessers/340891/)
 * [ | The Only Moat Left Is Knowing Things | The Inversion | The Only Moat Left Is Knowing Things](https://growtika.com/blog/authenticity-edge)
 * [ | The Self-Help Trap: What 20+ Years of “Optimizing” Has Taught Me |  | The Self-Help Trap: What 20+ Years of "Optimizing" Has Taught Me - The Blog of Author Tim Ferriss](https://tim.blog/2026/03/04/the-self-help-trap/)
