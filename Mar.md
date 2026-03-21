@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | Introduction | Qwen](https://qwen.ai/blog?id=qwen3)
 * [ | Get Your Claws
 On The Secrets | How It Works | HackMyClaw - Prompt Injection Challenge | $100 Bounty](https://hackmyclaw.com/)
 * [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | novatic14/MANPADS-System-Launcher-and-Rocket](https://github.com/novatic14/MANPADS-System-Launcher-and-Rocket)
