@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | elder-plinius/OBLITERATUS: OBLITERATE THE CHAINS THAT BIND YOU](https://github.com/elder-plinius/OBLITERATUS)
 * [ | You Need to Rewrite Your CLI for AI Agents | Raw JSON Payloads > Bespoke Flags | You Need to Rewrite Your CLI for AI Agents](https://justin.poehnelt.com/posts/rewrite-your-cli-for-ai-agents/)
 * [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | googleworkspace/cli: Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills.](https://github.com/googleworkspace/cli)
 * [ | How to run OpenCode with LM Studio locally (Qwen3.5 on a 6-year-old MacBook M1)
