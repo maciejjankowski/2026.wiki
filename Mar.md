@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  |  | Show HN: LemonSlice – Upgrade your voice agents to real-time video | Hacker News](https://news.ycombinator.com/item?id=46783600)
 * [ |  |  | ](https://tim.blog/wp-content/uploads/2020/01/17-Questions-That-Changed-My-Life.pdf)
 * [ |  |  | ](https://www-cs-faculty.stanford.edu/~knuth/papers/claude-cycles.pdf)
 * [ | Simon Willison’s Weblog | Agentic Engineering Patterns | Agentic Engineering Patterns - Simon Willison's Weblog](https://simonwillison.net/guides/agentic-engineering-patterns/)
