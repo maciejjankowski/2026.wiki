@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  |  | How do I make $10k (What are you guys doing?) | Hacker News](https://news.ycombinator.com/item?id=46731401)
 * [ | How to effectively write quality code with AI | 1 Establish a Clear Vision | How to effectively write quality code with AI](https://heidenstedt.org/posts/2026/how-to-effectively-write-quality-code-with-ai/)
 * [ |  |  | Show HN: LemonSlice – Upgrade your voice agents to real-time video | Hacker News](https://news.ycombinator.com/item?id=46783600)
 * [ |  |  | ](https://tim.blog/wp-content/uploads/2020/01/17-Questions-That-Changed-My-Life.pdf)
