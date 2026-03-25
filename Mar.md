@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Michiels Blog | Blog | 65 lines of Markdown - a Claude Code sensation | Blog](https://tildeweb.nl/~michiel/65-lines-of-markdown-a-claude-code-sensation.html)
 * [ | HACKADAY | DO NOT PASS GO | Practice Makes Perfect: The Wet Dress Rehearsal | Hackaday](https://hackaday.com/2026/02/12/practice-makes-perfect-the-wet-dress-rehearsal/)
 * [ |  |  | How do I make $10k (What are you guys doing?) | Hacker News](https://news.ycombinator.com/item?id=46731401)
 * [ | How to effectively write quality code with AI | 1 Establish a Clear Vision | How to effectively write quality code with AI](https://heidenstedt.org/posts/2026/how-to-effectively-write-quality-code-with-ai/)
