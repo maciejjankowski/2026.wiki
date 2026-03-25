@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | What Claude Code Actually Chooses | Headline Findings | What Claude Code Actually Chooses — Amplifying](https://amplifying.ai/research/claude-code-picks)
 * [ | An Introduction to the Codex Seraphinianus, the Strangest Book Ever Published | Essentials | An Introduction to the Codex Seraphinianus, the Strangest Book Ever Published | Open Culture](https://www.openculture.com/2026/02/an-introduction-to-the-codex-seraphinianus.html)
 * [ | Michiels Blog | Blog | 65 lines of Markdown - a Claude Code sensation | Blog](https://tildeweb.nl/~michiel/65-lines-of-markdown-a-claude-code-sensation.html)
 * [ | HACKADAY | DO NOT PASS GO | Practice Makes Perfect: The Wet Dress Rehearsal | Hackaday](https://hackaday.com/2026/02/12/practice-makes-perfect-the-wet-dress-rehearsal/)
