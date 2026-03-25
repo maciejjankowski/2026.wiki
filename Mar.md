@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Simon Willison’s Weblog | Anti-patterns: things to avoid | Anti-patterns: things to avoid - Agentic Engineering Patterns - Simon Willison's Weblog](https://simonwillison.net/guides/agentic-engineering-patterns/anti-patterns/)
 * [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | fabraix/playground: A live environment to stress-test AI agent defenses through adversarial play 🧠](https://github.com/fabraix/playground)
 
 * [ | How the Turner Twins Are Mythbusting Modern Gear | The Catalyst: A Broken Neck | How the Turner Twins Are Mythbusting Modern Gear - Carryology](https://www.carryology.com/insights/how-the-turner-twins-are-mythbusting-modern-gear/)
