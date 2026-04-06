@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Theory_of_Change |  | From global warming to homeland security, the domino effect UK Intelligence fears but doesn't dare to reveal](https://theoryofchange1.substack.com/p/from-global-warming-to-homeland-security)
+
+
+
 * [ | Brain scans reveal how a woman voluntarily enters a psychedelic-like trance without drugs |  | Brain scans reveal how a woman voluntarily enters a psychedelic-like trance without drugs](https://www.psypost.org/brain-scans-reveal-how-a-woman-voluntarily-enters-a-psychedelic-like-trance-without-drugs/)
 
 
