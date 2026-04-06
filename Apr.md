@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | Introducing nanocode: The best Claude Code that $200 can buy. · salmanmohammadi/nanocode · Discussion #1](https://github.com/salmanmohammadi/nanocode/discussions/1)
+
+
+
 * [ | Theory_of_Change |  | From global warming to homeland security, the domino effect UK Intelligence fears but doesn't dare to reveal](https://theoryofchange1.substack.com/p/from-global-warming-to-homeland-security)
 
 
