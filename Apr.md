@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Productive procrastination | The productivity matrix | Productive procrastination — Max van IJsselmuiden](https://www.maxvanijsselmuiden.nl/blog/productive-procrastination/)
+
+
+
 * [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | halfwhey/claudraband: Control Claude Code programmatically](https://github.com/halfwhey/claudraband)
 
 
