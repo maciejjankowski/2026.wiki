@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Turn your best AI prompts into one-click tools in Chrome |  | Turn your best AI prompts into one-click tools in Chrome](https://blog.google/products-and-platforms/products/chrome/skills-in-chrome/)
+
+
+
 * [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | Introducing nanocode: The best Claude Code that $200 can buy. · salmanmohammadi/nanocode · Discussion #1](https://github.com/salmanmohammadi/nanocode/discussions/1)
 
 
