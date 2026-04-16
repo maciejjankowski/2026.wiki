@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | halfwhey/claudraband: Control Claude Code programmatically](https://github.com/halfwhey/claudraband)
+
+
+
 * [ | Turn your best AI prompts into one-click tools in Chrome |  | Turn your best AI prompts into one-click tools in Chrome](https://blog.google/products-and-platforms/products/chrome/skills-in-chrome/)
 
 
