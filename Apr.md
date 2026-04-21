@@ -2,6 +2,11 @@ worth checking:
 
 
 
+* [ | Welcome to the
+Sci.Electronics.Repair FAQ | Galactic Homepage | Sci.Electronics.Repair FAQ: Home Page](https://www.repairfaq.org/)
+
+
+
 * [ | Productive procrastination | The productivity matrix | Productive procrastination — Max van IJsselmuiden](https://www.maxvanijsselmuiden.nl/blog/productive-procrastination/)
 
 
