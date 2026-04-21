@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | civboot/civboot: Civilizational Bootstraper: landing page and wiki](https://github.com/civboot/civboot)
+
+
+
 * [ | Welcome to the
 Sci.Electronics.Repair FAQ | Galactic Homepage | Sci.Electronics.Repair FAQ: Home Page](https://www.repairfaq.org/)
 
