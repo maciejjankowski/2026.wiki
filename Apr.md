@@ -2,6 +2,11 @@ worth checking:
 
 
 
+* [ | The Open Source
+alternative to Harvey and Legora. | Everything the incumbents ship, in an open codebase your firm owns. | Mike — open-source legal AI](https://mikeoss.com/)
+
+
+
 * [ | Granite 4.1: IBM’s 8B Model Is Competing With Models Four Times Its Size | Table of Contents | Granite 4.1: IBM's 8B Model Is Competing With Models Four Times Its Size - Firethering](https://firethering.com/granite-4-1-ibm-open-source-model-family/)
 
 
