@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Granite 4.1: IBM’s 8B Model Is Competing With Models Four Times Its Size | Table of Contents | Granite 4.1: IBM's 8B Model Is Competing With Models Four Times Its Size - Firethering](https://firethering.com/granite-4-1-ibm-open-source-model-family/)
+
+
+
 * [ | The Vintage Technology Digital Archive | Welcome to vtda.org | The Vintage Technology Digital Archive](https://vtda.org/)
 
 
