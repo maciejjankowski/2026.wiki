@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Arlo Bishop |  | Your Company Is a Skill Now - Arlo Bishop](https://arlo.substack.com/p/your-company-is-a-skill-now)
+
+
+
 * [ | Dr Peter Sjöstedt-Hughes | Philosopher of Mind and Metaphysics | A. J. Ayer – ‘What I Saw When I Was Dead’ | Dr Peter Sjöstedt-Hughes](https://www.philosopher.eu/others-writings/a-j-ayer-what-i-saw-when-i-was-dead/)
 
 
