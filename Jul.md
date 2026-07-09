@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Computer Science > Cryptography and Security | Submission history | [2605.22001] Blind Spots in the Guard: How Domain-Camouflaged Injection Attacks Evade Detection in Multi-Agent LLM Systems](https://arxiv.org/abs/2605.22001)
+
+
+
 * [ | Codex-maxxing¶ | Durable threads¶ | Codex-maxxing - Jason Liu](https://jxnl.co/writing/2026/05/10/codex-maxxing/)
 
 
