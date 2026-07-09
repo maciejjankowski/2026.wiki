@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | Tools or techniques for conveying mental models? | Lobsters](https://lobste.rs/s/ubl3i2/tools_techniques_for_conveying_mental)
+
+
+
 * [ | Twilight of the Gods. Fable and 10 more LLMs on a Code Reorganization Task. Comparison.¶ | The original problem¶ | Twilight of the Gods. Fable and 10 more LLMs on a Code Reorganization Task. Comparison. - wtf](https://wtf.korridzy.com/twilight-of-the-gods/#the-original-problem)
 
 
