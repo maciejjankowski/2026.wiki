@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | magenta/magenta-realtime: Magenta RealTime 2: An Open-Weights Live Music Model](https://github.com/magenta/magenta-realtime)
+
+
+
 * [ | Magenta RealTime 2: Open & Local Live Music Models | A live music model with lower latency and expanded control | Magenta RealTime 2: Open & Local Live Music Models](https://magenta.withgoogle.com/magenta-realtime-2)
 
 
