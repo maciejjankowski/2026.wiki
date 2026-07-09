@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | The 1960s Art School Experiment That Redefined Creativity | Paying My Respects to a Linguistic Virtuoso | The 1960s Art School Experiment That Redefined Creativity | The MIT Press Reader](https://thereader.mitpress.mit.edu/the-1960s-art-school-experiment-that-redefined-creativity/)
+
+
+
 * [ | How people ask Claude for personal guidance | What kinds of guidance do people seek from Claude? | How people ask Claude for personal guidance \ Anthropic](https://www.anthropic.com/research/claude-personal-guidance)
 
 
