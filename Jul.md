@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Claude Code Leaks | Latest | ccleaks — Claude Code & AI supply chain news](https://ccleaks.com/)
+
+
+
 * [ | Prompt Engineering for Humans | Management = Context | Prompt Engineering for Humans | michaelheap.com](https://michaelheap.com/prompt-engineering-for-humans/)
 
 
