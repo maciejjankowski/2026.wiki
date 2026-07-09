@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | CadQuery Documentation | Quick Links | CadQuery Documentation — CadQuery Documentation](https://cadquery.readthedocs.io/en/latest/)
+
+
+
 * [ | Orders | Linear order | Category Theory Illustrated - Orders](https://abuseofnotation.github.io/category-theory-illustrated/04_order/)
 
 
