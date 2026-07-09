@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Blogging Can Just Be Stating The Obvious |  | Blogging Can Just Be Stating The Obvious - Jim Nielsen’s Blog](https://blog.jim-nielsen.com/2026/blogging-stating-the-obvious/)
+
+
+
 * [ | Claude for Creative Work | Connecting Claude to creative tools | Claude for Creative Work \ Anthropic](https://www.anthropic.com/news/claude-for-creative-work)
 
 
