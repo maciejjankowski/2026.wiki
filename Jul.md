@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Prompt Engineering for Humans | Management = Context | Prompt Engineering for Humans | michaelheap.com](https://michaelheap.com/prompt-engineering-for-humans/)
+
+
+
 * [ | Qwen 3.6 27B is the sweet spot for local development | Testing the waters | Qwen 3.6 27B is the sweet spot for local development - Quesma Blog](https://quesma.com/blog/qwen-36-is-awesome/)
 
 
