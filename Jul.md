@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | raiyanyahya/recall: Stop wasting tokens and re-explaining your project every session. Recall gives Claude Code durable memory — entirely offline.](https://github.com/raiyanyahya/recall)
+
+
+
 * [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | magenta/magenta-realtime: Magenta RealTime 2: An Open-Weights Live Music Model](https://github.com/magenta/magenta-realtime)
 
 
