@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Twilight of the Gods. Fable and 10 more LLMs on a Code Reorganization Task. Comparison.¶ | The original problem¶ | Twilight of the Gods. Fable and 10 more LLMs on a Code Reorganization Task. Comparison. - wtf](https://wtf.korridzy.com/twilight-of-the-gods/#the-original-problem)
+
+
+
 * [ | Pitch to your
 favourite indie
 hackers. | Five builders.
