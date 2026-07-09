@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Dr Peter Sjöstedt-Hughes | Philosopher of Mind and Metaphysics | A. J. Ayer – ‘What I Saw When I Was Dead’ | Dr Peter Sjöstedt-Hughes](https://www.philosopher.eu/others-writings/a-j-ayer-what-i-saw-when-i-was-dead/)
+
+
+
 * [ | CadQuery Documentation | Quick Links | CadQuery Documentation — CadQuery Documentation](https://cadquery.readthedocs.io/en/latest/)
 
 
