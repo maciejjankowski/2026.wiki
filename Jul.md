@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Agent Skills | MAY 3, 2026 | AddyOsmani.com - Agent Skills](https://addyosmani.com/blog/agent-skills/)
+
+
+
 * [ | It’s Possible to Learn in Our Sleep. Should We? | We and our partners process data for the following purposes | It’s Possible to Learn in Our Sleep. Should We? | The New Yorker](https://www.newyorker.com/culture/annals-of-inquiry/its-possible-to-learn-in-our-sleep-should-we)
 
 
