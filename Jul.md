@@ -2,6 +2,11 @@ worth checking:
 
 
 
+* [ | Flint: A Visualization Language for the AI Era | 1.
+Specify with semantic types | Flint: A Visualization Language for the AI Era](https://microsoft.github.io/flint-chart/#/)
+
+
+
 * [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | livekit/livekit: End-to-end realtime stack for connecting humans and AI](https://github.com/livekit/livekit)
 
 
