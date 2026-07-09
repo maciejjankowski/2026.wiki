@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | You're probably using Agent Skills wrong | What are Skills | You're probably using Agent Skills wrong](https://notes.ansonbiggs.com/youre-probably-using-agent-skills-wrong/)
+
+
+
 * [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | raiyanyahya/recall: Stop wasting tokens and re-explaining your project every session. Recall gives Claude Code durable memory — entirely offline.](https://github.com/raiyanyahya/recall)
 
 
