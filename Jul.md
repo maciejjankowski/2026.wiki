@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | U of T researchers demonstrate AI worm could target any online device | Main menu tools | U of T researchers demonstrate AI worm could target any online device | University of Toronto](https://www.utoronto.ca/news/u-t-researchers-demonstrate-ai-worm-could-target-any-online-device)
+
+
+
 * [ | Computer Science > Cryptography and Security | Submission history | [2605.22001] Blind Spots in the Guard: How Domain-Camouflaged Injection Attacks Evade Detection in Multi-Agent LLM Systems](https://arxiv.org/abs/2605.22001)
 
 
