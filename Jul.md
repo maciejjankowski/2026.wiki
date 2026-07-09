@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | Show HN: Perfect Bluetooth MIDI for Windows | Hacker News](https://news.ycombinator.com/item?id=47972888)
+
+
+
 * [ | Arlo Bishop |  | Your Company Is a Skill Now - Arlo Bishop](https://arlo.substack.com/p/your-company-is-a-skill-now)
 
 
