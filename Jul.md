@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Codex-maxxing¶ | Durable threads¶ | Codex-maxxing - Jason Liu](https://jxnl.co/writing/2026/05/10/codex-maxxing/)
+
+
+
 * [ | Agent Skills | MAY 3, 2026 | AddyOsmani.com - Agent Skills](https://addyosmani.com/blog/agent-skills/)
 
 
