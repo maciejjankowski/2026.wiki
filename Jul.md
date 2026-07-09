@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Orders | Linear order | Category Theory Illustrated - Orders](https://abuseofnotation.github.io/category-theory-illustrated/04_order/)
+
+
+
 * [ | Claude Code Cheat Sheet |  | Claude Code Cheat Sheet](https://cc.storyfox.cz/)
 
 
