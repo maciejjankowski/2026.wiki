@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Qwen 3.6 27B is the sweet spot for local development | Testing the waters | Qwen 3.6 27B is the sweet spot for local development - Quesma Blog](https://quesma.com/blog/qwen-36-is-awesome/)
+
+
+
 * [ |  |  | Tools or techniques for conveying mental models? | Lobsters](https://lobste.rs/s/ubl3i2/tools_techniques_for_conveying_mental)
 
 
