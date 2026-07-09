@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | It’s Possible to Learn in Our Sleep. Should We? | We and our partners process data for the following purposes | It’s Possible to Learn in Our Sleep. Should We? | The New Yorker](https://www.newyorker.com/culture/annals-of-inquiry/its-possible-to-learn-in-our-sleep-should-we)
+
+
+
 * [ | The 1960s Art School Experiment That Redefined Creativity | Paying My Respects to a Linguistic Virtuoso | The 1960s Art School Experiment That Redefined Creativity | The MIT Press Reader](https://thereader.mitpress.mit.edu/the-1960s-art-school-experiment-that-redefined-creativity/)
 
 
