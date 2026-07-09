@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Introducing LongCat-2.0 | Architecture | Introducing LongCat-2.0](https://longcat.chat/blog/longcat-2.0/)
+
+
+
 * [ | Krea 2 Technical Report | Introduction | Krea 2 Technical Report - Krea](https://www.krea.ai/blog/krea-2-technical-report)
 
 
