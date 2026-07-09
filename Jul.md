@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | linuxrebel/DocuBrowser: This does for Documents what repo-browser does for repos. A local AI powered Document search engine](https://github.com/linuxrebel/DocuBrowser)
+
+
+
 * [ | Introducing LongCat-2.0 | Architecture | Introducing LongCat-2.0](https://longcat.chat/blog/longcat-2.0/)
 
 
