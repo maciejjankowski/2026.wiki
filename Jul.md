@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Krea 2 Technical Report | Introduction | Krea 2 Technical Report - Krea](https://www.krea.ai/blog/krea-2-technical-report)
+
+
+
 * [ | Blogging Can Just Be Stating The Obvious |  | Blogging Can Just Be Stating The Obvious - Jim Nielsen’s Blog](https://blog.jim-nielsen.com/2026/blogging-stating-the-obvious/)
 
 
