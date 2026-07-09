@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | HACKADAY | 3 THOUGHTS ON “CHEAP SMART RING BECOMES MIDI CONTROLLER” | Cheap Smart Ring Becomes MIDI Controller | Hackaday](https://hackaday.com/2026/01/31/cheap-smart-ring-becomes-midi-controller/)
+
+
+
 * [ | U of T researchers demonstrate AI worm could target any online device | Main menu tools | U of T researchers demonstrate AI worm could target any online device | University of Toronto](https://www.utoronto.ca/news/u-t-researchers-demonstrate-ai-worm-could-target-any-online-device)
 
 
