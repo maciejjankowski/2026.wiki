@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | livekit/livekit: End-to-end realtime stack for connecting humans and AI](https://github.com/livekit/livekit)
+
+
+
 * [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | linuxrebel/DocuBrowser: This does for Documents what repo-browser does for repos. A local AI powered Document search engine](https://github.com/linuxrebel/DocuBrowser)
 
 
