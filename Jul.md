@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Superpowers 6 | Top level navigation menu | Superpowers 6 — Massively Parallel Procrastination](https://blog.fsck.com/2026/06/15/Superpowers-6/)
+
+
+
 * [ | Introducing the Safari MCP server for web developers | The use cases | Introducing the Safari MCP server for web developers | WebKit](https://webkit.org/blog/18136/introducing-the-safari-mcp-server-for-web-developers/)
 
 
