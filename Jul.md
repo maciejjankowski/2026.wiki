@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | How people ask Claude for personal guidance | What kinds of guidance do people seek from Claude? | How people ask Claude for personal guidance \ Anthropic](https://www.anthropic.com/research/claude-personal-guidance)
+
+
+
 * [ |  |  | Show HN: Perfect Bluetooth MIDI for Windows | Hacker News](https://news.ycombinator.com/item?id=47972888)
 
 
