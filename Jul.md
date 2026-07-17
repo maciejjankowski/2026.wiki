@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | 000 000 | Open PairDrop on other devices to send files | PairDrop | Transfer Files Cross-Platform. No Setup, No Signup.](https://pairdrop.net/)
+
+
+
 * [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | ronak-create/FableCut: Zero-dependency browser video editor that AI agents can drive — JSON timeline, MCP + REST, live-reloading UI](https://github.com/ronak-create/FableCut)
 
 
