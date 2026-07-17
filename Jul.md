@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | How To Train a Generative Kick Drum Model on Your Old Linux Desktop With 6GB of VRAM | The Big Picture. 3 Representations. 3 Models. 1 Pipeline | zhinit](https://www.zhinit.dev/blog/training-a-kick-drum-diffusion-model)
+
+
+
 * [ | 000 000 | Open PairDrop on other devices to send files | PairDrop | Transfer Files Cross-Platform. No Setup, No Signup.](https://pairdrop.net/)
 
 
