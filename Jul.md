@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Decoy Font | Download Decoy Font | Decoy Font: A TTF font that hides what you type](https://www.mixfont.com/experiments/decoy-font)
+
+
+
 * [ | immersive linear algebra |  | Immersive Math](https://immersivemath.com/ila/)
 
 
