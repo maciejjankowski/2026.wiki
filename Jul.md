@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Terence McKenna's Mega Bad Trip | How the Trip Went Down | Terence McKenna's Mega Bad Trip | Psychedelics-Community](https://psychedelics.community/cultural-icons/terence-mckennas-mega-bad-trip)
+
+
+
 * [ | transcribe.cpp | Motivation | Project - transcribe.cpp](https://workshop.cjpais.com/projects/transcribe-cpp)
 
 
