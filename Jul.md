@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | Show HN: I replaced a $120k bowling center system with $1,600 in ESP32s | Hacker News](https://news.ycombinator.com/item?id=48968606)
+
+
+
 * [ | Terence McKenna's Mega Bad Trip | How the Trip Went Down | Terence McKenna's Mega Bad Trip | Psychedelics-Community](https://psychedelics.community/cultural-icons/terence-mckennas-mega-bad-trip)
 
 
