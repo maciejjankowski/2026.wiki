@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | pico-usb-wifi firmware converts the Raspberry Pi Pico W into a driverless USB WiFi adapter | Post navigation | pico-usb-wifi firmware converts the Raspberry Pi Pico W into a driverless USB WiFi adapter - CNX Software](https://www.cnx-software.com/2026/07/16/pico-usb-wifi-converts-the-raspberry-pi-pico-w-into-a-driverless-usb-wifi-adapter/)
+
+
+
 * [ | Decoy Font | Download Decoy Font | Decoy Font: A TTF font that hides what you type](https://www.mixfont.com/experiments/decoy-font)
 
 
