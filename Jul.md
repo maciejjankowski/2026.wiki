@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | Thanks HN for 15 years of support and helping me find my life's work | Hacker News](https://news.ycombinator.com/item?id=48949551)
+
+
+
 * [ |  |  | Show HN: I replaced a $120k bowling center system with $1,600 in ESP32s | Hacker News](https://news.ycombinator.com/item?id=48968606)
 
 
