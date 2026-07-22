@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Guardian Angels: LLM Personalization for Productivity and Security | MODE-COLLAPSE | Guardian Angels: LLM Personalization for Productivity and Security · Gwern.net](https://gwern.net/guardian-angel)
+
+
+
 * [ |  |  | Thanks HN for 15 years of support and helping me find my life's work | Hacker News](https://news.ycombinator.com/item?id=48949551)
 
 
