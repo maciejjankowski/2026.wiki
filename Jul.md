@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | transcribe.cpp | Motivation | Project - transcribe.cpp](https://workshop.cjpais.com/projects/transcribe-cpp)
+
+
+
 * [ | speak into any text field | Free | Handy](https://handy.computer/)
 
 
