@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | speak into any text field | Free | Handy](https://handy.computer/)
+
+
+
 * [ | pico-usb-wifi firmware converts the Raspberry Pi Pico W into a driverless USB WiFi adapter | Post navigation | pico-usb-wifi firmware converts the Raspberry Pi Pico W into a driverless USB WiFi adapter - CNX Software](https://www.cnx-software.com/2026/07/16/pico-usb-wifi-converts-the-raspberry-pi-pico-w-into-a-driverless-usb-wifi-adapter/)
 
 
