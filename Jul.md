@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | The Beam Engine | Steam | How a Beam Engine Works — An Interactive Guide](https://glinscott.github.io/beam-engine/)
+
+
+
 * [ | Guardian Angels: LLM Personalization for Productivity and Security | MODE-COLLAPSE | Guardian Angels: LLM Personalization for Productivity and Security · Gwern.net](https://gwern.net/guardian-angel)
 
 
