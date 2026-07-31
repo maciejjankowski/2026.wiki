@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Bad Gear - Behringer Model D | Bad Gear - Behringer Model D - YouTube](https://www.youtube.com/watch?v=UZi6twRFnjc)
+
+
+
 * [ |  | Tier-Listing ALL MY GEAR | Tier-Listing ALL MY GEAR - YouTube](https://www.youtube.com/watch?v=CF_qpa9yhdQ)
 
 
