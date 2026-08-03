@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | by photographers | darktable](https://www.darktable.org/)
+
+
+
 * [ | Context Collapse, Part 3 - AI Worming through Word | Summary | Context Collapse, Part 3 - AI Worming through Word | En Klype Salt](https://enklypesalt.com/posts/context-collapse-part3-ai-worming-through-word/)
 
 
