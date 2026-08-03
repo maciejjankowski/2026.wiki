@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | KOReader](https://koreader.rocks/)
+
+
+
 * [ |  | by photographers | darktable](https://www.darktable.org/)
 
 
