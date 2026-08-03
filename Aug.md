@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Abel Jansma | Truth is not a direction: a Tarski attack on LLM probes | Abel Jansma](https://abeljansma.nl/2026/07/10/truth-is-not-a-direction.html)
+
+
+
 * [ | Meshdiff | Save projects, track versions, and review with your team | Meshdiff — Compare 3D Model Versions (STL, 3MF, OBJ Diff Tool)](https://meshdiff.com/)
 
 
