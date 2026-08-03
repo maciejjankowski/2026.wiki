@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Casus Belli Engineering |  | Casus Belli Engineering — mmagueta](https://marcosmagueta.com/blog/casus-belli-engineering/)
+
+
+
 * [ | Usenet Archives |  | UsenetArchives.com](https://usenetarchives.com/)
 
 
