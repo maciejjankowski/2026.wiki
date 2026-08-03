@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | They Built the Escape Route Before the Crime | Remove the Enforcement Stack | They Built the Escape Route Before the Crime | 60TB.tech](https://60tb.tech/posts/iran-trade-scandal)
+
+
+
 * [ | robert sedovšek | the trash can | What AI developers could learn from Charles Bukowski?](https://galjot.si/what-ai-developers-could-learn-from-charles-bukowski)
 
 
