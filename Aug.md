@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | ](https://kk.org/cooltools/book-freak-210-the-art-of-money-getting/)
+
+
+
 * [ | Casus Belli Engineering |  | Casus Belli Engineering — mmagueta](https://marcosmagueta.com/blog/casus-belli-engineering/)
 
 
