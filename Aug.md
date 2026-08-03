@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [ |  |  | ](https://kk.org/cooltools/book-freak-210-the-art-of-money-getting/)
+* [ | art of money getting](https://kk.org/cooltools/book-freak-210-the-art-of-money-getting/)
 
 
 
