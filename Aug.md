@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | More Tailscale tricks for your jailbroken Kindle | Tailscale on a Kindle, now with proxies | Jailbroken Kindles can now do more with Tailscale](https://tailscale.com/blog/jailbroken-kindle-proxy-tun-modes)
+
+
+
 * [ |  | Abel Jansma | Truth is not a direction: a Tarski attack on LLM probes | Abel Jansma](https://abeljansma.nl/2026/07/10/truth-is-not-a-direction.html)
 
 
