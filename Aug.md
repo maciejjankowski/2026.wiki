@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | robert sedovšek | the trash can | What AI developers could learn from Charles Bukowski?](https://galjot.si/what-ai-developers-could-learn-from-charles-bukowski)
+
+
+
 * [ | More Tailscale tricks for your jailbroken Kindle | Tailscale on a Kindle, now with proxies | Jailbroken Kindles can now do more with Tailscale](https://tailscale.com/blog/jailbroken-kindle-proxy-tun-modes)
 
 
