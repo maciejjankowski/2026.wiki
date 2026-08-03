@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Context Collapse, Part 3 - AI Worming through Word | Summary | Context Collapse, Part 3 - AI Worming through Word | En Klype Salt](https://enklypesalt.com/posts/context-collapse-part3-ai-worming-through-word/)
+
+
+
 * [ | WHY DON'T PEOPLE USE FORMAL METHODS? | Getting the Spec | Why Don't People Use Formal Methods?](https://www.hillelwayne.com/post/why-dont-people-use-formal-methods/)
 
 
