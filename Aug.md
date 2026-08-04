@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | The five primitives I run a whole company on | 1. A browser-operating agent | The five primitives I run a whole company on — The Solo Operator](https://methezone.github.io/solo-operator-playbook/five-primitives.html)
+
+
+
 * [ | art of money getting](https://kk.org/cooltools/book-freak-210-the-art-of-money-getting/)
 
 
