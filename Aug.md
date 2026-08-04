@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [ | Swiftlet | Repository navigation | leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet)
+* [ run wen on local machine | Swiftlet | Repository navigation | leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet)
 
 
 
