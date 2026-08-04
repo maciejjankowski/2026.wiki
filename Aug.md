@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Swiftlet | Repository navigation | leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet)
+
+
+
 * [ | The five primitives I run a whole company on | 1. A browser-operating agent | The five primitives I run a whole company on — The Solo Operator](https://methezone.github.io/solo-operator-playbook/five-primitives.html)
 
 
