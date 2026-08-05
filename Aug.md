@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Ian Xiaohei Illustrations | Repository navigation | helloianneo/ian-xiaohei-illustrations: 中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill](https://github.com/helloianneo/ian-xiaohei-illustrations)
+
+
+
 * [ run wen on local machine | Swiftlet | Repository navigation | leonickson1/Swiftlet](https://github.com/leonickson1/Swiftlet)
 
 
