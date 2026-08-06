@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | BlenderMCP - Blender Model Context Protocol Integration | Repository navigation | ahujasid/blender-mcp: Open-source MCP to use Blender with any LLM](https://github.com/ahujasid/blender-mcp)
+
+
+
 * [ |  | Repository navigation | CoplayDev/unity-mcp: Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.](https://github.com/CoplayDev/unity-mcp)
 
 
