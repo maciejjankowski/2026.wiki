@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | ✨ AI Game Developer — Unity SKILLS, MCP | Repository navigation | IvanMurzak/Unity-MCP: AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free.](https://github.com/IvanMurzak/Unity-MCP)
+
+
+
 * [ | Ian Xiaohei Illustrations | Repository navigation | helloianneo/ian-xiaohei-illustrations: 中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill](https://github.com/helloianneo/ian-xiaohei-illustrations)
 
 
