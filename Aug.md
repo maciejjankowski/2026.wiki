@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Repository navigation | CoplayDev/unity-mcp: Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.](https://github.com/CoplayDev/unity-mcp)
+
+
+
 * [ | ✨ AI Game Developer — Unity SKILLS, MCP | Repository navigation | IvanMurzak/Unity-MCP: AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free.](https://github.com/IvanMurzak/Unity-MCP)
 
 
