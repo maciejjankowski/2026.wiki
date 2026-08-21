@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Training a 125M-parameter Model to Autocomplete Piano | A few sound samples | Training a 125M-parameter Model to Autocomplete Piano - SimEdw's Blog](https://simedw.com/2026/08/20/midi-autocomplete/)
+
+
+
 * [ | Toss it?
 No way! | TIPS
 & TRICKS | Repair Café - Fix Your Broken Items](https://www.repaircafe.org/en/)
