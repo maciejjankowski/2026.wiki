@@ -2,6 +2,12 @@ worth checking:
 
 
 
+* [ | Toss it?
+No way! | TIPS
+& TRICKS | Repair Café - Fix Your Broken Items](https://www.repaircafe.org/en/)
+
+
+
 * [ | BlenderMCP - Blender Model Context Protocol Integration | Repository navigation | ahujasid/blender-mcp: Open-source MCP to use Blender with any LLM](https://github.com/ahujasid/blender-mcp)
 
 
