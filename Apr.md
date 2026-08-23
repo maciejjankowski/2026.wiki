@@ -19,8 +19,7 @@ alternative to Harvey and Legora. | Everything the incumbents ship, in an open c
 
 
 
-* [ | Welcome to the
-Sci.Electronics.Repair FAQ | Galactic Homepage | Sci.Electronics.Repair FAQ: Home Page](https://www.repairfaq.org/)
+* [ | Welcome to the Sci.Electronics.Repair FAQ | Galactic Homepage | Sci.Electronics.Repair FAQ: Home Page](https://www.repairfaq.org/)
 
 
 
