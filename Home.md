@@ -1,11 +1,11 @@
 # 2026
 
-211 links curated - 209 kept, 2 quarantined as [noise](Noise). 4 unreachable (4 readable via [archive](Dead-Links)).
+213 links curated - 211 kept, 2 quarantined as [noise](Noise). 4 unreachable (4 readable via [archive](Dead-Links)).
 
 ## Start here
 
 * [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) - the best of all nine years, by topic
-* [Best-Of](Best-Of) - the 153 A and B grade links
+* [Best-Of](Best-Of) - the 155 A and B grade links
 * [Index-by-Category](Index-by-Category) - work / music / fun / life
 * [Index-by-Tag](Index-by-Tag) - every topic tag in this year
 * [For-Maciek](For-Maciek) - computers, electronics, music, video, retro
@@ -16,7 +16,7 @@
 
 | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [Jan](Jan)<br>55 | [Feb](Feb)<br>28 | [Mar](Mar)<br>43 | [Apr](Apr)<br>12 | - | [Jun](Jun)<br>1 | [Jul](Jul)<br>50 | [Aug](Aug)<br>19 | - | - | - | - |
+| [Jan](Jan)<br>55 | [Feb](Feb)<br>28 | [Mar](Mar)<br>43 | [Apr](Apr)<br>12 | - | [Jun](Jun)<br>1 | [Jul](Jul)<br>50 | [Aug](Aug)<br>21 | - | - | - | - |
 
 ## Topic pages
 
@@ -26,11 +26,11 @@
 
 | A | B | C | D |
 |---|---|---|---|
-| 39 | 114 | 45 | 11 |
+| 39 | 116 | 45 | 11 |
 
 ## By category
 
-**Work** 143 · **Life** 30 · **Fun** 22 · **Music** 14
+**Work** 143 · **Life** 30 · **Fun** 23 · **Music** 15
 
 ## Top tags
 

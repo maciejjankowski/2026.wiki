@@ -1,6 +1,6 @@
 # Highlights 2018-2026
 
-The best of 4096 curated links across nine wikis: every one of the **326 A-grade** finds, grouped by what it is about rather than by the year it was saved, plus the topics that kept coming back.
+The best of 4098 curated links across nine wikis: every one of the **326 A-grade** finds, grouped by what it is about rather than by the year it was saved, plus the topics that kept coming back.
 
 Grade A means *act on it now* - directly usable, not just interesting. Each entry links out to the source and back to the year it came from. `M` marks the ones for Maciek.
 
@@ -402,7 +402,7 @@ Notes, method, mental models, how to actually get things into your head.
 
 Topics MJ came back to over several years. Best five each, newest first - the full set is in each year's [Index-by-Tag](Index-by-Tag).
 
-### MIDI and controllers  (51 links, 2018-2026)
+### MIDI and controllers  (52 links, 2018-2026)
 
 * [WebMIDIAPIShimForiOS - MIDI Polyfill](https://github.com/mizuhiki/WebMIDIAPIShimForiOS) - Polyfill enabling Web MIDI API support on iOS devices so web apps can access MIDI hardware  · [2025](https://github.com/maciejjankowski/2025/wiki/Aug) · [M](For-Maciek)
 * [SP-404MK2 MIDI Reference Manual](https://static.roland.com/manuals/sp-404mk2_reference_v4/en-US/index.html#8010996378593163) - Complete MIDI reference and chart for SP-404MK2 hardware integration and control.  · [2024](https://github.com/maciejjankowski/2024/wiki/Audio-Gear) · [M](For-Maciek)
@@ -548,7 +548,7 @@ Every tag carried by 20 or more links, with the years that hold them. Full cross
 | [2023](https://github.com/maciejjankowski/2023/wiki) | 140 | 13 | 24 |
 | [2024](https://github.com/maciejjankowski/2024/wiki) | 258 | 22 | 72 |
 | [2025](https://github.com/maciejjankowski/2025/wiki) | 444 | 48 | 107 |
-| [2026](https://github.com/maciejjankowski/2026/wiki) | 209 | 39 | 42 |
+| [2026](https://github.com/maciejjankowski/2026/wiki) | 211 | 39 | 44 |
 
 Each year's wiki has the same shape: `Home` with a month table, `Best-Of`, `Index-by-Tag`, `Index-by-Category`, `For-Maciek`, `Dead-Links` and `Noise`.
 

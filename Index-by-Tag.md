@@ -1,6 +1,6 @@
 # 2026 - index by tag
 
-369 tags across 211 links. Cross-year view: [Index-All-Years](Index-All-Years).
+372 tags across 213 links. Cross-year view: [Index-All-Years](Index-All-Years).
 
 **Jump to:** [claude-code (22)](#claude-code) · [ai-agents (17)](#ai-agents) · [productivity (9)](#productivity) · [hardware (7)](#hardware) · [mcp (7)](#mcp) · [research (7)](#research) · [agents (6)](#agents) · [local-llm (6)](#local-llm) · [open-source (6)](#open-source) · [best-practices (5)](#best-practices) · [cli-tools (5)](#cli-tools) · [coding-agents (5)](#coding-agents) · [electronics (5)](#electronics) · [engineering (5)](#engineering) · [learning (5)](#learning) · [llm-models (5)](#llm-models) · [ai-security (4)](#ai-security) · [claude (4)](#claude) · [prompt-engineering (4)](#prompt-engineering) · [ai (3)](#ai) · [automation (3)](#automation) · [business-strategy (3)](#business-strategy) · [coding (3)](#coding) · [consciousness (3)](#consciousness) · [developer-tools (3)](#developer-tools) · [hardware-hack (3)](#hardware-hack) · [inference (3)](#inference) · [midi (3)](#midi) · [midi-controller (3)](#midi-controller) · [multi-agent (3)](#multi-agent) · [music-generation (3)](#music-generation) · [neuroscience (3)](#neuroscience) · [patterns (3)](#patterns) · [philosophy (3)](#philosophy) · [privacy (3)](#privacy) · [psychology (3)](#psychology) · [skills (3)](#skills) · [3d-modeling (2)](#3d-modeling) · [agent-design (2)](#agent-design) · [agent-patterns (2)](#agent-patterns) · [ai-coding (2)](#ai-coding) · [ai-integration (2)](#ai-integration) · [ai-music (2)](#ai-music) · [ai-research (2)](#ai-research) · [ai-workflow (2)](#ai-workflow) · [algorithms (2)](#algorithms) · [apple-silicon (2)](#apple-silicon) · [architecture (2)](#architecture) · [archive (2)](#archive) · [audio (2)](#audio) · [bluetooth (2)](#bluetooth) · [books (2)](#books) · [browser-automation (2)](#browser-automation) · [business (2)](#business) · [career (2)](#career) · [ci-cd (2)](#ci-cd) · [communication (2)](#communication) · [community (2)](#community) · [creativity (2)](#creativity) · [design-systems (2)](#design-systems)
 
@@ -579,6 +579,12 @@
 
 * **B** [Mistral Small 4: Multimodal reasoning-optimized model](https://mistral.ai/news/mistral-small-4) - New Mistral model optimized for reasoning with multimodal capabilities; customizable and deployable.
 * **C** [Qwen Studio: Multimodal AI platform](https://qwen.ai/blog?id=qwen3) - Chat, image/video understanding, generation, document processing, web search, tool use in one interface.
+
+<a name="music-ai"></a>
+## #music-ai  (2)
+
+* **A** [Magenta RealTime 2: Open & Local Live Music Models](https://magenta.withgoogle.com/magenta-realtime-2) - Google's state-of-the-art open-source real-time music generation model for building interactive musical systems.  · [M](For-Maciek)
+* **B** [Training a 125M-parameter Model to Autocomplete Piano](https://simedw.com/2026/08/20/midi-autocomplete/) - Training a 125M-parameter transformer to autocomplete MIDI piano in real time, achieving ~108 notes/sec inference speed.  · [M](For-Maciek)
 
 <a name="music-hardware"></a>
 ## #music-hardware  (2)
@@ -1492,6 +1498,11 @@
 
 * **C** [Tools or techniques for conveying mental models?](https://lobste.rs/s/ubl3i2/tools_techniques_for_conveying_mental) - Lobsters discussion on methods and tools for teaching and communicating mental models.
 
+<a name="midi-generation"></a>
+## #midi-generation  (1)
+
+* **B** [Training a 125M-parameter Model to Autocomplete Piano](https://simedw.com/2026/08/20/midi-autocomplete/) - Training a 125M-parameter transformer to autocomplete MIDI piano in real time, achieving ~108 notes/sec inference speed.  · [M](For-Maciek)
+
 <a name="ml"></a>
 ## #ml  (1)
 
@@ -1541,11 +1552,6 @@
 ## #music  (1)
 
 * **D** [Tier-Listing All My Gear](https://www.youtube.com/watch?v=CF_qpa9yhdQ) - (unverified - page not reachable)  · [M](For-Maciek)
-
-<a name="music-ai"></a>
-## #music-ai  (1)
-
-* **A** [Magenta RealTime 2: Open & Local Live Music Models](https://magenta.withgoogle.com/magenta-realtime-2) - Google's state-of-the-art open-source real-time music generation model for building interactive musical systems.  · [M](For-Maciek)
 
 <a name="music-input"></a>
 ## #music-input  (1)
@@ -1742,6 +1748,11 @@
 
 * **B** [Skills.sh: Agent Skills Directory](https://skills.sh/) - Registry and discovery platform for AI agent skills and capabilities.
 
+<a name="repair-community"></a>
+## #repair-community  (1)
+
+* **B** [Repair Café - Fix Your Broken Items](https://www.repaircafe.org/en/) - Worldwide network of community repair workshops where volunteers help fix electronics, furniture, and other items sustainably.  · [M](For-Maciek)
+
 <a name="research-tools"></a>
 ## #research-tools  (1)
 
@@ -1856,6 +1867,11 @@
 ## #surveillance  (1)
 
 * **C** [The Wyden Siren: Senator's Cryptic CIA Letter](https://www.techdirt.com/2026/02/05/the-wyden-siren-senators-cryptic-cia-letter-follows-a-pattern-thats-never-been-wrong/) - Analysis of Senator Ron Wyden's pattern of cryptic surveillance warnings that consistently predicted revelations.
+
+<a name="sustainability"></a>
+## #sustainability  (1)
+
+* **B** [Repair Café - Fix Your Broken Items](https://www.repaircafe.org/en/) - Worldwide network of community repair workshops where volunteers help fix electronics, furniture, and other items sustainably.  · [M](For-Maciek)
 
 <a name="sycophancy"></a>
 ## #sycophancy  (1)

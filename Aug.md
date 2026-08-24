@@ -1,8 +1,8 @@
 # Aug 2026
 
-19 links - Work 12 · Fun 4 · Life 3
+21 links - Work 12 · Music 1 · Fun 5 · Life 3
 
-**On this page:** [Work](#work) · [Fun](#fun) · [Life](#life)
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
 
 <a name="work"></a>
 ## Work - AI, code, business
@@ -20,9 +20,15 @@
 * **C** [Ian Xiaohei Illustrations — Chinese Documentation Art](https://github.com/helloianneo/ian-xiaohei-illustrations) - Chinese illustration generation skill for documentation: 16:9 white background with hand-drawn style and colored annotations.  · [#design](Index-by-Tag#design) [#illustration](Index-by-Tag#illustration) [#codex-skill](Index-by-Tag#codex-skill)
 * **C** [What AI Developers Could Learn From Charles Bukowski](https://galjot.si/what-ai-developers-could-learn-from-charles-bukowski) - What Charles Bukowski's raw writing style teaches about authentic, unconventional thinking for AI developers.  · [#ai-philosophy](Index-by-Tag#ai-philosophy) [#writing](Index-by-Tag#writing) [#creativity](Index-by-Tag#creativity)
 
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **B** [Training a 125M-parameter Model to Autocomplete Piano](https://simedw.com/2026/08/20/midi-autocomplete/) - Training a 125M-parameter transformer to autocomplete MIDI piano in real time, achieving ~108 notes/sec inference speed.  · [#music-ai](Index-by-Tag#music-ai) [#midi-generation](Index-by-Tag#midi-generation) · [M](For-Maciek)
+
 <a name="fun"></a>
 ## Fun - hardware, retro, maker, video
 
+* **B** [Repair Café - Fix Your Broken Items](https://www.repaircafe.org/en/) - Worldwide network of community repair workshops where volunteers help fix electronics, furniture, and other items sustainably.  · [#repair-community](Index-by-Tag#repair-community) [#sustainability](Index-by-Tag#sustainability) · [M](For-Maciek)
 * **B** [Unity MCP — AI-Assisted Editor Control](https://github.com/CoplayDev/unity-mcp) - Unity Editor MCP bridge enables AI assistants to manage assets, control scenes, edit code, automate tasks.  · [#unity](Index-by-Tag#unity) [#mcp](Index-by-Tag#mcp) [#game-dev](Index-by-Tag#game-dev) · [M](For-Maciek)
 * **B** [Jailbroken Kindles with Tailscale](https://tailscale.com/blog/jailbroken-kindle-proxy-tun-modes) - Jailbroken Kindle networking with Tailscale: proxy modes, SSH access, and TUN support for device hacking.  · [#kindle](Index-by-Tag#kindle) [#networking](Index-by-Tag#networking) [#hardware-hack](Index-by-Tag#hardware-hack) · [M](For-Maciek)
 * **C** [Meshdiff — Compare 3D Model Versions](https://meshdiff.com/) - Free in-browser tool to diff 3D model versions, tracking material changes and dimensional drift automatically.  · [#3d-modeling](Index-by-Tag#3d-modeling) [#version-control](Index-by-Tag#version-control) [#tool](Index-by-Tag#tool) · [M](For-Maciek)
@@ -44,13 +50,3 @@
 **2026**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
 
 **Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki)
-* [ | Training a 125M-parameter Model to Autocomplete Piano | A few sound samples | Training a 125M-parameter Model to Autocomplete Piano - SimEdw's Blog](https://simedw.com/2026/08/20/midi-autocomplete/)
-
-
-
-* [ | Toss it?
-No way! | TIPS
-& TRICKS | Repair Café - Fix Your Broken Items](https://www.repaircafe.org/en/)
-
-
-

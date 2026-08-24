@@ -1,6 +1,6 @@
 # 2026 - index by category
 
-**Jump to:** [Work (143)](#work) · [Music (14)](#music) · [Fun (22)](#fun) · [Life (30)](#life)
+**Jump to:** [Work (143)](#work) · [Music (15)](#music) · [Fun (23)](#fun) · [Life (30)](#life)
 
 <a name="work"></a>
 ## Work - AI, code, business  (143)
@@ -150,7 +150,7 @@
 * **D** [Why XML Tags Are so Fundamental to Claude](https://glthr.com/XML-fundamental-to-Claude) - (unverified - page not reachable)  · [#claude](Index-by-Tag#claude) [#xml](Index-by-Tag#xml) [#prompt-engineering](Index-by-Tag#prompt-engineering) · [archived](https://web.archive.org/web/20260410112827/https://glthr.com/xml-fundamental-to-claude)
 
 <a name="music"></a>
-## Music - synths, MIDI, audio  (14)
+## Music - synths, MIDI, audio  (15)
 
 * **A** [Magenta RealTime 2: Open & Local Live Music Models](https://magenta.withgoogle.com/magenta-realtime-2) - Google's state-of-the-art open-source real-time music generation model for building interactive musical systems.  · [#music-ai](Index-by-Tag#music-ai) [#generative](Index-by-Tag#generative) [#real-time](Index-by-Tag#real-time) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
 * **A** [Claude Composer: Music Generation with AI](https://www.josh.ing/blog/claude-composer) - Experiments using Claude Code to compose original songs, music videos, and full albums from scratch.  · [#ai-music](Index-by-Tag#ai-music) [#music-generation](Index-by-Tag#music-generation) [#claude-code](Index-by-Tag#claude-code) · [M](For-Maciek)
@@ -158,6 +158,7 @@
 * **A** [Magenta RealTime 2: Open-Weights Live Music Model](https://github.com/magenta/magenta-realtime) - Google Magenta's open-source generative music model for real-time live performance.  · [#music-generation](Index-by-Tag#music-generation) [#ml](Index-by-Tag#ml) · [M](For-Maciek)
 * **A** [Tulip Creative Computer: Portable Python Synthesizer](https://github.com/shorepine/tulipcc) - Handheld Python-based synthesizer for composing live music and graphics.  · [#synth](Index-by-Tag#synth) [#music-hardware](Index-by-Tag#music-hardware) · [M](For-Maciek)
 * **A** [Training a Generative Kick Drum Model](https://www.zhinit.dev/blog/training-a-kick-drum-diffusion-model) - Guide to training diffusion models for drum synthesis on consumer GPUs.  · [#music-generation](Index-by-Tag#music-generation) [#diffusion](Index-by-Tag#diffusion) · [M](For-Maciek)
+* **B** [Training a 125M-parameter Model to Autocomplete Piano](https://simedw.com/2026/08/20/midi-autocomplete/) - Training a 125M-parameter transformer to autocomplete MIDI piano in real time, achieving ~108 notes/sec inference speed.  · [#music-ai](Index-by-Tag#music-ai) [#midi-generation](Index-by-Tag#midi-generation) · [M](For-Maciek)
 * **B** [Smart Ring MIDI Controller](https://github.com/mrfloydst/smartringmidi) - Convert wearable smart rings into MIDI controllers for music production and live performance.  · [#midi-controller](Index-by-Tag#midi-controller) [#music-hardware](Index-by-Tag#music-hardware) · [M](For-Maciek)
 * **B** [Smart Ring MIDI Controller](https://github.com/mrfloydst/smartringmidi/blob/main/bluetooth.html) - GitHub project using smart rings as wireless Bluetooth MIDI controllers for music production.  · [#midi](Index-by-Tag#midi) [#bluetooth](Index-by-Tag#bluetooth) [#wearable](Index-by-Tag#wearable) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
 * **B** [Perfect Bluetooth MIDI for Windows](https://news.ycombinator.com/item?id=47972888) - Hacker News discussion of cross-platform Bluetooth MIDI implementation for music production.  · [#midi](Index-by-Tag#midi) [#bluetooth](Index-by-Tag#bluetooth) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
@@ -168,9 +169,10 @@
 * **D** [Bad Gear: Behringer Model D](https://www.youtube.com/watch?v=UZi6twRFnjc) - (unverified - page not reachable)  · [#synth](Index-by-Tag#synth) [#gear-review](Index-by-Tag#gear-review) · [M](For-Maciek)
 
 <a name="fun"></a>
-## Fun - hardware, retro, maker, video  (22)
+## Fun - hardware, retro, maker, video  (23)
 
 * **B** [Sci.Electronics.Repair FAQ](https://www.repairfaq.org/) - Comprehensive electronics repair troubleshooting reference covering power supplies, CRT displays, components, and advanced diagnostic techniques.  · [#electronics-repair](Index-by-Tag#electronics-repair) [#troubleshooting](Index-by-Tag#troubleshooting) [#reference](Index-by-Tag#reference) · [M](For-Maciek)
+* **B** [Repair Café - Fix Your Broken Items](https://www.repaircafe.org/en/) - Worldwide network of community repair workshops where volunteers help fix electronics, furniture, and other items sustainably.  · [#repair-community](Index-by-Tag#repair-community) [#sustainability](Index-by-Tag#sustainability) · [M](For-Maciek)
 * **B** [DIY Lightbox Project](https://komputilo.nl/texts/lightbox/) - DIY lightbox project documentation: detailed guide to upgrading cheap lightboxes into attractive custom display devices.  · [#electronics](Index-by-Tag#electronics) [#maker](Index-by-Tag#maker) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
 * **B** [Modded Lightbox — LED Matrix Display](https://hackaday.com/2026/02/24/modded-lightbox-makes-for-attractive-led-matrix-display/) - LED matrix lightbox hack: converting cheap LED lightbox displays into customizable dynamic matrix display devices.  · [#electronics](Index-by-Tag#electronics) [#hardware-hack](Index-by-Tag#hardware-hack) [#led](Index-by-Tag#led) · [M](For-Maciek)
 * **B** [CadQuery Documentation](https://cadquery.readthedocs.io/en/latest/) - Python library for writing parametric 3D CAD designs as code; ideal for electronics and hardware projects.  · [#cad](Index-by-Tag#cad) [#python](Index-by-Tag#python) [#3d-modeling](Index-by-Tag#3d-modeling) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
