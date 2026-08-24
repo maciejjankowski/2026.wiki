@@ -1,6 +1,10 @@
 # Aug 2026
 
-21 links - Work 12 · Music 1 · Fun 5 · Life 3
+21 li
+
+* [ |  | Newest | debloat.dev — replace the junk](https://debloat.dev/)
+
+nks - Work 12 · Music 1 · Fun 5 · Life 3
 
 **On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
 
