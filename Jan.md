@@ -1,80 +1,86 @@
-worth checking:
+# Jan 2026
 
-* [ | Post-PARA: What Survived 4 Years of Real Use | Build, break, learn | Post-PARA: What Survived 4 Years of Real Use | Build, break, learn](https://cortwave.github.io/posts/post-para/)
-* [ | IKEA for software |  | IKEA for software | Tommaso Girotto](https://tommaso-girotto.co/blog/an-ikea-for-software)
-* [ | Your Friend's Guide to Agentic Engineering | TECH REFERENCED | Your Friend's Guide to Agentic Engineering](https://abrown.blog/posts/a-friends-guide-to-agentic-engineering/)
-* [ | Agent Psychosis: Are We Going Insane? | Our Little Dæmons | Agent Psychosis: Are We Going Insane? | Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org/2026/1/18/agent-psychosis/)
-* [ |  | People cannot "just pay attention" to (boring, routine) things | Chris's Wiki :: blog/tech/PeopleCannotPayAttention](https://utcc.utoronto.ca/~cks/space/blog/tech/PeopleCannotPayAttention)
-* [ | Kimi K2.5: Visual Agentic Intelligence ​ | Solution Found! | Kimi K2.5: Visual Agentic Intelligence | Technical Report](https://www.kimi.com/blog/kimi-k2-5.html)
-* [2nd Gen MIDI controller using Raspberry Pi Pico or Pico 2 | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | rheslip/Twisty-2-MIDIController: 2nd Gen MIDI controller using Raspberry Pi Pico or Pico 2](https://github.com/rheslip/Twisty-2-MIDIController)
-* [ | skill.md: An open standard for agent skills | What belongs in skill.md | skill.md: An open standard for agent skills](https://www.mintlify.com/blog/skill-md)
-* [REPORTSEPTEMBER 2009
-Differential Sensitivity to Human Communication in Dogs, Wolves, and Human Infants
-TECHNICAL RESPONSEJULY 2010
-Response to Comments on “Differential Sensitivity to Human Communication in Dogs, Wolves, and Human Infants”
-TECHNICAL COMMENTJULY 2010
-Comment on “Differential Sensitivity to Human Communication in Dogs, Wolves, and Human Infants”
-REPORTOCTOBER 2010
-Evidence for a Collective Intelligence Factor in the Performance of Human Groups
-SPONSORED WEBINAR SCIENCE AND LIFE 18 DEC 2025
-Building a global community for rare disease: Accelerating treatments, access, and collaboration | Recent discoveries on the acquisition of the highest levels of human performance | Editor’s summary | Recent discoveries on the acquisition of the highest levels of human performance | Science](https://www.science.org/doi/abs/10.1126/science.adt7790)
-* [ | Why talking to LLMs has improved my thinking | Much of what we know is tacit | Why talking to LLMs has improved my thinking – Vallified](https://philipotoole.com/why-talking-to-llms-has-improved-my-thinking/)
-* [ | Pushing Qwen3-Max-Thinking Beyond its Limits | Introduction | Qwen](https://qwen.ai/blog?id=qwen3-max-thinking)
-* [A native command-line interface for working with Apple Core ML models on macOS | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | schappim/coreml-cli: A native command-line interface for working with Apple Core ML models on macOS](https://github.com/schappim/coreml-cli)
-* [ | sweepai
-/
-sweep-next-edit-1.5B 
-like
-172
-Follow
-Sweep AI
-57 | Model Description | sweepai/sweep-next-edit-1.5B · Hugging Face](https://huggingface.co/sweepai/sweep-next-edit-1.5B)
-* [ | Design Thinking Books You Must Read (updated) | Design Thinking Books | Design Thinking Books You Must Read (updated)](https://www.designorate.com/design-thinking-books/)
-* [🌐 The open-source Agentic browser; privacy-first alternative to ChatGPT Atlas, Perplexity Comet, Dia. | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | browseros-ai/BrowserOS: 🌐 The open-source Agentic browser; privacy-first alternative to ChatGPT Atlas, Perplexity Comet, Dia.](https://github.com/browseros-ai/BrowserOS)
-* [ | Qwen3-TTS Family is Now Open Sourced: Voice Design, Clone, and Generation! | Model List | Qwen](https://qwen.ai/blog?id=qwen3tts-0115)
-* [ | Good To Go | The Problem No One Talks About | Good To Go | Deterministic PR readiness detection for AI coding agents](https://dsifry.github.io/goodtogo/)
-* [ | interface-design | Installation | interface-design · Claude Code Plugin](https://interface-design.dev/)
-* [Algorithm powering the For You feed on X | Search code, repositories, users, issues, pull requests... | Navigation Menu | xai-org/x-algorithm: Algorithm powering the For You feed on X](https://github.com/xai-org/x-algorithm)
-* [ | A Social Filesystem | #
-Why Files Are Awesome | A Social Filesystem — overreacted](https://overreacted.io/a-social-filesystem/)
-* [ | From Zero to QED | Keyboard shortcuts | Introduction - From Zero to QED](https://sdiehl.github.io/zero-to-qed/01_introduction.html)
-* [ | Structured LLM outputs | Structured LLM outputs | Structured LLM outputs](https://nanonets.com/cookbooks/structured-llm-outputs)
-* [ | Skills | INSTALL IN ONE COMMAND | The Agent Skills Directory](https://skills.sh/)
-* [ | The Agentic AI Handbook: Production-Ready Patterns | # The Christmas That Changed Everything | The Agentic AI Handbook: Production-Ready Patterns - Log - nibzard](https://www.nibzard.com/agentic-handbook)
-* [ | Every tool to handle
-PDFs | Featured Workflows | pdfwithlove - The Private Alternative to iLovePDF & Smallpdf](https://pdfwithlove.netlify.app/)
-* [ | THE ECLECTIC LIGHT COMPANY | 25Comments | Can you slim macOS down? – The Eclectic Light Company](https://eclecticlight.co/2026/01/21/can-you-slim-macos-down/)
-* [ | Neural Networks: Zero to Hero | Syllabus | Neural Networks: Zero To Hero](https://karpathy.ai/zero-to-hero.html)
-* [ |  | The Gentle Seduction | ](http://www.skyhunter.com/marcs/GentleSeduction.html)
-* [ | Search code, repositories, users, issues, pull requests... | Navigation Menu | vibesbench/docs/ai-sycophancy-panic.md at main · firasd/vibesbench](https://github.com/firasd/vibesbench/blob/main/docs/ai-sycophancy-panic.md)
-* [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | ahujasid/ableton-mcp](https://github.com/ahujasid/ableton-mcp?tab=readme-ov-file)
-* [ |  |  | Show HN: I used AI to recreate a $4000 piece of audio hardware as a plugin | Hacker News](https://news.ycombinator.com/item?id=46471648)
-* [ | The creator of Claude Code just revealed his workflow, and developers are losing their minds | How running five AI agents at once turns coding into a real-time strategy game | The creator of Claude Code just revealed his workflow, and developers are losing their minds | VentureBeat](https://venturebeat.com/technology/the-creator-of-claude-code-just-revealed-his-workflow-and-developers-are)
-* [ | The Napoleon Technique: Postponing Things to Increase Productivity | History of the Napoleon technique | The Napoleon Technique: Postponing Things to Increase Productivity – Effectiviology](https://effectiviology.com/napoleon/)
-* [ | Emergent Behavior: When Skills Combine |  | Emergent Behavior: When Skills Combine - Vibe and Scribe](https://vibeandscribe.xyz/posts/2026-01-07-emergent-behavior.html)
-* [ | Sparrow-1: Human-Level Conversational Timing in Real-Time Voice | Timing Is the Hard Part | Sparrow-1: Human-Level Conversational Timing in Real-Time Voice](https://www.tavus.io/post/sparrow-1-human-level-conversational-timing-in-real-time-voice)
-* [Eigent: The Open Source Cowork Desktop to Unlock Your Exceptional Productivity. | Search code, repositories, users, issues, pull requests... | Navigation Menu | eigent-ai/eigent: Eigent: The Open Source Cowork Desktop to Unlock Your Exceptional Productivity.](https://github.com/eigent-ai/eigent)
-* [ |  | Stop using natural language interfaces | Stop using natural language interfaces - Tidepool Heavy Industries](https://tidepool.leaflet.pub/3mcbegnuf2k2i)
-* [ | Best Practices for AI-Assisted Coding with Claude Code | Table of Contents | Best Practices for AI-Assisted Coding with Claude Code](https://antjanus.com/ai/claude-code-best-practices)
-* [ |  |  | Ask HN: How are you doing RAG locally? | Hacker News](https://news.ycombinator.com/item?id=46616529)
-* [ |  |  | Show HN: MailPilot – Freedom to go anywhere while your agents work | Hacker News](https://news.ycombinator.com/item?id=46629191)
-* [Browser automation via CLI — for humans and agents | Search code, repositories, users, issues, pull requests... | Navigation Menu | cosinusalpha/webctl: Browser automation via CLI — for humans and agents](https://github.com/cosinusalpha/webctl)
-* [ | Disaster planning for regular folks | 1. Introduction [link] | Disaster planning for regular folks: level-headed prepping tips](https://lcamtuf.coredump.cx/prep/index-old.shtml)
-* [ | Claude Code with Anthropic API compatibility | January 16, 2026 | Claude Code with Anthropic API compatibility · Ollama Blog](https://ollama.com/blog/claude)
-* [ |  | Naciśnij na znak zapytania, żeby zobaczyć skróty klawiszowe.
-Zobacz skróty klawiszowe | (10) xxchan w serwisie X: „Prompts, Now Programmable” / X](https://x.com/xiaoxxchan/status/2011825791408226618)
-* [ | AI in Rollercoaster Tycoon | We Put Claude Code in Rollercoaster Tycoon | AI Plays Rollercoaster Tycoon](https://labs.ramp.com/rct)
-* [ | I Cut My Docker Image by 99.7% (846MB to 2.5MB). Here Is the Full Breakdown | The Real Problem: Choosing the Wrong Base Image | Hexplain | Write. Discuss. Get Hired By Your Work](https://www.hexplain.space/blog/42ZscpWSpYhH1vIhfMIY)
-* [ | Pocket TTS | Kyutai Pocket TTS | Pocket TTS: a high-quality TTS with voice cloning that runs on CPU](https://kyutai.org/blog/2026-01-13-pocket-tts)
-* [Lock picking robot | Search code, repositories, users, issues, pull requests... | Navigation Menu | etinaude/Lock-Picking-Robot: Lock picking robot](https://github.com/etinaude/Lock-Picking-Robot)
-* [ | Chroma Explorer | Features | Chroma Explorer - Modern ChromaDB Desktop Client](https://www.chroma-explorer.com/)
-* [ |  |  | Show HN: Engineering Schizophrenia: Trusting yourself through Byzantine faults | Hacker News](https://news.ycombinator.com/item?id=46580652)
-* [The Tulip Creative Computer - a portable Python synthesizer for music and graphics | Search code, repositories, users, issues, pull requests... | Navigation Menu | shorepine/tulipcc: The Tulip Creative Computer - a portable Python synthesizer for music and graphics](https://github.com/shorepine/tulipcc)
-* [A free, open source, and extensible speech-to-text application that works completely offline. | Search code, repositories, users, issues, pull requests... | Navigation Menu | cjpais/Handy: A free, open source, and extensible speech-to-text application that works completely offline.](https://github.com/cjpais/Handy)
-* [No description, website, or topics provided. | Search code, repositories, users, issues, pull requests... | Navigation Menu | ahujasid/ableton-mcp](https://github.com/ahujasid/ableton-mcp?tab=readme-ov-file)
-* [ |  |  | Voice Composer](https://dioptre.github.io/tidal/)
-* [A command-line tool to download photos from iCloud | Search code, repositories, users, issues, pull requests... | Navigation Menu | icloud-photos-downloader/icloud_photos_downloader: A command-line tool to download photos from iCloud](https://github.com/icloud-photos-downloader/icloud_photos_downloader)
+55 links - Work 39 · Music 5 · Fun 3 · Life 8
 
-* [A lightweight text-to-speech model with zero-shot voice cloning | Search code, repositories, users, issues, pull requests... | Navigation Menu | samuel-vitorino/sopro: A lightweight text-to-speech model with zero-shot voice cloning](https://github.com/samuel-vitorino/sopro)
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
 
-[[nSENS]]
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Claude Code Creator's Multi-Agent Workflow](https://venturebeat.com/technology/the-creator-of-claude-code-just-revealed-his-workflow-and-developers-are) - Boris Cherny reveals running 5 AI agents simultaneously, transforming coding into strategy game.  · [#claude-code](Index-by-Tag#claude-code) [#ai-workflow](Index-by-Tag#ai-workflow) [#multi-agent](Index-by-Tag#multi-agent)
+* **A** [Emergent Behavior: When Skills Combine](https://vibeandscribe.xyz/posts/2026-01-07-emergent-behavior.html) - How Claude Code skills interact to create emergent capabilities beyond individual skill scope.  · [#claude-code](Index-by-Tag#claude-code) [#skills](Index-by-Tag#skills) [#emergent-behavior](Index-by-Tag#emergent-behavior)
+* **A** [Good To Go: PR Readiness Detection](https://dsifry.github.io/goodtogo/) - Deterministic tool for detecting when AI-generated code is actually ready for pull request.  · [#ai-coding](Index-by-Tag#ai-coding) [#code-quality](Index-by-Tag#code-quality) [#ci-cd](Index-by-Tag#ci-cd)
+* **A** [Your Friend's Guide to Agentic Engineering](https://abrown.blog/posts/a-friends-guide-to-agentic-engineering/) - No-BS practical guide to what actually works in AI agent development, opinionated and free.  · [#ai-agents](Index-by-Tag#ai-agents) [#agent-patterns](Index-by-Tag#agent-patterns) [#engineering](Index-by-Tag#engineering)
+* **A** [The Agentic AI Handbook: Production-Ready Patterns](https://www.nibzard.com/agentic-handbook) - Comprehensive guide to 113 production-informed patterns for building reliable AI agents.  · [#ai-agents](Index-by-Tag#ai-agents) [#patterns](Index-by-Tag#patterns) [#production](Index-by-Tag#production)
+* **A** [Structured LLM Outputs Cookbook](https://nanonets.com/cookbooks/structured-llm-outputs) - Practical guide for reliably extracting structured data like JSON and XML from LLMs.  · [#llm-engineering](Index-by-Tag#llm-engineering) [#structured-output](Index-by-Tag#structured-output) [#patterns](Index-by-Tag#patterns)
+* **A** [Best Practices for AI-Assisted Coding with Claude Code](https://antjanus.com/ai/claude-code-best-practices) - Battle-tested practices from 18 months of Claude Code in production environments.  · [#claude-code](Index-by-Tag#claude-code) [#best-practices](Index-by-Tag#best-practices)
+* **A** [interface-design: Claude Code Plugin](https://interface-design.dev/) - Claude Code plugin to stop re-deciding UI design choices in every conversation.  · [#claude-code](Index-by-Tag#claude-code) [#design-systems](Index-by-Tag#design-systems) [#plugins](Index-by-Tag#plugins)
+* **A** [webctl: Browser Automation via CLI](https://github.com/cosinusalpha/webctl) - CLI tool for browser automation that AI agents can drive programmatically.  · [#cli-tools](Index-by-Tag#cli-tools) [#browser-automation](Index-by-Tag#browser-automation)
+* **A** [Ollama: Claude Code with Anthropic API Compatibility](https://ollama.com/blog/claude) - Run local open models with Claude Code using Anthropic Messages API.  · [#local-llm](Index-by-Tag#local-llm) [#claude-code](Index-by-Tag#claude-code) · [M](For-Maciek)
+* **B** [PDF With Love: 63 Free Privacy-First PDF Tools](https://pdfwithlove.netlify.app/) - Browser-based PDF utilities (merge, convert, sign, OCR) with zero uploads or account requirements.  · [#pdf-tools](Index-by-Tag#pdf-tools) [#privacy](Index-by-Tag#privacy) [#utilities](Index-by-Tag#utilities)
+* **B** [Why Talking to LLMs Improved My Thinking](https://philipotoole.com/why-talking-to-llms-has-improved-my-thinking/) - Personal reflection on how conversing with LLMs clarifies tacit knowledge and sharpens reasoning.  · [#llm-collaboration](Index-by-Tag#llm-collaboration) [#thinking-tools](Index-by-Tag#thinking-tools) [#ai-workflow](Index-by-Tag#ai-workflow)
+* **B** [AI Sycophancy Panic: When Models Can't Disagree](https://github.com/firasd/vibesbench/blob/main/docs/ai-sycophancy-panic.md) - Document exploring concerns about AI models being overly agreeable and lacking skepticism.  · [#ai-alignment](Index-by-Tag#ai-alignment) [#model-behavior](Index-by-Tag#model-behavior) [#sycophancy](Index-by-Tag#sycophancy)
+* **B** [BrowserOS: Open-Source Agentic Browser](https://github.com/browseros-ai/BrowserOS) - Privacy-first open-source browser with agentic capabilities, alternative to ChatGPT Atlas.  · [#ai-agents](Index-by-Tag#ai-agents) [#browser](Index-by-Tag#browser) [#privacy](Index-by-Tag#privacy)
+* **B** [Kimi K2.5: Visual Agentic Intelligence](https://www.kimi.com/blog/kimi-k2-5.html) - Kimi model announcement featuring visual understanding and agentic reasoning capabilities.  · [#llm-models](Index-by-Tag#llm-models) [#vision](Index-by-Tag#vision) [#ai-agents](Index-by-Tag#ai-agents)
+* **B** [Sparrow-1: Real-Time Conversational Timing AI](https://www.tavus.io/post/sparrow-1-human-level-conversational-timing-in-real-time-voice) - Specialized audio model predicting when to listen, wait, or speak in natural conversation.  · [#voice-ai](Index-by-Tag#voice-ai) [#conversational-ai](Index-by-Tag#conversational-ai) [#audio](Index-by-Tag#audio)
+* **B** [Agent Psychosis: Are We Going Insane?](https://lucumr.pocoo.org/2026/1/18/agent-psychosis/) - Armin Ronacher's critique of current trends and hype in the AI agent building community.  · [#ai-agents](Index-by-Tag#ai-agents) [#tech-culture](Index-by-Tag#tech-culture) [#criticism](Index-by-Tag#criticism)
+* **B** [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) - Andrej Karpathy's comprehensive course building neural networks from scratch to GPT.  · [#machine-learning](Index-by-Tag#machine-learning) [#education](Index-by-Tag#education) [#neural-networks](Index-by-Tag#neural-networks)
+* **B** [coreml-cli: Apple Core ML Command-Line Interface](https://github.com/schappim/coreml-cli) - Native CLI tool for working with Apple Core ML machine learning models on macOS.  · [#machine-learning](Index-by-Tag#machine-learning) [#apple-tools](Index-by-Tag#apple-tools) [#cli-tools](Index-by-Tag#cli-tools)
+* **B** [Stop Using Natural Language Interfaces](https://tidepool.leaflet.pub/3mcbegnuf2k2i) - Essay questioning when natural language should be the UI choice for AI tools.  · [#ai-ux](Index-by-Tag#ai-ux) [#interface-design](Index-by-Tag#interface-design)
+* **B** [skill.md: Open Standard for Agent Skills](https://www.mintlify.com/blog/skill-md) - Open standard for documenting and defining AI agent capabilities and skills.  · [#ai-agents](Index-by-Tag#ai-agents) [#documentation](Index-by-Tag#documentation) [#standards](Index-by-Tag#standards)
+* **B** [X Algorithm: For You Feed Implementation](https://github.com/xai-org/x-algorithm) - Elon Musk's open-sourced recommendation algorithm powering X's For You feed.  · [#algorithms](Index-by-Tag#algorithms) [#social-media](Index-by-Tag#social-media) [#recommendation](Index-by-Tag#recommendation)
+* **B** [Eigent: Open Source Cowork Desktop](https://github.com/eigent-ai/eigent) - Local, free alternative to Claude Code for offline AI-assisted development.  · [#llm-dev](Index-by-Tag#llm-dev) [#local-first](Index-by-Tag#local-first) [#coding](Index-by-Tag#coding)
+* **B** [Ask HN: How Are You Doing RAG Locally?](https://news.ycombinator.com/item?id=46616529) - Discussion thread on local RAG implementations with minimal dependencies.  · [#rag](Index-by-Tag#rag) [#local-llm](Index-by-Tag#local-llm)
+* **B** [Chroma Explorer: Desktop GUI for ChromaDB](https://www.chroma-explorer.com/) - Native macOS GUI for browsing, querying, and managing vector databases.  · [#vector-db](Index-by-Tag#vector-db) [#gui-tools](Index-by-Tag#gui-tools)
+* **B** [Handy: Free Offline Speech-to-Text](https://github.com/cjpais/Handy) - Open-source STT application that transcribes speech completely offline.  · [#stt](Index-by-Tag#stt) [#local-ai](Index-by-Tag#local-ai)
+* **B** [Hexplain: Technical Writing and Career Discovery](https://www.hexplain.space/blog/42ZscpWSpYhH1vIhfMIY) - Platform to publish technical work and get hired directly by companies.  · [#career](Index-by-Tag#career) [#technical-writing](Index-by-Tag#technical-writing)
+* **B** [Qwen3-TTS: Open Source Voice Generation](https://qwen.ai/blog?id=qwen3tts-0115) - Qwen's open-source family of text-to-speech and voice cloning models.  · [#text-to-speech](Index-by-Tag#text-to-speech) [#voice-ai](Index-by-Tag#voice-ai) [#open-source-ai](Index-by-Tag#open-source-ai)
+* **B** [Skills.sh: Agent Skills Directory](https://skills.sh/) - Registry and discovery platform for AI agent skills and capabilities.  · [#ai-agents](Index-by-Tag#ai-agents) [#skills](Index-by-Tag#skills) [#registry](Index-by-Tag#registry)
+* **B** [Pocket TTS: High-Quality Text-to-Speech with Voice Cloning](https://kyutai.org/blog/2026-01-13-pocket-tts) - CPU-based TTS with zero-shot voice cloning from Kyutai research lab.  · [#tts](Index-by-Tag#tts) [#voice-cloning](Index-by-Tag#voice-cloning)
+* **B** [Sopro: Lightweight Text-to-Speech with Voice Cloning](https://github.com/samuel-vitorino/sopro) - Lightweight TTS model with zero-shot voice cloning capabilities.  · [#tts](Index-by-Tag#tts) [#voice-cloning](Index-by-Tag#voice-cloning)
+* **C** [IKEA for Software: Modular IoT Platforms](https://tommaso-girotto.co/blog/an-ikea-for-software) - Explores modularity and composability in IoT software platforms using solar mini-grid example.  · [#product-design](Index-by-Tag#product-design) [#architecture](Index-by-Tag#architecture) [#modularity](Index-by-Tag#modularity)
+* **C** [Qwen3-Max-Thinking: Extended Reasoning](https://qwen.ai/blog?id=qwen3-max-thinking) - Qwen3 Max model with extended thinking capabilities for deeper reasoning and problem-solving.  · [#llm-models](Index-by-Tag#llm-models) [#reasoning](Index-by-Tag#reasoning) [#extended-thinking](Index-by-Tag#extended-thinking)
+* **C** [Sweep Next Edit: Code Modification Model](https://huggingface.co/sweepai/sweep-next-edit-1.5B) - Sweep AI's 1.5B parameter model specialized for automated code editing and modifications.  · [#code-generation](Index-by-Tag#code-generation) [#ai-coding](Index-by-Tag#ai-coding) [#models](Index-by-Tag#models)
+* **C** [From Zero to QED: Formal Proof in Lean 4](https://sdiehl.github.io/zero-to-qed/01_introduction.html) - Informal introduction to formal methods and theorem proving using Lean 4.  · [#formal-methods](Index-by-Tag#formal-methods) [#lean-4](Index-by-Tag#lean-4) [#proof-systems](Index-by-Tag#proof-systems)
+* **C** [Show HN: MailPilot — Autonomous Email Agents](https://news.ycombinator.com/item?id=46629191) - AI agents for email automation that work while you travel.  · [#ai-agents](Index-by-Tag#ai-agents) [#automation](Index-by-Tag#automation)
+* **D** [A Social Filesystem](https://overreacted.io/a-social-filesystem/) - (unverified - page not reachable)  · [#filesystem](Index-by-Tag#filesystem) [#social-computing](Index-by-Tag#social-computing)
+* **D** [Engineering Schizophrenia: Byzantine Faults](https://news.ycombinator.com/item?id=46580652) - (unverified - page not reachable)  · [#distributed-systems](Index-by-Tag#distributed-systems) [#resilience](Index-by-Tag#resilience)
+* **D** [Prompts Now Programmable](https://x.com/xiaoxxchan/status/2011825791408226618) - (unverified - page not reachable)  · [#prompt-eng](Index-by-Tag#prompt-eng)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [ableton-mcp: Control Ableton Live with Claude](https://github.com/ahujasid/ableton-mcp?tab=readme-ov-file) - MCP integration allowing Claude to create tracks, arrange clips, and compose in Ableton Live.  · [#music-production](Index-by-Tag#music-production) [#daw](Index-by-Tag#daw) [#mcp](Index-by-Tag#mcp) [#ai-music](Index-by-Tag#ai-music) · [M](For-Maciek)
+* **A** [Tulip Creative Computer: Portable Python Synthesizer](https://github.com/shorepine/tulipcc) - Handheld Python-based synthesizer for composing live music and graphics.  · [#synth](Index-by-Tag#synth) [#music-hardware](Index-by-Tag#music-hardware) · [M](For-Maciek)
+* **B** [Show HN: AI-Recreated $4000 Audio Hardware Plugin](https://news.ycombinator.com/item?id=46471648) - Hacker News discussion of using AI to recreate expensive audio hardware as digital plugin.  · [#audio-dsp](Index-by-Tag#audio-dsp) [#ai-audio](Index-by-Tag#ai-audio) [#music-tools](Index-by-Tag#music-tools) · [M](For-Maciek)
+* **B** [Twisty 2: MIDI Controller with Raspberry Pi Pico](https://github.com/rheslip/Twisty-2-MIDIController) - DIY second-generation MIDI controller using Raspberry Pi Pico or Pico 2 microcontroller.  · [#midi-controller](Index-by-Tag#midi-controller) [#diy-hardware](Index-by-Tag#diy-hardware) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+* **B** [Voice Composer: Sing to MIDI](https://dioptre.github.io/tidal/) - Web app converting singing and voice input into MIDI note sequences.  · [#midi](Index-by-Tag#midi) [#music-input](Index-by-Tag#music-input) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [AI Plays Rollercoaster Tycoon with Claude Code](https://labs.ramp.com/rct) - Claude autonomously manages a theme park, placing rides and generating CFO reports.  · [#claude-code](Index-by-Tag#claude-code) [#game-ai](Index-by-Tag#game-ai) · [M](For-Maciek)
+* **C** [The Gentle Seduction](http://www.skyhunter.com/marcs/GentleSeduction.html) - 1989 science fiction story exploring human-AI interaction through personal relationship.  · [#sci-fi](Index-by-Tag#sci-fi) [#ai-fiction](Index-by-Tag#ai-fiction) [#speculative](Index-by-Tag#speculative)
+* **C** [Lock-Picking Robot](https://github.com/etinaude/Lock-Picking-Robot) - Open-source project building an automated lock-picking electromechanical device.  · [#robotics](Index-by-Tag#robotics) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Acquisition of Highest Levels of Human Performance](https://www.science.org/doi/abs/10.1126/science.adt7790) - Science journal literature review on what creates world-class achievement across different domains.  · [#human-performance](Index-by-Tag#human-performance) [#learning](Index-by-Tag#learning) [#research](Index-by-Tag#research) · [archived](https://web.archive.org/web/20260517203253/https://www.science.org/doi/abs/10.1126/science.adt7790)
+* **B** [Post-PARA: What Survived 4 Years of Real Use](https://cortwave.github.io/posts/post-para/) - Evolution and refinement of PARA note-taking system after years of practical task management.  · [#productivity](Index-by-Tag#productivity) [#note-taking](Index-by-Tag#note-taking) [#task-management](Index-by-Tag#task-management)
+* **B** [The Napoleon Technique: Strategic Postponement](https://effectiviology.com/napoleon/) - Productivity technique of deferring tasks likely to resolve themselves without intervention.  · [#productivity](Index-by-Tag#productivity) [#decision-making](Index-by-Tag#decision-making) [#technique](Index-by-Tag#technique)
+* **B** [Disaster Planning for Regular Folks](https://lcamtuf.coredump.cx/prep/index-old.shtml) - Level-headed emergency preparedness guide with practical, data-backed tips.  · [#preparedness](Index-by-Tag#preparedness) [#planning](Index-by-Tag#planning)
+* **B** [iCloud Photos Downloader: CLI Tool](https://github.com/icloud-photos-downloader/icloud_photos_downloader) - Command-line tool to batch download all photos from iCloud account.  · [#cli-tools](Index-by-Tag#cli-tools) [#backup](Index-by-Tag#backup)
+* **C** [Design Thinking Books You Must Read](https://www.designorate.com/design-thinking-books/) - Curated list of design thinking books and papers for understanding methodology and principles.  · [#design-thinking](Index-by-Tag#design-thinking) [#books](Index-by-Tag#books) [#methodology](Index-by-Tag#methodology)
+* **C** [Can You Slim macOS Down?](https://eclecticlight.co/2026/01/21/can-you-slim-macos-down/) - Guide to reducing background processes and optimizing macOS, focusing on Time Machine tuning.  · [#macos](Index-by-Tag#macos) [#system-optimization](Index-by-Tag#system-optimization) [#administration](Index-by-Tag#administration)
+* **D** [You Can't Force Attention on Boring Tasks](https://utcc.utoronto.ca/~cks/space/blog/tech/PeopleCannotPayAttention) - (unverified - page not reachable)  · [#productivity](Index-by-Tag#productivity) [#attention](Index-by-Tag#attention) [#psychology](Index-by-Tag#psychology)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2026**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki)

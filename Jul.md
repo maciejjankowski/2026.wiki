@@ -1,213 +1,81 @@
-worth checking:
-
-
-
-* [ |  | Bad Gear - Behringer Model D | Bad Gear - Behringer Model D - YouTube](https://www.youtube.com/watch?v=UZi6twRFnjc)
-
-
-
-* [ |  | Tier-Listing ALL MY GEAR | Tier-Listing ALL MY GEAR - YouTube](https://www.youtube.com/watch?v=CF_qpa9yhdQ)
-
-
-
-* [ | The Beam Engine | Steam | How a Beam Engine Works — An Interactive Guide](https://glinscott.github.io/beam-engine/)
-
-
-
-* [ | Guardian Angels: LLM Personalization for Productivity and Security | MODE-COLLAPSE | Guardian Angels: LLM Personalization for Productivity and Security · Gwern.net](https://gwern.net/guardian-angel)
-
-
-
-* [ |  |  | Thanks HN for 15 years of support and helping me find my life's work | Hacker News](https://news.ycombinator.com/item?id=48949551)
-
-
-
-* [ |  |  | Show HN: I replaced a $120k bowling center system with $1,600 in ESP32s | Hacker News](https://news.ycombinator.com/item?id=48968606)
-
-
-
-* [ | Terence McKenna's Mega Bad Trip | How the Trip Went Down | Terence McKenna's Mega Bad Trip | Psychedelics-Community](https://psychedelics.community/cultural-icons/terence-mckennas-mega-bad-trip)
-
-
-
-* [ | transcribe.cpp | Motivation | Project - transcribe.cpp](https://workshop.cjpais.com/projects/transcribe-cpp)
-
-
-
-* [ | speak into any text field | Free | Handy](https://handy.computer/)
-
-
-
-* [ | pico-usb-wifi firmware converts the Raspberry Pi Pico W into a driverless USB WiFi adapter | Post navigation | pico-usb-wifi firmware converts the Raspberry Pi Pico W into a driverless USB WiFi adapter - CNX Software](https://www.cnx-software.com/2026/07/16/pico-usb-wifi-converts-the-raspberry-pi-pico-w-into-a-driverless-usb-wifi-adapter/)
-
-
-
-* [ | Decoy Font | Download Decoy Font | Decoy Font: A TTF font that hides what you type](https://www.mixfont.com/experiments/decoy-font)
-
-
-
-* [ | immersive linear algebra |  | Immersive Math](https://immersivemath.com/ila/)
-
-
-
-* [ | How To Train a Generative Kick Drum Model on Your Old Linux Desktop With 6GB of VRAM | The Big Picture. 3 Representations. 3 Models. 1 Pipeline | zhinit](https://www.zhinit.dev/blog/training-a-kick-drum-diffusion-model)
-
-
-
-* [ | 000 000 | Open PairDrop on other devices to send files | PairDrop | Transfer Files Cross-Platform. No Setup, No Signup.](https://pairdrop.net/)
-
-
-
-* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | ronak-create/FableCut: Zero-dependency browser video editor that AI agents can drive — JSON timeline, MCP + REST, live-reloading UI](https://github.com/ronak-create/FableCut)
-
-
-
-* [ | Read This First | On this page | Read This First | Chatto](https://docs.chatto.run/guides/deployment/read-this-first/)
-
-
-
-* [ | Flint: A Visualization Language for the AI Era | 1.
-Specify with semantic types | Flint: A Visualization Language for the AI Era](https://microsoft.github.io/flint-chart/#/)
-
-
-
-* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | livekit/livekit: End-to-end realtime stack for connecting humans and AI](https://github.com/livekit/livekit)
-
-
-
-* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | linuxrebel/DocuBrowser: This does for Documents what repo-browser does for repos. A local AI powered Document search engine](https://github.com/linuxrebel/DocuBrowser)
-
-
-
-* [ | Introducing LongCat-2.0 | Architecture | Introducing LongCat-2.0](https://longcat.chat/blog/longcat-2.0/)
-
-
-
-* [ | Krea 2 Technical Report | Introduction | Krea 2 Technical Report - Krea](https://www.krea.ai/blog/krea-2-technical-report)
-
-
-
-* [ | Blogging Can Just Be Stating The Obvious |  | Blogging Can Just Be Stating The Obvious - Jim Nielsen’s Blog](https://blog.jim-nielsen.com/2026/blogging-stating-the-obvious/)
-
-
-
-* [ | Claude for Creative Work | Connecting Claude to creative tools | Claude for Creative Work \ Anthropic](https://www.anthropic.com/news/claude-for-creative-work)
-
-
-
-* [ | You're probably using Agent Skills wrong | What are Skills | You're probably using Agent Skills wrong](https://notes.ansonbiggs.com/youre-probably-using-agent-skills-wrong/)
-
-
-
-* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | raiyanyahya/recall: Stop wasting tokens and re-explaining your project every session. Recall gives Claude Code durable memory — entirely offline.](https://github.com/raiyanyahya/recall)
-
-
-
-* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | magenta/magenta-realtime: Magenta RealTime 2: An Open-Weights Live Music Model](https://github.com/magenta/magenta-realtime)
-
-
-
-* [ | Magenta RealTime 2: Open & Local Live Music Models | A live music model with lower latency and expanded control | Magenta RealTime 2: Open & Local Live Music Models](https://magenta.withgoogle.com/magenta-realtime-2)
-
-
-
-* [ | Search code, repositories, users, issues, pull requests... | Use saved searches to filter your results more quickly | smartringmidi/bluetooth.html at main · mrfloydst/smartringmidi](https://github.com/mrfloydst/smartringmidi/blob/main/bluetooth.html)
-
-
-
-* [ | HACKADAY | 3 THOUGHTS ON “CHEAP SMART RING BECOMES MIDI CONTROLLER” | Cheap Smart Ring Becomes MIDI Controller | Hackaday](https://hackaday.com/2026/01/31/cheap-smart-ring-becomes-midi-controller/)
-
-
-
-* [ | U of T researchers demonstrate AI worm could target any online device | Main menu tools | U of T researchers demonstrate AI worm could target any online device | University of Toronto](https://www.utoronto.ca/news/u-t-researchers-demonstrate-ai-worm-could-target-any-online-device)
-
-
-
-* [ | Computer Science > Cryptography and Security | Submission history | [2605.22001] Blind Spots in the Guard: How Domain-Camouflaged Injection Attacks Evade Detection in Multi-Agent LLM Systems](https://arxiv.org/abs/2605.22001)
-
-
-
-* [ | Codex-maxxing¶ | Durable threads¶ | Codex-maxxing - Jason Liu](https://jxnl.co/writing/2026/05/10/codex-maxxing/)
-
-
-
-* [ | Agent Skills | MAY 3, 2026 | AddyOsmani.com - Agent Skills](https://addyosmani.com/blog/agent-skills/)
-
-
-
-* [ | It’s Possible to Learn in Our Sleep. Should We? | We and our partners process data for the following purposes | It’s Possible to Learn in Our Sleep. Should We? | The New Yorker](https://www.newyorker.com/culture/annals-of-inquiry/its-possible-to-learn-in-our-sleep-should-we)
-
-
-
-* [ | The 1960s Art School Experiment That Redefined Creativity | Paying My Respects to a Linguistic Virtuoso | The 1960s Art School Experiment That Redefined Creativity | The MIT Press Reader](https://thereader.mitpress.mit.edu/the-1960s-art-school-experiment-that-redefined-creativity/)
-
-
-
-* [ | How people ask Claude for personal guidance | What kinds of guidance do people seek from Claude? | How people ask Claude for personal guidance \ Anthropic](https://www.anthropic.com/research/claude-personal-guidance)
-
-
-
-* [ |  |  | Show HN: Perfect Bluetooth MIDI for Windows | Hacker News](https://news.ycombinator.com/item?id=47972888)
-
-
-
-* [ | Arlo Bishop |  | Your Company Is a Skill Now - Arlo Bishop](https://arlo.substack.com/p/your-company-is-a-skill-now)
-
-
-
-* [ | Dr Peter Sjöstedt-Hughes | Philosopher of Mind and Metaphysics | A. J. Ayer – ‘What I Saw When I Was Dead’ | Dr Peter Sjöstedt-Hughes](https://www.philosopher.eu/others-writings/a-j-ayer-what-i-saw-when-i-was-dead/)
-
-
-
-* [ | CadQuery Documentation | Quick Links | CadQuery Documentation — CadQuery Documentation](https://cadquery.readthedocs.io/en/latest/)
-
-
-
-* [ | Orders | Linear order | Category Theory Illustrated - Orders](https://abuseofnotation.github.io/category-theory-illustrated/04_order/)
-
-
-
-* [ | Claude Code Cheat Sheet |  | Claude Code Cheat Sheet](https://cc.storyfox.cz/)
-
-
-
-* [ | Claude Code Leaks | Latest | ccleaks — Claude Code & AI supply chain news](https://ccleaks.com/)
-
-
-
-* [ | Prompt Engineering for Humans | Management = Context | Prompt Engineering for Humans | michaelheap.com](https://michaelheap.com/prompt-engineering-for-humans/)
-
-
-
-* [ | Qwen 3.6 27B is the sweet spot for local development | Testing the waters | Qwen 3.6 27B is the sweet spot for local development - Quesma Blog](https://quesma.com/blog/qwen-36-is-awesome/)
-
-
-
-* [ |  |  | Tools or techniques for conveying mental models? | Lobsters](https://lobste.rs/s/ubl3i2/tools_techniques_for_conveying_mental)
-
-
-
-* [ | Twilight of the Gods. Fable and 10 more LLMs on a Code Reorganization Task. Comparison.¶ | The original problem¶ | Twilight of the Gods. Fable and 10 more LLMs on a Code Reorganization Task. Comparison. - wtf](https://wtf.korridzy.com/twilight-of-the-gods/#the-original-problem)
-
-
-
-* [ | Pitch to your
-favourite indie
-hackers. | Five builders.
-Five different rules. | Indie Shark Tank — Join the Waitlist](https://indiesharktank.vercel.app/)
-
-
-
-* [ | Superpowers 6 | Top level navigation menu | Superpowers 6 — Massively Parallel Procrastination](https://blog.fsck.com/2026/06/15/Superpowers-6/)
-
-
-
-* [ | Introducing the Safari MCP server for web developers | The use cases | Introducing the Safari MCP server for web developers | WebKit](https://webkit.org/blog/18136/introducing-the-safari-mcp-server-for-web-developers/)
-
-
-
-* [ | Underwater Suit-Wearing Cyborg Insect Capable of Hours-Long Diving and Terra-Aqua Travel | Search | Underwater Suit-Wearing Cyborg Insect Capable of Hours-Long Diving and Terra-Aqua Travel | Nature Communications](https://www.nature.com/articles/s41467-026-74235-1)
-
-
-
-* [ |  |  | Porting Kit - Fallout 3 Game of the Year](https://www.portingkit.com/game/1055)
+# Jul 2026
+
+50 links - Work 30 · Music 6 · Fun 7 · Life 7
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Codex-maxxing](https://jxnl.co/writing/2026/05/10/codex-maxxing/) - Guide to maximizing productivity with coding agents through comprehensive workflows and integration patterns.  · [#coding-agents](Index-by-Tag#coding-agents) [#claude-code](Index-by-Tag#claude-code) [#productivity](Index-by-Tag#productivity)
+* **A** [Introducing the Safari MCP server for web developers](https://webkit.org/blog/18136/introducing-the-safari-mcp-server-for-web-developers/) - Apple's Model Context Protocol server for Safari enabling faster web development and debugging workflows.  · [#mcp](Index-by-Tag#mcp) [#web-development](Index-by-Tag#web-development) [#debugging](Index-by-Tag#debugging)
+* **A** [Claude Code Cheat Sheet — Complete Reference](https://cc.storyfox.cz/) - Comprehensive reference for Claude Code shortcuts, commands, MCP config, and environment variables.  · [#claude-code](Index-by-Tag#claude-code) [#reference](Index-by-Tag#reference) [#productivity](Index-by-Tag#productivity)
+* **A** [Qwen 3.6 27B is the sweet spot for local development](https://quesma.com/blog/qwen-36-is-awesome/) - Benchmark review of Qwen3.6 27B as ideal-performance local model for coding on Mac and Linux.  · [#llm](Index-by-Tag#llm) [#local-models](Index-by-Tag#local-models) [#development](Index-by-Tag#development)
+* **A** [Recall: Durable Memory for Claude Code](https://github.com/raiyanyahya/recall) - Offline persistent memory system maintaining project context between Claude Code sessions.  · [#claude-code](Index-by-Tag#claude-code) [#memory](Index-by-Tag#memory)
+* **A** [Guardian Angels: LLM Personalization for Productivity](https://gwern.net/guardian-angel) - Gwern's deep research on personalized LLMs that emulate user values to amplify agency.  · [#llm-personalization](Index-by-Tag#llm-personalization) [#ai-agents](Index-by-Tag#ai-agents)
+* **A** [Claude for Creative Work](https://www.anthropic.com/news/claude-for-creative-work) - Anthropic's guide connecting Claude to creative tools and professional workflows.  · [#claude](Index-by-Tag#claude) [#creative-tools](Index-by-Tag#creative-tools)
+* **A** [You're Probably Using Agent Skills Wrong](https://notes.ansonbiggs.com/youre-probably-using-agent-skills-wrong/) - Best practices and anti-patterns for effective Claude Code skill design and use.  · [#claude-code](Index-by-Tag#claude-code) [#best-practices](Index-by-Tag#best-practices)
+* **A** [FableCut: AI-Driven Browser Video Editor](https://github.com/ronak-create/FableCut) - Browser video editor with JSON timeline that AI agents can drive via MCP/REST.  · [#video-tools](Index-by-Tag#video-tools) [#ai-agents](Index-by-Tag#ai-agents) · [M](For-Maciek)
+* **B** [U of T Researchers Demonstrate AI Worm Could Target Any Online Device](https://www.utoronto.ca/news/u-t-researchers-demonstrate-ai-worm-could-target-any-online-device) - Research showing AI-powered self-replicating malware can target any device built with freely available models.  · [#ai-security](Index-by-Tag#ai-security) [#cybersecurity](Index-by-Tag#cybersecurity) [#threat-modeling](Index-by-Tag#threat-modeling)
+* **B** [Blind Spots in the Guard: Domain-Camouflaged Injection Attacks](https://arxiv.org/abs/2605.22001) - Research on injection attacks that evade detection by mimicking domain vocabulary in multi-agent systems.  · [#ai-security](Index-by-Tag#ai-security) [#prompt-injection](Index-by-Tag#prompt-injection) [#agents](Index-by-Tag#agents)
+* **B** [Twilight of the Gods: Fable and 10+ LLMs on a Code Reorganization Task](https://wtf.korridzy.com/twilight-of-the-gods/#the-original-problem) - Benchmarked comparison of Fable, Claude, and 10+ LLMs on code reorganization with quantified results.  · [#llm-comparison](Index-by-Tag#llm-comparison) [#benchmarking](Index-by-Tag#benchmarking) [#coding-agents](Index-by-Tag#coding-agents)
+* **B** [ccleaks — Claude Code & AI supply chain news](https://ccleaks.com/) - Breaking verified news coverage of Claude Code, Anthropic, Vercel, and the AI development ecosystem.  · [#news](Index-by-Tag#news) [#claude-code](Index-by-Tag#claude-code) [#ai-industry](Index-by-Tag#ai-industry)
+* **B** [Your Company Is a Skill Now](https://arlo.substack.com/p/your-company-is-a-skill-now) - Essay on how competitive advantage shifts to specialized knowledge codified as skills, not products.  · [#business-strategy](Index-by-Tag#business-strategy) [#moat](Index-by-Tag#moat) [#ai-era](Index-by-Tag#ai-era)
+* **B** [Agent Skills](https://addyosmani.com/blog/agent-skills/) - Analysis of how AI coding agents skip tests and reviews; guidance for maintaining code quality.  · [#ai-agents](Index-by-Tag#ai-agents) [#coding](Index-by-Tag#coding) [#best-practices](Index-by-Tag#best-practices)
+* **B** [How people ask Claude for personal guidance](https://www.anthropic.com/research/claude-personal-guidance) - Anthropic research on what guidance users seek from Claude and implications for model training.  · [#ai-research](Index-by-Tag#ai-research) [#claude](Index-by-Tag#claude) [#user-behavior](Index-by-Tag#user-behavior)
+* **B** [Prompt Engineering for Humans](https://michaelheap.com/prompt-engineering-for-humans/) - Guide to effective prompting that considers human team dynamics and organizational impact.  · [#prompt-engineering](Index-by-Tag#prompt-engineering) [#team-management](Index-by-Tag#team-management) [#ai](Index-by-Tag#ai)
+* **B** [Blogging Can Just Be Stating The Obvious](https://blog.jim-nielsen.com/2026/blogging-stating-the-obvious/) - Essay reframing blogging as permission to publish obvious truths over novel insights.  · [#writing](Index-by-Tag#writing) [#blogging](Index-by-Tag#blogging)
+* **B** [Krea 2: Open-Weights Text-to-Image Foundation Models](https://www.krea.ai/blog/krea-2-technical-report) - Technical report for open-weights generative image models for creative exploration.  · [#generative-ai](Index-by-Tag#generative-ai) [#image-models](Index-by-Tag#image-models)
+* **B** [Superpowers 6: Massively Parallel Procrastination](https://blog.fsck.com/2026/06/15/Superpowers-6/) - Essay on leveraging agent parallelism and multi-tasking for productivity at scale.  · [#productivity](Index-by-Tag#productivity) [#agents](Index-by-Tag#agents) [#parallel-processing](Index-by-Tag#parallel-processing)
+* **B** [Immersive Linear Algebra](https://immersivemath.com/ila/) - Interactive textbook with 3D visualizations for learning linear algebra concepts.  · [#math](Index-by-Tag#math) [#interactive-learning](Index-by-Tag#interactive-learning)
+* **B** [LiveKit: End-to-End Realtime Stack for AI](https://github.com/livekit/livekit) - Framework for real-time audio/video communication between humans and AI agents.  · [#realtime-comms](Index-by-Tag#realtime-comms) [#ai-agents](Index-by-Tag#ai-agents)
+* **B** [DocuBrowser: Local AI-Powered Document Search](https://github.com/linuxrebel/DocuBrowser) - Local document search engine using AI, inspired by repository browsing tools.  · [#search](Index-by-Tag#search) [#local-ai](Index-by-Tag#local-ai)
+* **B** [transcribe.cpp: GGML-Based Transcription Library](https://workshop.cjpais.com/projects/transcribe-cpp) - Lightweight C++ transcription library supporting multiple models efficiently.  · [#stt](Index-by-Tag#stt) [#cpp](Index-by-Tag#cpp)
+* **B** [Chatto Deployment: Read This First](https://docs.chatto.run/guides/deployment/read-this-first/) - Decision guide for choosing the right Chatto deployment infrastructure path.  · [#deployment](Index-by-Tag#deployment) [#infrastructure](Index-by-Tag#infrastructure)
+* **B** [Flint: Visualization Language for the AI Era](https://microsoft.github.io/flint-chart/#/) - Visualization language designed for AI-driven semantic chart specification.  · [#data-viz](Index-by-Tag#data-viz) [#ai-tooling](Index-by-Tag#ai-tooling)
+* **C** [Indie Shark Tank](https://indiesharktank.vercel.app/) - Platform to pitch indie projects and get scored feedback and acquisition offers from experienced builders.  · [#pitch](Index-by-Tag#pitch) [#indie-business](Index-by-Tag#indie-business) [#founder-feedback](Index-by-Tag#founder-feedback)
+* **C** [Tools or techniques for conveying mental models?](https://lobste.rs/s/ubl3i2/tools_techniques_for_conveying_mental) - Lobsters discussion on methods and tools for teaching and communicating mental models.  · [#mental-models](Index-by-Tag#mental-models) [#communication](Index-by-Tag#communication) [#thinking](Index-by-Tag#thinking)
+* **C** [LongCat 2.0: 1.6T Parameter Mixture-of-Experts Model](https://longcat.chat/blog/longcat-2.0/) - Large open-weights MoE language model optimized for coding and agent tasks.  · [#llm-models](Index-by-Tag#llm-models) [#moe](Index-by-Tag#moe)
+* **C** [Decoy Font: TTF Font That Hides What You Type](https://www.mixfont.com/experiments/decoy-font) - Font combining each letter with decoys to obscure text from AI readers.  · [#privacy](Index-by-Tag#privacy) [#security](Index-by-Tag#security)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [Magenta RealTime 2: Open & Local Live Music Models](https://magenta.withgoogle.com/magenta-realtime-2) - Google's state-of-the-art open-source real-time music generation model for building interactive musical systems.  · [#music-ai](Index-by-Tag#music-ai) [#generative](Index-by-Tag#generative) [#real-time](Index-by-Tag#real-time) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **A** [Magenta RealTime 2: Open-Weights Live Music Model](https://github.com/magenta/magenta-realtime) - Google Magenta's open-source generative music model for real-time live performance.  · [#music-generation](Index-by-Tag#music-generation) [#ml](Index-by-Tag#ml) · [M](For-Maciek)
+* **A** [Training a Generative Kick Drum Model](https://www.zhinit.dev/blog/training-a-kick-drum-diffusion-model) - Guide to training diffusion models for drum synthesis on consumer GPUs.  · [#music-generation](Index-by-Tag#music-generation) [#diffusion](Index-by-Tag#diffusion) · [M](For-Maciek)
+* **B** [Smart Ring MIDI Controller](https://github.com/mrfloydst/smartringmidi/blob/main/bluetooth.html) - GitHub project using smart rings as wireless Bluetooth MIDI controllers for music production.  · [#midi](Index-by-Tag#midi) [#bluetooth](Index-by-Tag#bluetooth) [#wearable](Index-by-Tag#wearable) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **B** [Perfect Bluetooth MIDI for Windows](https://news.ycombinator.com/item?id=47972888) - Hacker News discussion of cross-platform Bluetooth MIDI implementation for music production.  · [#midi](Index-by-Tag#midi) [#bluetooth](Index-by-Tag#bluetooth) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **D** [Bad Gear: Behringer Model D](https://www.youtube.com/watch?v=UZi6twRFnjc) - (unverified - page not reachable)  · [#synth](Index-by-Tag#synth) [#gear-review](Index-by-Tag#gear-review) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [CadQuery Documentation](https://cadquery.readthedocs.io/en/latest/) - Python library for writing parametric 3D CAD designs as code; ideal for electronics and hardware projects.  · [#cad](Index-by-Tag#cad) [#python](Index-by-Tag#python) [#3d-modeling](Index-by-Tag#3d-modeling) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+* **B** [Underwater Suit-Wearing Cyborg Insect Capable of Hours-Long Diving](https://www.nature.com/articles/s41467-026-74235-1) - Nature research on cyborg insects equipped with suits for underwater exploration and hybrid locomotion.  · [#robotics](Index-by-Tag#robotics) [#biomimetics](Index-by-Tag#biomimetics) [#electronics](Index-by-Tag#electronics) [#research](Index-by-Tag#research) · [M](For-Maciek)
+* **B** [Pico USB WiFi: Raspberry Pi Pico W as WiFi Adapter](https://www.cnx-software.com/2026/07/16/pico-usb-wifi-converts-the-raspberry-pi-pico-w-into-a-driverless-usb-wifi-adapter/) - Firmware converting Pico W into driverless USB WiFi adapter for Windows/Linux.  · [#embedded-systems](Index-by-Tag#embedded-systems) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **B** [The Beam Engine: An Interactive Guide](https://glinscott.github.io/beam-engine/) - Interactive 3D visualizations explaining how steam beam engines operate.  · [#mechanical-engineering](Index-by-Tag#mechanical-engineering) [#interactive](Index-by-Tag#interactive) · [M](For-Maciek)
+* **C** [Porting Kit – Install Windows apps in Mac](https://www.portingkit.com/game/1055) - Tool to install and run Windows games and applications on macOS using Wineskin technology.  · [#gaming](Index-by-Tag#gaming) [#macos](Index-by-Tag#macos) [#retro](Index-by-Tag#retro) [#wine](Index-by-Tag#wine) · [M](For-Maciek)
+* **C** [Replaced $120k Bowling System with $1,600 in ESP32s](https://news.ycombinator.com/item?id=48968606) - (unverified - page not reachable)  · [#embedded-systems](Index-by-Tag#embedded-systems) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **D** [Tier-Listing All My Gear](https://www.youtube.com/watch?v=CF_qpa9yhdQ) - (unverified - page not reachable)  · [#gear](Index-by-Tag#gear) [#music](Index-by-Tag#music) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [The 1960s Art School Experiment That Redefined Creativity](https://thereader.mitpress.mit.edu/the-1960s-art-school-experiment-that-redefined-creativity/) - MIT Press article on breakthrough study showing creative minds seek problems rather than solve them.  · [#creativity](Index-by-Tag#creativity) [#learning](Index-by-Tag#learning) [#problem-finding](Index-by-Tag#problem-finding)
+* **B** [PairDrop: Cross-Platform Peer-to-Peer File Sharing](https://pairdrop.net/) - Instant P2P file sharing for images, videos, PDFs with no signup required.  · [#file-sharing](Index-by-Tag#file-sharing) [#productivity](Index-by-Tag#productivity)
+* **C** [It's Possible to Learn in Our Sleep. Should We?](https://www.newyorker.com/culture/annals-of-inquiry/its-possible-to-learn-in-our-sleep-should-we) - New Yorker piece on emerging research showing humans can problem-solve and practice skills during sleep.  · [#learning](Index-by-Tag#learning) [#neuroscience](Index-by-Tag#neuroscience) [#sleep](Index-by-Tag#sleep)
+* **C** [A.J. Ayer – 'What I Saw When I Was Dead'](https://www.philosopher.eu/others-writings/a-j-ayer-what-i-saw-when-i-was-dead/) - Philosopher A.J. Ayer's account of his near-death experience and its implications for consciousness.  · [#philosophy](Index-by-Tag#philosophy) [#consciousness](Index-by-Tag#consciousness) [#near-death](Index-by-Tag#near-death)
+* **C** [Category Theory Illustrated - Orders](https://abuseofnotation.github.io/category-theory-illustrated/04_order/) - Visual introduction to category theory and ordering concepts; abstract mathematics foundation.  · [#mathematics](Index-by-Tag#mathematics) [#category-theory](Index-by-Tag#category-theory) [#learning](Index-by-Tag#learning)
+* **C** [Terence McKenna's Mega Bad Trip: The Truth](https://psychedelics.community/cultural-icons/terence-mckennas-mega-bad-trip) - Nuanced account of McKenna's 1988-89 Hawaii psychedelic experience and aftermath.  · [#consciousness](Index-by-Tag#consciousness) [#history](Index-by-Tag#history)
+* **D** [Thanks HN for 15 Years of Support](https://news.ycombinator.com/item?id=48949551) - (unverified - page not reachable)  · [#career](Index-by-Tag#career) [#community](Index-by-Tag#community)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2026**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki)
