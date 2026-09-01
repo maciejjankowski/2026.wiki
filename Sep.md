@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Storm Summoner | From the floor to the desk | Storm Summoner – Kabaragoya](https://kabaragoya.com/products/storm-summoner)
+
+
+
 * [ |  | Casting Engine Parts from 3D Prints | Casting Engine Parts from 3D Prints - YouTube](https://www.youtube.com/watch?v=F59uIEqeOzE)
 
 
