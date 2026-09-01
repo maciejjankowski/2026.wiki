@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | HACKADAY | 17 THOUGHTS ON “EENK PROVIDES EINK, ESP32 POWERED TEXT ADVENTURES” | Eenk Provides EInk, ESP32 Powered Text Adventures | Hackaday](https://hackaday.com/2026/08/27/eeink-provides-eink-esp32-powered-text-adventures/)
+
+
+
 * [ | HACKADAY | What’s Mu Metal? | Blog | Hackaday | Fresh Hacks Every Day | Page 7](https://hackaday.com/blog/page/7/)
 
 
