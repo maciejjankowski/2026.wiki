@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | HACKADAY | What’s Mu Metal? | Blog | Hackaday | Fresh Hacks Every Day | Page 7](https://hackaday.com/blog/page/7/)
+
+
+
 * [ | Engineering Leadership | Intro | Good Culture is the Biggest Productivity Hack, Not AI](https://newsletter.eng-leadership.com/p/good-culture-is-the-biggest-productivity)
 
 
