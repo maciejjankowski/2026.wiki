@@ -1,3 +1,7 @@
 worth checking:
 
+
+
+* [ | Xteink X4 Pro Pocket eReader | Country/region | Xteink X4 Pro Pocket eReader - Space Black Edition](https://www.xteink.com/products/xteink-x4-pro-pocket-ereader/?srsltid=AfmBOorUr2aOuB06lAY_Y4j4OXB0BM8L148xLPAaZ1gjZtkIm9JLOS7W)
+
 * [ | Embrace The Red | Auto Mode Is Now the Default in Claude Code | Breaking Claude Code Opus 5 Auto Mode · Embrace The Red](https://embracethered.com/blog/posts/2026/breaking-claude-code-opus-5-and-automode/)
