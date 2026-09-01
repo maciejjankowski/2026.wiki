@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Engineering Leadership | Intro | Good Culture is the Biggest Productivity Hack, Not AI](https://newsletter.eng-leadership.com/p/good-culture-is-the-biggest-productivity)
+
+
+
 * [ | Storm Summoner | From the floor to the desk | Storm Summoner – Kabaragoya](https://kabaragoya.com/products/storm-summoner)
 
 
