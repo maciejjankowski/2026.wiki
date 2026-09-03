@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | fable51-worlds | Repository navigation | PhiloLabs/fable51-worlds: worlds via code, from fable 5.1](https://github.com/PhiloLabs/fable51-worlds)
+
+
+
 * [ | HACKADAY | 17 THOUGHTS ON “EENK PROVIDES EINK, ESP32 POWERED TEXT ADVENTURES” | Eenk Provides EInk, ESP32 Powered Text Adventures | Hackaday](https://hackaday.com/2026/08/27/eeink-provides-eink-esp32-powered-text-adventures/)
 
 
