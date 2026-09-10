@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Details | Waveshare MK20 Multi-Functional AI Voice Control Panel, Onboard 20 × 0.85inch Mechanical LCD Macro Keys And A 2.8inch Secondary Screen, High-Precision Dual Knobs, Linux + QMK Dual-system Architecture, Stream Controller Deck, Stream Accessories | MK10 B](https://www.waveshare.com/mk20-b.htm?sku=32843)
+
+
+
 * [ | fable51-worlds | Repository navigation | PhiloLabs/fable51-worlds: worlds via code, from fable 5.1](https://github.com/PhiloLabs/fable51-worlds)
 
 
