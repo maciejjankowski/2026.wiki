@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | The MAESTRO Dataset | V3.0.0 | The MAESTRO Dataset](https://magenta.withgoogle.com/datasets/maestro)
+
+
+
 * [ |  | Details | Waveshare MK20 Multi-Functional AI Voice Control Panel, Onboard 20 × 0.85inch Mechanical LCD Macro Keys And A 2.8inch Secondary Screen, High-Precision Dual Knobs, Linux + QMK Dual-system Architecture, Stream Controller Deck, Stream Accessories | MK10 B](https://www.waveshare.com/mk20-b.htm?sku=32843)
 
 
