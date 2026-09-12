@@ -2,6 +2,11 @@ worth checking:
 
 
 
+* [ | Technique for Manipulating Satellite Photos Now Reveals Ancient Images
+Algorithm NASA first applied to satellite imagery is now used to peer into antiquity | Main navigation | Technique for Manipulating Satellite Photos Now Reveals Ancient Images | NASA Spinoff](https://spinoff.nasa.gov/Manipulating_Satellite_Photos_Now_Reveals_Ancient_Images)
+
+
+
 * [ | The MAESTRO Dataset | V3.0.0 | The MAESTRO Dataset](https://magenta.withgoogle.com/datasets/maestro)
 
 
