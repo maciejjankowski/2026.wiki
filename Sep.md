@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Small Programming Tricks |  | Small Programming Tricks · will keleher](https://will-keleher.com/posts/small-programming-tricks-matter/)
+
+
+
 * [ | Technique for Manipulating Satellite Photos Now Reveals Ancient Images
 Algorithm NASA first applied to satellite imagery is now used to peer into antiquity | Main navigation | Technique for Manipulating Satellite Photos Now Reveals Ancient Images | NASA Spinoff](https://spinoff.nasa.gov/Manipulating_Satellite_Photos_Now_Reveals_Ancient_Images)
 
