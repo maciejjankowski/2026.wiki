@@ -1,3 +1,11 @@
+worth checking:
+
+
+
+* [ | The New MCP Roadmap | Looking back | The New MCP Roadmap | Model Context Protocol Blog](https://blog.modelcontextprotocol.io/posts/mcp-roadmap/)
+
+
+* [ |  | Newest | debloat.dev — replace the junk](https://debloat.dev/)
 # Aug 2026
 
 21 links - Work 12 · Music 1 · Fun 5 · Life 3
