@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | THE MOST IMPORTANT PRODUCT DECISION IS WHAT YOU DON’T BUILD | Showing people the bill | The most important product decision is what you don’t build - Liam Nugent](https://liamnugent.me/posts/what-you-dont-build/)
+
+
+
 * [ | Small Programming Tricks |  | Small Programming Tricks · will keleher](https://will-keleher.com/posts/small-programming-tricks-matter/)
 
 
