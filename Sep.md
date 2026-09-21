@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Laya-CoreML | Repository navigation | mizorewww/laya-coreml: Local Laya typed decisions on Apple Core ML and Neural Engine. Validated ports, ~5 ms short decisions on M3 Max, reproducible speed and energy benchmarks.](https://github.com/mizorewww/laya-coreml)
+
+
+
 * [ | THE MOST IMPORTANT PRODUCT DECISION IS WHAT YOU DON’T BUILD | Showing people the bill | The most important product decision is what you don’t build - Liam Nugent](https://liamnugent.me/posts/what-you-dont-build/)
 
 
