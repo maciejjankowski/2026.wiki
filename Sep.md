@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | How To Write With An LLM |  | How To Write With An LLM — A Final Ward](https://sockpuppet.org/blog/2026/09/17/how-to-write-with-an-llm/)
+
+
+
 * [ | AI-generated posters don’t have to be horrible | The problem | AI-generated posters don’t have to be horrible | ‘ERE I AM - JH!](https://john.hartnup.uk/2026/06/07/ai-event-posters.html)
 
 
