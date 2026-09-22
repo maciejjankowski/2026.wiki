@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | AI-generated posters don’t have to be horrible | The problem | AI-generated posters don’t have to be horrible | ‘ERE I AM - JH!](https://john.hartnup.uk/2026/06/07/ai-event-posters.html)
+
+
+
 * [ | Laya-CoreML | Repository navigation | mizorewww/laya-coreml: Local Laya typed decisions on Apple Core ML and Neural Engine. Validated ports, ~5 ms short decisions on M3 Max, reproducible speed and energy benchmarks.](https://github.com/mizorewww/laya-coreml)
 
 
