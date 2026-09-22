@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | The LLMentalist Effect: how chat-based Large Language Models replicate the mechanisms of a psychic’s con | The rise of the mechanical psychic | The LLMentalist Effect: how chat-based Large Language Models replicate the mechanisms of a psychic's con](https://softwarecrisis.dev/letters/llmentalist/)
+
+
+
 * [ | Suzanne's Buchla Cookbook | Digital re-publishing of Suzanne Ciani's 1976 Composer Grant Report to the National Endowment for the Arts (USA) | ECHO | Suzanne's Buchla Cookbook](https://echo.orpheusinstituut.be/article/suzannes-buchla-cookbook)
 
 
