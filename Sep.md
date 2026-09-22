@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Suzanne's Buchla Cookbook | Digital re-publishing of Suzanne Ciani's 1976 Composer Grant Report to the National Endowment for the Arts (USA) | ECHO | Suzanne's Buchla Cookbook](https://echo.orpheusinstituut.be/article/suzannes-buchla-cookbook)
+
+
+
 * [ | How To Write With An LLM |  | How To Write With An LLM — A Final Ward](https://sockpuppet.org/blog/2026/09/17/how-to-write-with-an-llm/)
 
 
