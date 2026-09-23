@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Run them anywhere. Leave them running. | Same machines. No SSH setup. | Herdr: the runtime coding agents run on](https://herdr.dev/)
 
 
 * [ | Claude Certified Architect – Professional | Header Navigation | Claude Certified Architect – Professional | Anthropic Academy](https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification)
