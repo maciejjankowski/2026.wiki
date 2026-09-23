@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | HACKADAY | 12 THOUGHTS ON “BUILDING NANOLEAF-INSPIRED WALL PANELS THAT LOOK GREAT” | Building Nanoleaf-Inspired Wall Panels That Look Great | Hackaday](https://hackaday.com/2024/01/28/building-nanoleaf-inspired-wall-panels-that-look-great/)
+
+
+
 * [ | 4 full operating systems to install on your ESP32 this weekend (Jun 12-14 | Tactility | 4 full operating systems to install on your ESP32 this weekend (Jun 12-14](https://www.howtogeek.com/full-operating-systems-install-esp32-this-weekend-jun-12-14/)
 
 
