@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | lossless-memory | Repository navigation | aru-labs/lossless-memory: Lossless long-term memory for a personal AI: never summarize, keep every line, put a timestamp on everything.](https://github.com/aru-labs/lossless-memory)
+
+
+
 * [ | HACKADAY | 12 THOUGHTS ON “BUILDING NANOLEAF-INSPIRED WALL PANELS THAT LOOK GREAT” | Building Nanoleaf-Inspired Wall Panels That Look Great | Hackaday](https://hackaday.com/2024/01/28/building-nanoleaf-inspired-wall-panels-that-look-great/)
 
 
