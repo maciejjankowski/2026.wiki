@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Claude Certified Architect – Professional | Header Navigation | Claude Certified Architect – Professional | Anthropic Academy](https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification)
+
+
+
 * [ | lossless-memory | Repository navigation | aru-labs/lossless-memory: Lossless long-term memory for a personal AI: never summarize, keep every line, put a timestamp on everything.](https://github.com/aru-labs/lossless-memory)
 
 
