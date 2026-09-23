@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | 4 full operating systems to install on your ESP32 this weekend (Jun 12-14 | Tactility | 4 full operating systems to install on your ESP32 this weekend (Jun 12-14](https://www.howtogeek.com/full-operating-systems-install-esp32-this-weekend-jun-12-14/)
+
+
+
 * [ | The LLMentalist Effect: how chat-based Large Language Models replicate the mechanisms of a psychic’s con | The rise of the mechanical psychic | The LLMentalist Effect: how chat-based Large Language Models replicate the mechanisms of a psychic's con](https://softwarecrisis.dev/letters/llmentalist/)
 
 
