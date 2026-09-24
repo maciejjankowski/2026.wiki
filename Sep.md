@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | Better Vector Search for Long Documents: Chunking Inside Manticore Search | TL;DR | Better Vector Search for Long Documents: Chunking Inside Manticore Search](https://manticoresearch.com/blog/auto-chunking/)
+
 * [ | Run them anywhere. Leave them running. | Same machines. No SSH setup. | Herdr: the runtime coding agents run on](https://herdr.dev/)
 
 
