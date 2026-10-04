@@ -1,5 +1,10 @@
 worth checking:
 
+
+
+* [ | Trending
+now | Amodei is ‘deluded’ and ‘crazy,’ LeCun says | AI ‘godfather’ LeCun has ‘zero concerns’ about human extinction, says Anthropic CEO is ‘deluded’ | Fortune](https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/)
+
 * [ | September 2026
 :
 The world today, as seen by one Polish guy | One strait, three crises | September 2026: the world today, as seen by one Polish guy | Tom Wojcik](https://tomwojcik.com/posts/2026-09-21/september-2026-the-world-today/)
