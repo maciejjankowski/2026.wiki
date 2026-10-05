@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | RemoveMacAI | Repository navigation | omlahore/RemoveMacAI: Turn off Apple Intelligence on macOS 27 and get its disk space back. One command, fully reversible.](https://github.com/omlahore/RemoveMacAI)
+
+
+
 * [ | Trending
 now | Amodei is ‘deluded’ and ‘crazy,’ LeCun says | AI ‘godfather’ LeCun has ‘zero concerns’ about human extinction, says Anthropic CEO is ‘deluded’ | Fortune](https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/)
 
