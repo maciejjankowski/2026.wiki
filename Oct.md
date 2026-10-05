@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Open Source | Intro to CHOMPI Open Source | Open Source — CHOMPI Club](https://www.chompiclub.com/opensource)
+
+
+
 * [ | Coltrane's Tone Circle | § Reading the Circle | Coltrane's Tone Circle](https://jtomschroeder.com/blog/tone-circle/)
 
 
