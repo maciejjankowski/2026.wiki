@@ -1,5 +1,7 @@
 worth checking:
 
+* [ | Technique for Manipulating Satellite Photos Now Reveals Ancient Images
+Algorithm NASA first applied to satellite imagery is now used to peer into antiquity | Main navigation | Technique for Manipulating Satellite Photos Now Reveals Ancient Images | NASA Spinoff](https://spinoff.nasa.gov/Manipulating_Satellite_Photos_Now_Reveals_Ancient_Images)
 * [ | DrumGPT | Introducing Pro Stems | DrumGPT - Create Drums With Words - Fadr](https://fadr.com/drumgpt)
 * [ | Meet Stripe's Knowledge AI Platform | Why we built a Knowledge AI Platform | Meet Stripe's Knowledge AI Platform | Stripe Dot Dev Blog](https://stripe.dev/blog/meet-stripes-knowledge-ai-platform)
 * [ | ShapeLearn-Lite Held Up. ShapeLearn Did Better:
