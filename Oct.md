@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | DrumGPT | Introducing Pro Stems | DrumGPT - Create Drums With Words - Fadr](https://fadr.com/drumgpt)
 * [ | Meet Stripe's Knowledge AI Platform | Why we built a Knowledge AI Platform | Meet Stripe's Knowledge AI Platform | Stripe Dot Dev Blog](https://stripe.dev/blog/meet-stripes-knowledge-ai-platform)
 * [ | ShapeLearn-Lite Held Up. ShapeLearn Did Better:
 Qwen 3.8 27B | TL;DR | ShapeLearn-Lite Held Up. ShapeLearn Did Better: Qwen 3.8 27B](https://byteshape.com/blogs/Qwen3.8-27B/)
