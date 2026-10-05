@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | GLM-5.3 and the spread of advanced cyber capabilities | GLM-5.3 can develop working exploits end to end | GLM-5.3 and the spread of advanced cyber capabilities \ Anthropic](https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities)
 * [ | CrossPoint Reader | Repository navigation | crosspoint-reader/crosspoint-reader: Open-source e-reader firmware](https://github.com/crosspoint-reader/crosspoint-reader)
 * [ | slotstream | Repository navigation | carloslfu/slotstream: Run a 105 GB AI model on a Mac that can't hold it. Slotstream streams Qwen3.8-Flash-Next (125B mixture of experts) from your SSD and caches the busiest experts in memory, so it runs on Macs with 16 to 64 GB. One native Swift binary on MLX and Metal, no Python, offline. Works with Claude Code, Codex and Ollama or OpenAI clients.](https://github.com/carloslfu/slotstream)
 * [ | Technique for Manipulating Satellite Photos Now Reveals Ancient Images
