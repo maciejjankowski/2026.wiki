@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Coltrane's Tone Circle | § Reading the Circle | Coltrane's Tone Circle](https://jtomschroeder.com/blog/tone-circle/)
+
+
+
 * [ | RemoveMacAI | Repository navigation | omlahore/RemoveMacAI: Turn off Apple Intelligence on macOS 27 and get its disk space back. One command, fully reversible.](https://github.com/omlahore/RemoveMacAI)
 
 
