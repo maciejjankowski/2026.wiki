@@ -1,5 +1,7 @@
 worth checking:
 
+* [ | ShapeLearn-Lite Held Up. ShapeLearn Did Better:
+Qwen 3.8 27B | TL;DR | ShapeLearn-Lite Held Up. ShapeLearn Did Better: Qwen 3.8 27B](https://byteshape.com/blogs/Qwen3.8-27B/)
 
 
 * [ | Open Source | Intro to CHOMPI Open Source | Open Source — CHOMPI Club](https://www.chompiclub.com/opensource)
