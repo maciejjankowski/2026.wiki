@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [ | DEDA - tracking Dots Extraction, Decoding and Anonymisation toolkit | Repository navigation | dfd-tud/deda](https://github.com/dfd-tud/deda)
+* [ | yellow dots - DEDA - tracking Dots Extraction, Decoding and Anonymisation toolkit | Repository navigation | dfd-tud/deda](https://github.com/dfd-tud/deda)
 
 
 
