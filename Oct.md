@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Welcome to A Smart Bear: Longform | Don't miss the next article. | A Smart Bear](https://longform.asmartbear.com/)
+
+
+
 * [ | DeepSeek Harness
 Ready to use. Right now. | Expanding capabilities.
 Work on your terms. | DeepSeek Harness | Explore the limits of intelligence](https://www.deepseek.com/en/harness/)
