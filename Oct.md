@@ -2,6 +2,12 @@ worth checking:
 
 
 
+* [ | DeepSeek Harness
+Ready to use. Right now. | Expanding capabilities.
+Work on your terms. | DeepSeek Harness | Explore the limits of intelligence](https://www.deepseek.com/en/harness/)
+
+
+
 * [ | Pi 1.0 |  | Pi 1.0 | Earendil](https://earendil.com/posts/pi-1-0/)
 
 
