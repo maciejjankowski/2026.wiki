@@ -1,5 +1,7 @@
 worth checking:
 
+* [ | Unreal Agent | #
+Motivation and Architecture | Unreal Agent — Unreal Labs](https://unreallabs.ai/blog/unreal-agent/)
 * [ | Unreal Agent | Repository navigation | unreallabsai/unreal-agent: Async-first agent harness](https://github.com/unreallabsai/unreal-agent)
 
 
