@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | The Modulo Community | ADHD: Emotional Dysregulation and Reward Sensitivity | Rejection Sensitivity in Gifted and Twice-Exceptional Children](https://teachyourkids.substack.com/p/rejection-sensitivity-in-gifted-and)
+
+
+
 * [ | Phyllotaxis: An audio-reactive LED display | From digital to physical | Phyllotaxis: An audio-reactive LED display - Jagi Natarajan](https://jagi.studio/posts/phyllotaxis/)
 
 
