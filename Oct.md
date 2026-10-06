@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | DEDA - tracking Dots Extraction, Decoding and Anonymisation toolkit | Repository navigation | dfd-tud/deda](https://github.com/dfd-tud/deda)
+
+
+
 * [ | Batear | Repository navigation | batear-io/batear: ● batear — Ultra-low-cost, off-grid acoustic drone detector. Edge computing. Protect your airspace with a microphone.](https://github.com/batear-io/batear)
 
 * [ |  | Evidence standard | Research question: what are the best-evidenced practices as of 2026 for making...](https://www.perplexity.ai/search/50fb5940-8758-41e9-8ef2-b0f003d3d59b)
