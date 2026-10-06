@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Give your LLM more DSLs! |  | Give your LLM more DSLs! · Yasyf Mohamedali](https://yasyf.com/writing/give-your-llm-more-dsls/)
+
+
+
 * [ | Welcome to A Smart Bear: Longform | Don't miss the next article. | A Smart Bear](https://longform.asmartbear.com/)
 
 
