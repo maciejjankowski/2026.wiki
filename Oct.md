@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Building Autonomous Goal Loops That Deliver | There are two systems under development | Building Autonomous Goal Loops That Deliver - JXØ](https://jx0.ca/building-autonomous-goal-loops-that-deliver/)
 * [ | Unreal Agent | #
 Motivation and Architecture | Unreal Agent — Unreal Labs](https://unreallabs.ai/blog/unreal-agent/)
 * [ | Unreal Agent | Repository navigation | unreallabsai/unreal-agent: Async-first agent harness](https://github.com/unreallabsai/unreal-agent)
