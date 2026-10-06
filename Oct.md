@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Unreal Agent | Repository navigation | unreallabsai/unreal-agent: Async-first agent harness](https://github.com/unreallabsai/unreal-agent)
 
 
 * [ | The Modulo Community | ADHD: Emotional Dysregulation and Reward Sensitivity | Rejection Sensitivity in Gifted and Twice-Exceptional Children](https://teachyourkids.substack.com/p/rejection-sensitivity-in-gifted-and)
