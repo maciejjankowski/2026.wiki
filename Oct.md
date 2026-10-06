@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | Getting the most out of Opus 5.5 in Claude and Claude Code | TRY THIS FIRST | Getting the most out of Opus 5.5 in Claude and Claude Code / claude.dev Blog](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/)
+
 * [ | Building Autonomous Goal Loops That Deliver | There are two systems under development | Building Autonomous Goal Loops That Deliver - JXØ](https://jx0.ca/building-autonomous-goal-loops-that-deliver/)
 * [ | Unreal Agent | #
 Motivation and Architecture | Unreal Agent — Unreal Labs](https://unreallabs.ai/blog/unreal-agent/)
