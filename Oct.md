@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Phyllotaxis: An audio-reactive LED display | From digital to physical | Phyllotaxis: An audio-reactive LED display - Jagi Natarajan](https://jagi.studio/posts/phyllotaxis/)
+
+
+
 * [ | yellow dots - DEDA - tracking Dots Extraction, Decoding and Anonymisation toolkit | Repository navigation | dfd-tud/deda](https://github.com/dfd-tud/deda)
 
 
