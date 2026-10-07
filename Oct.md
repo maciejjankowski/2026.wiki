@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Computer Science > Artificial Intelligence | Submission history | [2110.01834] Thinking Fast and Slow in AI: the Role of Metacognition](https://arxiv.org/abs/2110.01834)
+
+
+
 * [ | self-hosting on the dark web | the hidden service § | Self-Hosting on the Dark Web | David Álvarez Rosa](https://david.alvarezrosa.com/posts/self-hosting-on-the-dark-web/)
 
 
