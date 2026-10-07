@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Prompting Claude Opus 5.5 | Capabilities relevant to prompting | Prompting Claude Opus 5.5 - Claude Platform Docs](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5)
+
+
+
 * [ | Computer Science > Machine Learning | Submission history | [2609.25021] "As a Language Model...": Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It](https://arxiv.org/abs/2609.25021)
 
 
