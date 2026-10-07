@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | LaunchVideo (launchvideo.io) | Repository navigation | diggerhq/shipvideo: Paste a URL or a prompt, get a launch video. Opus 5.5 writes HTML, an OpenComputer serverless agent renders it.](https://github.com/diggerhq/shipvideo)
+
+
+
 * [ | Computer Science > Artificial Intelligence | Submission history | [2110.01834] Thinking Fast and Slow in AI: the Role of Metacognition](https://arxiv.org/abs/2110.01834)
 
 
