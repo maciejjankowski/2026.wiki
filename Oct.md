@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Computer Science > Machine Learning | Submission history | [2609.25021] "As a Language Model...": Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It](https://arxiv.org/abs/2609.25021)
+
+
+
 * [ | Signs of Triviality | Everybody's Lost Their Minds | Everybody's Lost Their Minds](https://www.netmeister.org/blog/everybodys-lost-their-minds.html)
 
 
