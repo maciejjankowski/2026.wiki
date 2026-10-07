@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Signs of Triviality | Everybody's Lost Their Minds | Everybody's Lost Their Minds](https://www.netmeister.org/blog/everybodys-lost-their-minds.html)
+
+
+
 * [ | LaunchVideo (launchvideo.io) | Repository navigation | diggerhq/shipvideo: Paste a URL or a prompt, get a launch video. Opus 5.5 writes HTML, an OpenComputer serverless agent renders it.](https://github.com/diggerhq/shipvideo)
 
 
