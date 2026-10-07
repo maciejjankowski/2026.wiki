@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Introducing Strands Decider 2B: a small, open source, decision model | Select your cookie preferences | Introducing Strands Decider 2B: a small, open source, decision model | Strands Agents](https://strandsagents.com/blog/introducing-strands-decider/)
+
+
+
 * [ | Give your LLM more DSLs! |  | Give your LLM more DSLs! · Yasyf Mohamedali](https://yasyf.com/writing/give-your-llm-more-dsls/)
 
 
