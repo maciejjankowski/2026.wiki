@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | esp32-c3-adblock | Repository navigation | M-Abozaid/esp32-c3-adblock: Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit FNV-1a hashes in flash, binary-searched. UDP DNS sinkhole + web dashboard. https://youtube.com/shorts/RaxszOUMi8E?feature=share](https://github.com/M-Abozaid/esp32-c3-adblock)
+
+
+
 * [ | Introducing Strands Decider 2B: a small, open source, decision model | Select your cookie preferences | Introducing Strands Decider 2B: a small, open source, decision model | Strands Agents](https://strandsagents.com/blog/introducing-strands-decider/)
 
 
