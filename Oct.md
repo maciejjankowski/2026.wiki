@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | self-hosting on the dark web | the hidden service § | Self-Hosting on the Dark Web | David Álvarez Rosa](https://david.alvarezrosa.com/posts/self-hosting-on-the-dark-web/)
+
+
+
 * [ | EmbeddingGemma 2: an open, lightweight multimodal embedding model | Achieving top-tier quality for code, vision, and audio | EmbeddingGemma 2 is a best-in-class open model for natively multimodal embeddings](https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/)
 
 
