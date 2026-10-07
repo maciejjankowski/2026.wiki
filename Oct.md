@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | EmbeddingGemma 2: an open, lightweight multimodal embedding model | Achieving top-tier quality for code, vision, and audio | EmbeddingGemma 2 is a best-in-class open model for natively multimodal embeddings](https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/)
+
+
+
 * [ | esp32-c3-adblock | Repository navigation | M-Abozaid/esp32-c3-adblock: Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit FNV-1a hashes in flash, binary-searched. UDP DNS sinkhole + web dashboard. https://youtube.com/shorts/RaxszOUMi8E?feature=share](https://github.com/M-Abozaid/esp32-c3-adblock)
 
 
