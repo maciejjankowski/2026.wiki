@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | IA - Base44 Personal AI Agent Setup - Dokumenty Google](https://docs.google.com/document/d/17I0sPPve9AQmiLq-gJem7FNPsHIX5i1zmM1Hs6aQ4Qk/edit?tab=t.0)
+
+
+
 * [ | Prompting Claude Opus 5.5 | Capabilities relevant to prompting | Prompting Claude Opus 5.5 - Claude Platform Docs](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5)
 
 
