@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | FM-1 firmware reverse engineering | Repository navigation | AL-255/FM-1-RE: Reverse Engineering of the M-VAVE FM-1 Pocket Synthesizer Firmware](https://github.com/AL-255/FM-1-RE)
 
 
 * [ |  |  | IA - Base44 Personal AI Agent Setup - Dokumenty Google](https://docs.google.com/document/d/17I0sPPve9AQmiLq-gJem7FNPsHIX5i1zmM1Hs6aQ4Qk/edit?tab=t.0)
