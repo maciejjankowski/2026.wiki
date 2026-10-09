@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | bezblog | The start: basic tests | Making a flexible “neon” t-shirt with LED filaments](https://scottbezek.blogspot.com/2026/10/making-flexible-neon-t-shirt-with-leds.html)
 * [ | FM-1 firmware reverse engineering | Repository navigation | AL-255/FM-1-RE: Reverse Engineering of the M-VAVE FM-1 Pocket Synthesizer Firmware](https://github.com/AL-255/FM-1-RE)
 
 
