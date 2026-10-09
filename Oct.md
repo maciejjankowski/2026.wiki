@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | Whistle: Speech to Text in 16.9 MB | The model | Whistle: Speech to Text in 16.9 MB | Cactus](https://cactuscompute.com/blog/whistle)
+
 * [ | Building an interactive instrument for a one-of-a-kind festival | Halfmoon Chimes at Eaux Claires 2026 | Building an interactive instrument for a one-of-a-kind festival](https://benholmen.com/blog/halfmoon-chimes/)
 * [ | bezblog | The start: basic tests | Making a flexible “neon” t-shirt with LED filaments](https://scottbezek.blogspot.com/2026/10/making-flexible-neon-t-shirt-with-leds.html)
 * [ | FM-1 firmware reverse engineering | Repository navigation | AL-255/FM-1-RE: Reverse Engineering of the M-VAVE FM-1 Pocket Synthesizer Firmware](https://github.com/AL-255/FM-1-RE)
