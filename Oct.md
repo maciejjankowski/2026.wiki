@@ -2,6 +2,11 @@ worth checking:
 
 
 
+* [ | The rarest docs and books
+you've probably never read. | The index | Read Rare: Rare internal memos and forgotten books](https://readrare.com/)
+
+
+
 * [ |  | Modeling and setup | Jane Street Blog - Can you use autoregressive diffusion to generate market data?](https://blog.janestreet.com/can-you-use-autoregressive-diffusion-to-generate-market-data/)
 
 
