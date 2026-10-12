@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Introducing Microsoft-Decision-1, our model for fast decision-making | How Microsoft-Decision-1 works | Microsoft-Decision-1: Our model for fast decision-making](https://commandline.microsoft.com/microsoft-decision-1-model-foundry/)
+
+
+
 * [ | The rarest docs and books
 you've probably never read. | The index | Read Rare: Rare internal memos and forgotten books](https://readrare.com/)
 
