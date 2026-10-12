@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | archives |  | The Marginalian – Marginalia on our search for meaning.](https://www.themarginalian.org/)
 
 
 * [ |  | Repository navigation | shaongitbd/doory: Open source canva alternative](https://github.com/shaongitbd/doory)
