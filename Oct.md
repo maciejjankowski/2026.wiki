@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Build your own decision model |  | Build your own decision model](https://nishtahir.com/build-your-own-decision-model/)
+
+
+
 * [ | Whistle: Speech to Text in 16.9 MB | The model | Whistle: Speech to Text in 16.9 MB | Cactus](https://cactuscompute.com/blog/whistle)
 
 * [ | Building an interactive instrument for a one-of-a-kind festival | Halfmoon Chimes at Eaux Claires 2026 | Building an interactive instrument for a one-of-a-kind festival](https://benholmen.com/blog/halfmoon-chimes/)
