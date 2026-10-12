@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Modeling and setup | Jane Street Blog - Can you use autoregressive diffusion to generate market data?](https://blog.janestreet.com/can-you-use-autoregressive-diffusion-to-generate-market-data/)
+
+
+
 * [ | Eye of Sauron: Long-Range Hidden Spy Camera Detection and Positioning with Inbuilt Memory EM Radiation | Open Access Media | Eye of Sauron: Long-Range Hidden Spy Camera Detection and Positioning with Inbuilt Memory EM Radiation | USENIX](https://www.usenix.org/conference/usenixsecurity24/presentation/zhang-qibo)
 
 
