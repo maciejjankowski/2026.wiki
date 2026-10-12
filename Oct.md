@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Eye of Sauron: Long-Range Hidden Spy Camera Detection and Positioning with Inbuilt Memory EM Radiation | Open Access Media | Eye of Sauron: Long-Range Hidden Spy Camera Detection and Positioning with Inbuilt Memory EM Radiation | USENIX](https://www.usenix.org/conference/usenixsecurity24/presentation/zhang-qibo)
+
+
+
 * [ | Build your own decision model |  | Build your own decision model](https://nishtahir.com/build-your-own-decision-model/)
 
 
