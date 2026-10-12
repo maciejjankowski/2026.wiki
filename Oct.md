@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | PSPi 6: Raspberry Pi in a PSP | Repository navigation | othermod/PSPi-Version-6](https://github.com/othermod/PSPi-Version-6)
+
+
+
 * [ | Introducing Microsoft-Decision-1, our model for fast decision-making | How Microsoft-Decision-1 works | Microsoft-Decision-1: Our model for fast decision-making](https://commandline.microsoft.com/microsoft-decision-1-model-foundry/)
 
 
