@@ -1,6 +1,7 @@
 worth checking:
 
-* [ | archives |  | The Marginalian – Marginalia on our search for meaning.](https://www.themarginalian.org/)
+
+* [ | archives |  | Vincent van Gogh on Fear, Taking Risks, and How Inspired Mistakes Propel Us Forward – The Marginalian](https://www.themarginalian.org/2026/10/07/van-gogh-fear-risk/)
 
 
 * [ |  | Repository navigation | shaongitbd/doory: Open source canva alternative](https://github.com/shaongitbd/doory)
