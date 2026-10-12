@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Repository navigation | shaongitbd/doory: Open source canva alternative](https://github.com/shaongitbd/doory)
+
+
+
 * [ | PSPi 6: Raspberry Pi in a PSP | Repository navigation | othermod/PSPi-Version-6](https://github.com/othermod/PSPi-Version-6)
 
 
