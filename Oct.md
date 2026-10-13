@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | archives |  | Hermann Hesse on How to Read a Book and How to Read Yourself – The Marginalian](https://www.themarginalian.org/2026/10/12/hermann-hesse-books-poem/)
 
 * [ | archives |  | Vincent van Gogh on Fear, Taking Risks, and How Inspired Mistakes Propel Us Forward – The Marginalian](https://www.themarginalian.org/2026/10/07/van-gogh-fear-risk/)
 
