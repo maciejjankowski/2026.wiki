@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Repository navigation | agamrossen/VolAnti: Open-source acoustic drone detection. It hears the propellers, not the radio, so it works against fibre-optic FPV aircraft that emit no signal at all.](https://github.com/agamrossen/VolAnti)
+
+
+
 * [ | Indra OCR: a 1M-parameter OCR model that reads 49 pages per second on CPU | Layout, boxes and clean markdown | Indra OCR: a 1M-parameter OCR model that reads 49 pages per second on CPU | Datalab](https://www.datalab.to/blog/indra-ocr)
 
 
