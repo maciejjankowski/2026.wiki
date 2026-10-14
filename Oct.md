@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Indra OCR: a 1M-parameter OCR model that reads 49 pages per second on CPU | Layout, boxes and clean markdown | Indra OCR: a 1M-parameter OCR model that reads 49 pages per second on CPU | Datalab](https://www.datalab.to/blog/indra-ocr)
+
+
+
 * [ | Sayso | Repository navigation | watzon/sayso: Dictation that runs on your own computer. Press a key, speak, and the text lands in the app you are using. Free and open source, for macOS, Windows, and Linux.](https://github.com/watzon/sayso)
 
 
