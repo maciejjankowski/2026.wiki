@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Sayso | Repository navigation | watzon/sayso: Dictation that runs on your own computer. Press a key, speak, and the text lands in the app you are using. Free and open source, for macOS, Windows, and Linux.](https://github.com/watzon/sayso)
+
+
+
 * [ | Sound |  | Sound – Bartosz Ciechanowski](https://ciechanow.ski/sound/)
 
 * [ | archives |  | Hermann Hesse on How to Read a Book and How to Read Yourself – The Marginalian](https://www.themarginalian.org/2026/10/12/hermann-hesse-books-poem/)
