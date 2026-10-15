@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Description | Repository navigation | Persianhoosh/Ai-Face-swap: Face swap Live | تغییر چهره ویدیویی](https://github.com/Persianhoosh/Ai-Face-swap)
+
+
+
 * [ |  | Repository navigation | agamrossen/VolAnti: Open-source acoustic drone detection. It hears the propellers, not the radio, so it works against fibre-optic FPV aircraft that emit no signal at all.](https://github.com/agamrossen/VolAnti)
 
 
