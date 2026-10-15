@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Retrieval-based-Voice-Conversion-WebUI | Repository navigation | RVC-Project/Retrieval-based-Voice-Conversion-WebUI: Easily train a good VC model with voice data <= 10 mins!](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI)
+
+
+
 * [ | Ultimate RVC | Repository navigation | JackismyShephard/ultimate-rvc: An app for creating audio-based content such as song covers and speech using Retrieval-based Voice Conversion.](https://github.com/JackismyShephard/ultimate-rvc)
 
 
