@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Feather | Repository navigation | paper-instruments/feather-train: Feather agent harness, training integrations, and evaluation tools for knowledge work](https://github.com/paper-instruments/feather-train)
+
+
+
 * [ | You could have invented transformers from memory | An outer product memory store# | You could have invented transformers from memory | Alex Wang](https://alexwang.ai/posts/associative-memory/)
 
 
