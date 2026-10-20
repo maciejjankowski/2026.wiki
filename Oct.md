@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | How I Found a $90,000 Remote Code Execution Vulnerability in Google | How I found it | How I Found a $90,000 Remote Code Execution Vulnerability in Google | Simon Koeck](https://simonkoeck.com/writeups/google-devsite-flask-session-pickle-rce)
+
+
+
 * [ | Feather | Repository navigation | paper-instruments/feather-train: Feather agent harness, training integrations, and evaluation tools for knowledge work](https://github.com/paper-instruments/feather-train)
 
 
