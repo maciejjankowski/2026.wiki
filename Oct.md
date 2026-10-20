@@ -2,6 +2,8 @@ worth checking:
 
 
 
+* [ | You could have invented transformers from memory | An outer product memory store# | You could have invented transformers from memory | Alex Wang](https://alexwang.ai/posts/associative-memory/)
+
 
 * [ | Retrieval-based-Voice-Conversion-WebUI | Repository navigation | RVC-Project/Retrieval-based-Voice-Conversion-WebUI: Easily train a good VC model with voice data <= 10 mins!](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI)
 
