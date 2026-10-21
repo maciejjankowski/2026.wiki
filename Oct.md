@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | DOOM OS: a custom OS for the Roland SP-404MK2 | Repository navigation | klangfeld-labs/doom-os: The Offical DOOM OS repository](https://github.com/klangfeld-labs/doom-os)
+
+
+
 * [ | How I Found a $90,000 Remote Code Execution Vulnerability in Google | How I found it | How I Found a $90,000 Remote Code Execution Vulnerability in Google | Simon Koeck](https://simonkoeck.com/writeups/google-devsite-flask-session-pickle-rce)
 
 
