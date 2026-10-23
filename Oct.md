@@ -1,6 +1,8 @@
 worth checking:
 
 
+* [ |  |  | What Is Gridification? The Hidden Shift in Recorded Music](https://musicalform.substack.com/p/what-is-gridifcation)
+
 
 * [ | DOOM OS: a custom OS for the Roland SP-404MK2 | Repository navigation | klangfeld-labs/doom-os: The Offical DOOM OS repository](https://github.com/klangfeld-labs/doom-os)
 
