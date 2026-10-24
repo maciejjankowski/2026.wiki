@@ -1,5 +1,7 @@
 worth checking:
 
+* [ | Choose your machine | Octatrack
+MKI · MKII | Modwerk · Mods for Elektron Octatrack, Digitakt & Digitone](https://modwerk.app/)
 
 
 * [ | Sorry, I'm in a meeting. | CHOOSE YOUR MEETING | Fleeting — Sorry, I'm in a meeting](https://iminafleeting.com/?v=en-US)
