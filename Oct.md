@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | AI Image Generation | TLDR | AI Image Generation | danielball.com](https://danielball.com/notes/ai_image_generation.html)
+
 * [ | DT-FM for Digitakt | Repository navigation | mtalikka/DT-FM: 4-op FM synthesis for Digitakt 1, based on digisophie by soejrd](https://github.com/mtalikka/DT-FM)
 * [ | Choose your machine | Octatrack
 MKI · MKII | Modwerk · Mods for Elektron Octatrack, Digitakt & Digitone](https://modwerk.app/)
