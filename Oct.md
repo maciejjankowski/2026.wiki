@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Dear Roland P-6 firmware gods... | MODERATORS | Dear Roland P-6 firmware gods... : r/Roland](https://www.reddit.com/r/Roland/comments/1fqry8y/dear_roland_p6_firmware_gods/)
+
+
+
 * [ | AI Image Generation | TLDR | AI Image Generation | danielball.com](https://danielball.com/notes/ai_image_generation.html)
 
 * [ | DT-FM for Digitakt | Repository navigation | mtalikka/DT-FM: 4-op FM synthesis for Digitakt 1, based on digisophie by soejrd](https://github.com/mtalikka/DT-FM)
