@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | SyntHack OS | Repository navigation | Angelo-politek/Synthack-OS](https://github.com/Angelo-politek/Synthack-OS)
 
 
 * [ | Dear Roland P-6 firmware gods... | MODERATORS | Dear Roland P-6 firmware gods... : r/Roland](https://www.reddit.com/r/Roland/comments/1fqry8y/dear_roland_p6_firmware_gods/)
