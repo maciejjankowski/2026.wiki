@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ |  | How LLMs, reasoning models, and agents relate and fit together | Build Your Own Reasoning Model: A Full Video Course](https://magazine.sebastianraschka.com/p/building-reasoning-models)
+
 * [ | SyntHack OS | Repository navigation | Angelo-politek/Synthack-OS](https://github.com/Angelo-politek/Synthack-OS)
 
 
