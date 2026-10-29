@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | What did Enron know, and when did it know it? | Where to start | What did Enron know? The Enron Brain](https://www.thisandthat.chat/enron/)
+
+
+
 * [ |  | How LLMs, reasoning models, and agents relate and fit together | Build Your Own Reasoning Model: A Full Video Course](https://magazine.sebastianraschka.com/p/building-reasoning-models)
 
 * [ | SyntHack OS | Repository navigation | Angelo-politek/Synthack-OS](https://github.com/Angelo-politek/Synthack-OS)
