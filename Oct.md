@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Preamble | Inside the script | Why Is This Fingerprinting Script Creating Bioweapons?](https://nullpt.rs/fingerprinting-bioweapons)
+
+
+
 * [ | What did Enron know, and when did it know it? | Where to start | What did Enron know? The Enron Brain](https://www.thisandthat.chat/enron/)
 
 
