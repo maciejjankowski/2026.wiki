@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Neo6502 Review | What is the Neo6502 like? | Neo6502 Review - Retro Game Coders](https://retrogamecoders.com/neo6502-review/)
+
+
+
 * [ | Neo6502pc | Products | Neo6502pc - Open Source Hardware Board](https://www.olimex.com/Products/Retro-Computers/Neo6502pc/open-source-hardware)
 
 
