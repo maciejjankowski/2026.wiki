@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Varvara is a computer system for Uxn. | XXIIVV — varvara](https://wiki.xxiivv.com/site/varvara.html)
+
+
+
 * [ | Z80-MBC2: a 4 ICs homebrew Z80 computer | 團隊 (1) | Z80-MBC2: a 4 ICs homebrew Z80 computer | Hackaday.io](https://hackaday.io/project/159973-z80-mbc2-a-4-ics-homebrew-z80-computer)
 
 
