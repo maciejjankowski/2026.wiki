@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Z80-MBC2: a 4 ICs homebrew Z80 computer | 團隊 (1) | Z80-MBC2: a 4 ICs homebrew Z80 computer | Hackaday.io](https://hackaday.io/project/159973-z80-mbc2-a-4-ics-homebrew-z80-computer)
+
+
+
 * [ | FAP80, A retro computer without the retro baggage | Repository navigation | dekuNukem/FAP80: A Z80 retro computer without the retro baggage](https://github.com/dekuNukem/FAP80)
 
 
