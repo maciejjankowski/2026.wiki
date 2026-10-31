@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | FAP80, A retro computer without the retro baggage | Repository navigation | dekuNukem/FAP80: A Z80 retro computer without the retro baggage](https://github.com/dekuNukem/FAP80)
+
+
+
 * [ | Preamble | Inside the script | Why Is This Fingerprinting Script Creating Bioweapons?](https://nullpt.rs/fingerprinting-bioweapons)
 
 
