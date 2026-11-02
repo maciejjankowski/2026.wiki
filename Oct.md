@@ -2,6 +2,9 @@ worth checking:
 
 
 
+
+* [ | RC2014 Zed Pro II | Description | RC2014 Zed Pro II - Z80 Kits](https://z80kits.com/shop/rc2014-zed-pro-ii/)
+
 * [ | Neo6502 Review | What is the Neo6502 like? | Neo6502 Review - Retro Game Coders](https://retrogamecoders.com/neo6502-review/)
 
 
