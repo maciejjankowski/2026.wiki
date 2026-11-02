@@ -1,5 +1,11 @@
 worth checking:
 
+* [ | THEY LAID
+US OFF.
+WE'RE REBUILDING
+THEIR SAAS. | THE SOFTWARE BUILT
+BY THE 99% BELONGS
+TO THE 99%. | OccupySaaS — They laid us off. We're rebuilding their SaaS.](https://occupysaas.com/)
 
 
 * [ | Ship a launch video. | Made by this page, untouched. | LaunchVideo](https://launchvideo.io/)
