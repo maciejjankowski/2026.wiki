@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | THE AUTODIDACTS | Exploring the universe from the inside out | Curiosity Traps — The Autodidacts](https://www.autodidacts.io/curiosity-traps/)
 * [ | THEY LAID
 US OFF.
 WE'RE REBUILDING
