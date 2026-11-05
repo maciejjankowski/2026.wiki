@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Simon Willison’s Weblog | Qwen 3.8 27B on my laptop can interpret model weights, too | Qwen 3.8 27B on my laptop can interpret model weights, too](https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/)
 
 
 * [ | The Leader's Toolkit: 50+ Leadership Cards for Managers |  | The Leader's Toolkit – 50+ Leadership Cards for Managers | Leader Tools](https://leadertools.co/products/the-leaders-toolkit)
