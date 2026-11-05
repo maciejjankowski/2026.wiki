@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | QUESTIONS | Make Firmware, Not War – The FM-1 Firmware Hub: a collection of open-source M-VAVE FM-1 firmwares, one click](https://thefirmwarehub.com/)
 * [ | Simon Willison’s Weblog | Qwen 3.8 27B on my laptop can interpret model weights, too | Qwen 3.8 27B on my laptop can interpret model weights, too](https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/)
 
 
