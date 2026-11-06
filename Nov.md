@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | A faster drop-in replacement for the Firebase Local Emulator Suite | Change one word | Firenook: A faster drop-in for the Firebase emulators](https://firenook.dev/)
+
+
+
 * [ |  | Repository navigation | AGGIB/Stroq: Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks that trace risky commands to the content that dictated them. Open source, no telemetry.](https://github.com/AGGIB/Stroq)
 
 
