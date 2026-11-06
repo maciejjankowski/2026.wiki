@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Repository navigation | AGGIB/Stroq: Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks that trace risky commands to the content that dictated them. Open source, no telemetry.](https://github.com/AGGIB/Stroq)
+
+
+
 * [ | ERNIE
 5.5
 Flash
