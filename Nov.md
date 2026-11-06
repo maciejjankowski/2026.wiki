@@ -2,6 +2,13 @@ worth checking:
 
 
 
+* [ | ERNIE
+5.5
+Flash
+Base | 1. Introduction | ERNIE 5.5 Flash Base · ERNIE](https://ernie.baidu.com/release/ernie-5-5-flash-base/)
+
+
+
 * [ | The Sun and The Air |  | You should absolutely download your favourite youtube videos – The Sun and The Air](https://criminallyvulgar.dev/you-should-absolutely-download-your-favourite-youtube-videos/)
 
 
