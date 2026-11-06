@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | The Sun and The Air |  | You should absolutely download your favourite youtube videos – The Sun and The Air](https://criminallyvulgar.dev/you-should-absolutely-download-your-favourite-youtube-videos/)
+
+
+
 * [ | Linum-AI
 /
 pjit-21k 
