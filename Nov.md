@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Introducing Inkling 2 Small | Capabilities# | Introducing Inkling 2 Small - Thinking Machines Lab](https://thinkingmachines.ai/news/inkling-2-small/)
+
+
+
 * [ | A faster drop-in replacement for the Firebase Local Emulator Suite | Change one word | Firenook: A faster drop-in for the Firebase emulators](https://firenook.dev/)
 
 
