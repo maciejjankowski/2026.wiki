@@ -2,6 +2,17 @@ worth checking:
 
 
 
+* [ | Linum-AI
+/
+pjit-21k 
+Like
+22
+Follow
+Linum AI
+60 | Usage | Linum-AI/pjit-21k · Hugging Face](https://huggingface.co/Linum-AI/pjit-21k)
+
+
+
 * [ | A Text-to-Image Model Trained for $21K
 (Pyramid-JiT) | Repository navigation | Linum-AI/pjit-21k: 2B-parameter pixel-space text-to-image model (Pyramid-JiT) trained for $21K](https://github.com/Linum-AI/pjit-21k)
 
