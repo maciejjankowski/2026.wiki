@@ -1,5 +1,10 @@
 worth checking:
 
+
+
+* [ | A Text-to-Image Model Trained for $21K
+(Pyramid-JiT) | Repository navigation | Linum-AI/pjit-21k: 2B-parameter pixel-space text-to-image model (Pyramid-JiT) trained for $21K](https://github.com/Linum-AI/pjit-21k)
+
 * [ | Sparks of Weight-Space Programming:
 LLMs can natively read & write neural network weights | Weight-Space Programming | Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights](https://rikiyat.github.io/blog/weight-space-programming/)
 * [ |  | QUESTIONS | Make Firmware, Not War – The FM-1 Firmware Hub: a collection of open-source M-VAVE FM-1 firmwares, one click](https://thefirmwarehub.com/)
