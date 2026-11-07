@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Defence Innovation Accelerator for the North Atlantic |  | NATO DIANA | Home](https://www.diana.nato.int/)
+
+
+
 * [ | Introducing Inkling 2 Small | Capabilities# | Introducing Inkling 2 Small - Thinking Machines Lab](https://thinkingmachines.ai/news/inkling-2-small/)
 
 
