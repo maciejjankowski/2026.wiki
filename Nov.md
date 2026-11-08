@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | HyperFlow H3 Flash | Repository navigation | Video-Rebirth/hyperflow-h3-flash: HyperFlow H3 Flash: Video Rebirth's 13.7B, 4- to 8-step compressed MiniMax-H3 for joint video and audio generation (INT8 and GGUF)](https://github.com/Video-Rebirth/hyperflow-h3-flash)
+
+
+
 * [ | Laplace’s Scissors | Repository navigation | Miyamoto-Renya/LaplacesScissors: Laplace's Scissors: protected readout rotations for open LLMs. Diagnose weak output directions, repair answers, preserve successful generations, and analyze scaling deviations with Rust and Triton on CUDA/HIP.](https://github.com/Miyamoto-Renya/LaplacesScissors)
 
 
