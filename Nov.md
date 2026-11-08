@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Laplace’s Scissors | Repository navigation | Miyamoto-Renya/LaplacesScissors: Laplace's Scissors: protected readout rotations for open LLMs. Diagnose weak output directions, repair answers, preserve successful generations, and analyze scaling deviations with Rust and Triton on CUDA/HIP.](https://github.com/Miyamoto-Renya/LaplacesScissors)
+
+
+
 * [ | Defence Innovation Accelerator for the North Atlantic |  | NATO DIANA | Home](https://www.diana.nato.int/)
 
 
