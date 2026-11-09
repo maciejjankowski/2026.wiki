@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Vegetable Gardening for Engineers | Table of Contents | Vegetable Gardening for Engineers | John Chang (jrc+)](https://jrcpl.us/contrib/2020/gardening-for-engineers/)
+
+
+
 * [ | ByteCradle 6502 | Repository navigation | ifilot/bytecradle-6502: Homebrew 6502-based computer](https://github.com/ifilot/bytecradle-6502)
 
 
