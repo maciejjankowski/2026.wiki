@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | First steps in bare-metal programming using UEFI – series index |  | Kevin Boone: First steps in bare-metal programming using UEFI – series index](https://kevinboone.me/efitest_index.html)
+
+
+
 * [ |  | Complaining | Goodbye Claude, Hello Pi](https://caleb.software/posts/claude-to-pi.html)
 
 
