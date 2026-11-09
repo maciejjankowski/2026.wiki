@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Complaining | Goodbye Claude, Hello Pi](https://caleb.software/posts/claude-to-pi.html)
+
+
+
 * [ | Metadata | Out-of-core execution | Writing as a thinking tool](https://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html)
 
 
