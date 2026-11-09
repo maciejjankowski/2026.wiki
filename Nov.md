@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Air holes turn silicon wafers into flat ultraviolet focusing mirrors for compact optics | Trapping light in air instead of silicon | Air holes turn silicon wafers into flat ultraviolet focusing mirrors for compact optics](https://phys.org/news/2026-11-air-holes-silicon-wafers-flat.html)
+
+
+
 * [ | Vegetable Gardening for Engineers | Table of Contents | Vegetable Gardening for Engineers | John Chang (jrc+)](https://jrcpl.us/contrib/2020/gardening-for-engineers/)
 
 
