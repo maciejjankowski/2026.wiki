@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Metadata | Out-of-core execution | Writing as a thinking tool](https://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html)
+
+
+
 * [ | Every processor die anyone has photographed and given away | MOS Technology 6502 (6502D marking) | Every processor die anyone has photographed and given away](https://sheets.works/data-viz/cpu-dies)
 
 
