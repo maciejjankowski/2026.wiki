@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Every processor die anyone has photographed and given away | MOS Technology 6502 (6502D marking) | Every processor die anyone has photographed and given away](https://sheets.works/data-viz/cpu-dies)
+
+
+
 * [ | Air holes turn silicon wafers into flat ultraviolet focusing mirrors for compact optics | Trapping light in air instead of silicon | Air holes turn silicon wafers into flat ultraviolet focusing mirrors for compact optics](https://phys.org/news/2026-11-air-holes-silicon-wafers-flat.html)
 
 
