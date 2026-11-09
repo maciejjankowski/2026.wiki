@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | ByteCradle 6502 | Repository navigation | ifilot/bytecradle-6502: Homebrew 6502-based computer](https://github.com/ifilot/bytecradle-6502)
+
+
+
 * [ | Z80 Single Board Computer | Achtung! | Z80 Single Board Computer – MADEXP](https://www.madexp.it/2018/02/26/z80-single-board-computer/)
 
 
