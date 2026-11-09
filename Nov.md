@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Auteur | WikiHack · Wikipedia, as linked by Hacker News](https://wikihack.netlify.app/)
+
+
+
 * [ | Today’s shelf | TOPICS | HackerBooks: Books mentioned in Hacker News comments](https://hackerbooks.org/)
 
 
