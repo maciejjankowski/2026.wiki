@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | RC2014 Zed II | Description | RC2014 Zed II - Z80 Kits](https://z80kits.com/shop/rc2014-zed-ii/)
+
+
+
 * [ | What's In My Cart? |  | Shopping Cart | iMania.dk](https://www.imania.dk/shopping_cart.htm)
 
 
