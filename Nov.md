@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Projekty 8-bit | Ostatnie wpisy | Projekty 8-bit – RetroElectro](https://www.vtsys.pl/moduly-rc2014/)
+
+
+
 * [ | RC2014 Zed II | Description | RC2014 Zed II - Z80 Kits](https://z80kits.com/shop/rc2014-zed-ii/)
 
 
