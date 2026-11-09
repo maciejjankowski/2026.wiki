@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | SBC Z80-128k | Ostatnie wpisy | SBC Z80-128k – RetroElectro](https://www.vtsys.pl/moduly-rc2014/sbc-z80-128k/)
+
+
+
 * [ | Projekty 8-bit | Ostatnie wpisy | Projekty 8-bit – RetroElectro](https://www.vtsys.pl/moduly-rc2014/)
 
 
