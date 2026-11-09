@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Anatomy of Apple's Personal Knowledge Graph | Finding | Anatomy of Apple's Personal Knowledge Graph — Eighth Rank](https://8rank.ai/game/apple-intelligence-personal-knowledge-graph)
+
+
+
 * [ | echo-dot-assist | Repository navigation | Gamer92000/echo-dot-assist: Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.](https://github.com/Gamer92000/echo-dot-assist/tree/main)
 
 
