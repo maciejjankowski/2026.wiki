@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Z80 Single Board Computer | Achtung! | Z80 Single Board Computer – MADEXP](https://www.madexp.it/2018/02/26/z80-single-board-computer/)
+
+
+
 * [ | Specifications | Repository navigation | skiselev/zeta_sbc: Zeta SBC is an Zilog Z80 based single board computer. It is inspired by Ampro Little Board Z80 and N8VEM project. Zeta SBC is software compatible with RomWBW Firmware](https://github.com/skiselev/zeta_sbc)
 
 
