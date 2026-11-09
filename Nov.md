@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | ANB6502 Is a Single-Board Computer with VGA Output That Anyone Can Build | Runs up to 2MHz, and features 32K of ROM, 16K of RAM, and VGA output. | ANB6502 Is a Single-Board Computer with VGA Output That Anyone Can Build - Hackster.io](https://www.hackster.io/news/anb6502-is-a-single-board-computer-with-vga-output-that-anyone-can-build-ab1eb64f07ed)
+
+
+
 * [ | HyperFlow H3 Flash | Repository navigation | Video-Rebirth/hyperflow-h3-flash: HyperFlow H3 Flash: Video Rebirth's 13.7B, 4- to 8-step compressed MiniMax-H3 for joint video and audio generation (INT8 and GGUF)](https://github.com/Video-Rebirth/hyperflow-h3-flash)
 
 
