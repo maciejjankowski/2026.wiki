@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | HACKADAY | 5 THOUGHTS ON “IT’S ALPINE LINUX, ON A KINDLE PAPERWHITE 3” | It’s Alpine Linux, On A Kindle Paperwhite 3 | Hackaday](https://hackaday.com/2026/11/06/its-alpine-linux-on-a-kindle-paperwhite-3/)
+
+
+
 * [ |  | Auteur | WikiHack · Wikipedia, as linked by Hacker News](https://wikihack.netlify.app/)
 
 
