@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Today’s shelf | TOPICS | HackerBooks: Books mentioned in Hacker News comments](https://hackerbooks.org/)
+
+
+
 * [ | First steps in bare-metal programming using UEFI – series index |  | Kevin Boone: First steps in bare-metal programming using UEFI – series index](https://kevinboone.me/efitest_index.html)
 
 
