@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Specifications | Repository navigation | skiselev/zeta_sbc: Zeta SBC is an Zilog Z80 based single board computer. It is inspired by Ampro Little Board Z80 and N8VEM project. Zeta SBC is software compatible with RomWBW Firmware](https://github.com/skiselev/zeta_sbc)
+
+
+
 * [ | SBC Z80-128k | Ostatnie wpisy | SBC Z80-128k – RetroElectro](https://www.vtsys.pl/moduly-rc2014/sbc-z80-128k/)
 
 
