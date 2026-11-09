@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Wilson Tovar (krthr) |  | Person of Interest – Wilson Tovar (krthr)](https://krthr.co/person-of-interest/)
+
+
+
 * [ | Anatomy of Apple's Personal Knowledge Graph | Finding | Anatomy of Apple's Personal Knowledge Graph — Eighth Rank](https://8rank.ai/game/apple-intelligence-personal-knowledge-graph)
 
 
