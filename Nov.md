@@ -2,6 +2,12 @@ worth checking:
 
 
 
+* [ | Mac Everywhere.
+On Whatever Display. | Your Mac’s windows.
+Arranged your way. | MeowDisplay — Mac Everywhere, On Whatever Display.](https://meowdisplay.app/)
+
+
+
 * [ | Courses built from Hacker News posts. | The courses | Hacker Tutorials](https://hackertutorials.com/)
 
 * [ | GlitchCaster | TEAM (1) | GlitchCaster | Hackaday.io](https://hackaday.io/project/206756-glitchcaster)
