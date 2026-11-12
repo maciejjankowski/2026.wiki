@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Modern Web Guidance | Repository navigation | GoogleChrome/modern-web-guidance: Keep your coding agent up to date with the latest web best practices](https://github.com/GoogleChrome/modern-web-guidance)
+
+
+
 * [ | Flow programming for microcontrollers | For makers and programmers | ThingStudio: flow programming for microcontrollers](https://thingstudio.net/)
 
 
