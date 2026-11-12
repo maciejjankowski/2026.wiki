@@ -2,6 +2,9 @@ worth checking:
 
 
 
+
+* turn into a story: [ | The Learjet repo man | Business has never been better for the fearless pilot who takes back millionaires' expensive toys. | The Learjet repo man - Salon.com](https://www.salon.com/2009/06/06/lear_jet_repo_man/)
+
 * [ | Modern Web Guidance | Repository navigation | GoogleChrome/modern-web-guidance: Keep your coding agent up to date with the latest web best practices](https://github.com/GoogleChrome/modern-web-guidance)
 
 
