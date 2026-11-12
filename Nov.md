@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | James Stanley |  | James Stanley - How to make a CNC plasma cutter with high-frequency start](https://incoherency.co.uk/blog/stories/cnc-plasma-cutter.html)
+
+
+
 * [ | Mac Everywhere.
 On Whatever Display. | Float Mac windows
 over your layout. | MeowDisplay — Mac Everywhere, On Whatever Display.](https://meowdisplay.app/)
