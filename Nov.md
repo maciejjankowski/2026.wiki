@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Repository navigation | chocoford/ExcalidrawZ: Excalidraw app for mac. Powered by pure SwiftUI.](https://github.com/chocoford/ExcalidrawZ)
+
+
+
 * [ | James Stanley |  | James Stanley - How to make a CNC plasma cutter with high-frequency start](https://incoherency.co.uk/blog/stories/cnc-plasma-cutter.html)
 
 
