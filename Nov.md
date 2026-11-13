@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | ZigZag | Repository navigation | simpsoka/zigzag: Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create designs with AI agents via MCP.](https://github.com/simpsoka/zigzag)
+
+
+
 * [ |  | Repository navigation | chocoford/ExcalidrawZ: Excalidraw app for mac. Powered by pure SwiftUI.](https://github.com/chocoford/ExcalidrawZ)
 
 
