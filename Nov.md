@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | getmural.me | Repository navigation | nikivanov/mural: Mural - a low cost wall plotter](https://github.com/nikivanov/mural)
+
 https://github.com/russell-dot-js/mullet
 
 * [ | ZigZag | Repository navigation | simpsoka/zigzag: Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create designs with AI agents via MCP.](https://github.com/simpsoka/zigzag)
