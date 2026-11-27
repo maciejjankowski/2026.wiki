@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | Teach R1's Reasoning to a 7B Student | What Is LLM Distillation? Learning From a Big Model](https://theaiengineer.substack.com/p/how-deepseek-distilled-r1)
 * [ |  | Results on established open-source codes | Agentic Algorithm Engineering (AAE)](https://chszlab.github.io/AgenticAlgorithmEngineering/)
 * [ | 02-baremetal-os | Repository navigation | llm.asm/02-baremetal-os at main · alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os)
 * [ | Rent's due. You have a modular synth and a phone that won't stop ringing. | Basics | Synth Patch Hero](https://swarkentin.github.io/synth-patch-hero/#/)
