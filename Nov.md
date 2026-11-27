@@ -2,6 +2,12 @@ worth checking:
 
 
 
+* [ | M-VAVE
+FM1
+FIRMWARE | LATEST · 26 NOVEMBER 2026 | M-VAVE FM1 firmware](https://fm1-editor.com/firmware/)
+
+
+
 * [ | ALL CHARTS |  | All charts · Charts · BUI](https://bui.preetham.top/charts/all/)
 
 
