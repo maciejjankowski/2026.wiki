@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Introducing Ternary Bonsai 2.5 27B: Powering Agentic Coding and Private Knowledge Work | Platform Coverage | PrismML — Introducing Ternary Bonsai 2.5 27B: Powering Agentic Coding and Private Knowledge Work](https://prismml.com/news/bonsai-2-5-27b)
 
 
 * [ |  |  | Declare — a UI language for you and your AI](https://davidtemkin.github.io/declarelang/)
