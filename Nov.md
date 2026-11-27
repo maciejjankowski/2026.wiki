@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | ALL CHARTS |  | All charts · Charts · BUI](https://bui.preetham.top/charts/all/)
+
+
+
 * [ | getmural.me | Repository navigation | nikivanov/mural: Mural - a low cost wall plotter](https://github.com/nikivanov/mural)
 
 https://github.com/russell-dot-js/mullet
