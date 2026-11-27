@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | Declare — a UI language for you and your AI](https://davidtemkin.github.io/declarelang/)
+
+
+
 * [ | M-VAVE
 FM1
 FIRMWARE | LATEST · 26 NOVEMBER 2026 | M-VAVE FM1 firmware](https://fm1-editor.com/firmware/)
