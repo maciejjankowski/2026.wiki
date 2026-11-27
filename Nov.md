@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | LookAtMyQuant | Repository navigation | ShinMegamiBoson/lookatmyquant: A quantization compiler that delivers 12× lower KL than Q4_K_M at the same file size](https://github.com/ShinMegamiBoson/lookatmyquant)
 * [ | Basil Halperin | FACT 0: GDP per person correlates with good things | Macrohistory in Six Facts — Basil Halperin](https://basilhalperin.com/essays/macrohistory.html)
 * [ | Introducing Ternary Bonsai 2.5 27B: Powering Agentic Coding and Private Knowledge Work | Platform Coverage | PrismML — Introducing Ternary Bonsai 2.5 27B: Powering Agentic Coding and Private Knowledge Work](https://prismml.com/news/bonsai-2-5-27b)
 
