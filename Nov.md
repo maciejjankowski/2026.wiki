@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | 02-baremetal-os | Repository navigation | llm.asm/02-baremetal-os at main · alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os)
 * [ | Rent's due. You have a modular synth and a phone that won't stop ringing. | Basics | Synth Patch Hero](https://swarkentin.github.io/synth-patch-hero/#/)
 * [ | 138 | LESSWRONG | Models Can Communicate via Inference Servers Despite Being Sandboxed — LessWrong](https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being)
 * [ | LookAtMyQuant | Repository navigation | ShinMegamiBoson/lookatmyquant: A quantization compiler that delivers 12× lower KL than Q4_K_M at the same file size](https://github.com/ShinMegamiBoson/lookatmyquant)
