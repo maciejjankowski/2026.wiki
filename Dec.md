@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Touching Grass Isn’t Enough: The Furry Fandom’s Issues Are Structural | Root Causes | Touching Grass Isn’t Enough: The Furry Fandom’s Issues Are Structural - Dhole Moments](https://soatok.blog/2026/10/02/touching-grass-isnt-enough-the-furry-fandoms-issues-are-structural/)
 * [ | Yorgos Lanthimos | Contents | Yorgos Lanthimos - Wikipedia](https://en.wikipedia.org/wiki/Yorgos_Lanthimos)
 * [ | Artificial Intelligence for the Z80 | Understanding AI, one program at a time | Artificial Intelligence for the Z80 | dfsantos.com](https://www.dfsantos.com/en/libro-ia-z80)
 * [ | j0kerpack InfeKt-FM1: Access Virus-inspired VA synth firmware for the M-VAVE FM-1 | Madrona Labs Aalto 2 review: the West Coast synth plugin you can’t ignore just got a level up | j0kerpack InfeKt-FM1: Access Virus-inspired VA synth firmware for the M-VAVE FM-1 - SYNTH ANATOMY](https://synthanatomy.com/2026/11/j0kerpack-infekt-fm1-acess-virus-inspired-va-synth-firmware-for-the-m-vave-fm-1.html)
