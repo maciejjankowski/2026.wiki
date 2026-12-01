@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | LookAtMyQuant | Repository navigation | ShinMegamiBoson/lookatmyquant: A quantization compiler that delivers 12× lower KL than Q4_K_M at the same file size](https://github.com/ShinMegamiBoson/lookatmyquant)
+
+
+
 * [ | nari-labs
 /
 Qwen3.8-27B-NariQ-GGUF 
