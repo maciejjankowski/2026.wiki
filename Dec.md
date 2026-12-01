@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Introducing Inkling 2 Mini | Capabilities# | Introducing Inkling 2 Mini - Thinking Machines Lab](https://thinkingmachines.ai/news/inkling-2-mini/)
+
+
+
 * [ | Programming in the Machine Code Space:
 LLMs can read & write executables byte by byte | Machine Code Programming | Programming in the Machine Code Space: LLMs can read & write executables byte by byte](https://sgiannopoulos.github.io/blog/machine-code-programming/)
 
