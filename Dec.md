@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Artificial Intelligence for the Z80 | Understanding AI, one program at a time | Artificial Intelligence for the Z80 | dfsantos.com](https://www.dfsantos.com/en/libro-ia-z80)
 * [ | j0kerpack InfeKt-FM1: Access Virus-inspired VA synth firmware for the M-VAVE FM-1 | Madrona Labs Aalto 2 review: the West Coast synth plugin you can’t ignore just got a level up | j0kerpack InfeKt-FM1: Access Virus-inspired VA synth firmware for the M-VAVE FM-1 - SYNTH ANATOMY](https://synthanatomy.com/2026/11/j0kerpack-infekt-fm1-acess-virus-inspired-va-synth-firmware-for-the-m-vave-fm-1.html)
 * [ | Releasing a custom firmware for the volca drum | MODERATORS | Releasing a custom firmware for the volca drum : r/volcas](https://www.reddit.com/r/volcas/comments/1vkbtzr/releasing_a_custom_firmware_for_the_volca_drum/)
 * [ | The M-Vave FM-1 FM Synthesizer And The Success Of Open Source | Main navigation | The M-Vave FM-1 FM Synthesizer And The Success Of Open Source | #! code](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source)
