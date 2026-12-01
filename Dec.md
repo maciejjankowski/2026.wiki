@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | Courses built from Hacker News posts. | The courses | Hacker Tutorials](https://hackertutorials.com/)
+
 * [ |  |  | HTMAA 2026](https://pub.cba.mit.edu/863.26/site/)
 * [ |  |  | HackerTV](https://hackertv.org/)
 * [ | Touching Grass Isn’t Enough: The Furry Fandom’s Issues Are Structural | Root Causes | Touching Grass Isn’t Enough: The Furry Fandom’s Issues Are Structural - Dhole Moments](https://soatok.blog/2026/10/02/touching-grass-isnt-enough-the-furry-fandoms-issues-are-structural/)
