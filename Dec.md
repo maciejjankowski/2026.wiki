@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | A beginner's guide to Local AI with Inkling, Qwen, and Unsloth | What Do You Need to Run a Local AI at Home? | A beginner's guide to Local AI with Inkling, Qwen, and Unsloth | GPU Partner](https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth)
+
+
+
 * [ | Introducing Inkling 2 Mini | Capabilities# | Introducing Inkling 2 Mini - Thinking Machines Lab](https://thinkingmachines.ai/news/inkling-2-mini/)
 
 
