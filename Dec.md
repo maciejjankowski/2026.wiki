@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team | Copy linkA new version of Clairic: redesigned after the preview release | An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team | Cloudflare Blog](https://blog.cloudflare.com/open-clairic/)
+
+
+
 * [ | Bob’s Company |  | Bob’s Company | Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org/2026/11/28/bob/)
 
 
