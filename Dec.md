@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Releasing a custom firmware for the volca drum | MODERATORS | Releasing a custom firmware for the volca drum : r/volcas](https://www.reddit.com/r/volcas/comments/1vkbtzr/releasing_a_custom_firmware_for_the_volca_drum/)
 * [ | The M-Vave FM-1 FM Synthesizer And The Success Of Open Source | Main navigation | The M-Vave FM-1 FM Synthesizer And The Success Of Open Source | #! code](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source)
 * [ | SMART PEOPLE WHO GIVE A SHIT USE TOOLS |  | Smart People Who Give a Shit Use Tools - Ian Duncan](https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools)
 * [ | 72-Hour Fasting Can Reset Your Entire Immune System, USC Study Shows | SCIENCE IN HAND | 72-Hour Fasting Can Reset Your Entire Immune System, USC Study Shows](https://scienceinhand.com/72-hour-fasting-can-reset-your-entire-immune-system-usc-study-shows/)
