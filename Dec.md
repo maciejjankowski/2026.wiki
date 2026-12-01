@@ -2,6 +2,17 @@ worth checking:
 
 
 
+* [ | nari-labs
+/
+Qwen3.8-27B-NariQ-GGUF 
+Like
+64
+Follow
+Nari Labs
+9.89k | Quickstart | nari-labs/Qwen3.8-27B-NariQ-GGUF · Hugging Face](https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF)
+
+
+
 * [ | An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team | Copy linkA new version of Clairic: redesigned after the preview release | An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team | Cloudflare Blog](https://blog.cloudflare.com/open-clairic/)
 
 
