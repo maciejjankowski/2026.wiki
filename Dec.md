@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  |  | HackerTV](https://hackertv.org/)
 * [ | Touching Grass Isn’t Enough: The Furry Fandom’s Issues Are Structural | Root Causes | Touching Grass Isn’t Enough: The Furry Fandom’s Issues Are Structural - Dhole Moments](https://soatok.blog/2026/10/02/touching-grass-isnt-enough-the-furry-fandoms-issues-are-structural/)
 * [ | Yorgos Lanthimos | Contents | Yorgos Lanthimos - Wikipedia](https://en.wikipedia.org/wiki/Yorgos_Lanthimos)
 * [ | Artificial Intelligence for the Z80 | Understanding AI, one program at a time | Artificial Intelligence for the Z80 | dfsantos.com](https://www.dfsantos.com/en/libro-ia-z80)
