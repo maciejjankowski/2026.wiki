@@ -2,6 +2,11 @@ worth checking:
 
 
 
+* [ | Programming in the Machine Code Space:
+LLMs can read & write executables byte by byte | Machine Code Programming | Programming in the Machine Code Space: LLMs can read & write executables byte by byte](https://sgiannopoulos.github.io/blog/machine-code-programming/)
+
+
+
 * [ | LookAtMyQuant | Repository navigation | ShinMegamiBoson/lookatmyquant: A quantization compiler that delivers 12× lower KL than Q4_K_M at the same file size](https://github.com/ShinMegamiBoson/lookatmyquant)
 
 
