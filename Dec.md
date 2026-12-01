@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | 72-Hour Fasting Can Reset Your Entire Immune System, USC Study Shows | SCIENCE IN HAND | 72-Hour Fasting Can Reset Your Entire Immune System, USC Study Shows](https://scienceinhand.com/72-hour-fasting-can-reset-your-entire-immune-system-usc-study-shows/)
 
 
 * [ | AffrescoUI | Repository navigation | RiccardoSottini/AffrescoUI: Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI.](https://github.com/RiccardoSottini/AffrescoUI)
