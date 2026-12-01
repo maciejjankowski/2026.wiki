@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Bob’s Company |  | Bob’s Company | Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org/2026/11/28/bob/)
+
+
+
 * [ | Courses built from Hacker News posts. | The courses | Hacker Tutorials](https://hackertutorials.com/)
 
 * [ |  |  | HTMAA 2026](https://pub.cba.mit.edu/863.26/site/)
