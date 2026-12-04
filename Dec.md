@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Derek Sivers | #1 : Island by Aldous Huxley | My life was changed by four sentences in four books | Derek Sivers](https://sive.rs/4s4b)
+
+
+
 * [ | Engineering Leadership | This post is for paid subscribers | Good Culture is the Biggest Productivity Hack, Not AI](https://newsletter.eng-leadership.com/p/good-culture-is-the-biggest-productivity)
 
 
