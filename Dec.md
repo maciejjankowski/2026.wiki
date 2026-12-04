@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Engineering Leadership | This post is for paid subscribers | Good Culture is the Biggest Productivity Hack, Not AI](https://newsletter.eng-leadership.com/p/good-culture-is-the-biggest-productivity)
+
+
+
 * [ | A beginner's guide to Local AI with Inkling, Qwen, and Unsloth | What Do You Need to Run a Local AI at Home? | A beginner's guide to Local AI with Inkling, Qwen, and Unsloth | GPU Partner](https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth)
 
 
