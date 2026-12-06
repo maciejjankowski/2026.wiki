@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | [UNLOCK][ROOT][TWRP][UNBRICK] Amazon Echo Show 8 2nd Gen / 2021 (athena) |  | [UNLOCK][ROOT][TWRP][UNBRICK] Amazon Echo Show 8 2nd Gen / 2021 (athena) | XDA Forums](https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-8-2nd-gen-2021-athena.4804958/)
+
+
+
 * [ |  | Repository navigation | HuskerMinion/techo5: Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.](https://github.com/HuskerMinion/techo5)
 
 
