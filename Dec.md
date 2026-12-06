@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Repository navigation | HuskerMinion/techo5: Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.](https://github.com/HuskerMinion/techo5)
+
+
+
 * [ | Unlimited SVG Works | Repository navigation | baidu/Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything](https://github.com/baidu/Unlimited-SVG/)
 
 
