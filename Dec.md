@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | A Language Model Architecture Whose Initial Weights an LLM Can Write as Code | Results | A Language Model Architecture Whose Initial Weights an LLM Can Write as Code](https://weights-as-code.pages.dev/)
 * [ | Qwen
 /
 Qwen4-35B-A3B 
