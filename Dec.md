@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | birep/LLM_UI_SMELLS.md | No results found | LLM UI Smells](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
 * [ | Local models are good enough now | Contending with quantization | alec potluri](https://www.potluria.com/blog/local-models-are-good-enough-now)
 
 
