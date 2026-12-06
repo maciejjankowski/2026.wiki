@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Making cement in seconds just needs a really big microwave | 4 billion tons | Making cement in seconds just needs a really big microwave - Ars Technica](https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/)
+
+
+
 * [ |  | Repository navigation | arwidcool/BetterSPICE: Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents.](https://github.com/arwidcool/BetterSPICE)
 
 
