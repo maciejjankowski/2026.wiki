@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Local models are good enough now | Contending with quantization | alec potluri](https://www.potluria.com/blog/local-models-are-good-enough-now)
 
 
 * [ | Making cement in seconds just needs a really big microwave | 4 billion tons | Making cement in seconds just needs a really big microwave - Ars Technica](https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/)
