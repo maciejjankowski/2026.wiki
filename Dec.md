@@ -1,5 +1,13 @@
 worth checking:
 
+* [ | baidu
+/
+Unlimited-SVG 
+Like
+1.06k
+Follow
+BAIDU
+4.95k | Release | baidu/Unlimited-SVG · Hugging Face](https://huggingface.co/baidu/Unlimited-SVG)
 * [ | A Language Model Architecture Whose Initial Weights an LLM Can Write as Code | Results | A Language Model Architecture Whose Initial Weights an LLM Can Write as Code](https://weights-as-code.pages.dev/)
 * [ | Qwen
 /
