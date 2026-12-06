@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Repository navigation | arwidcool/BetterSPICE: Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents.](https://github.com/arwidcool/BetterSPICE)
+
+
+
 * [ | [UNLOCK][ROOT][TWRP][UNBRICK] Amazon Echo Show 8 2nd Gen / 2021 (athena) |  | [UNLOCK][ROOT][TWRP][UNBRICK] Amazon Echo Show 8 2nd Gen / 2021 (athena) | XDA Forums](https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-8-2nd-gen-2021-athena.4804958/)
 
 
