@@ -1,5 +1,13 @@
 worth checking:
 
+* [ | Qwen
+/
+Qwen4-35B-A3B 
+Like
+4.11k
+Follow
+Qwen
+121k | Qwen4 Highlights | Qwen/Qwen4-35B-A3B · Hugging Face](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 * [ | birep/LLM_UI_SMELLS.md | No results found | LLM UI Smells](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
 * [ | Local models are good enough now | Contending with quantization | alec potluri](https://www.potluria.com/blog/local-models-are-good-enough-now)
 
