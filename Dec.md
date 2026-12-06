@@ -2,6 +2,13 @@ worth checking:
 
 
 
+* [ | Claude 
+Coke
+: Prevent
+Automated Crime by Agents | KEY TAKEAWAYS | Claude Coke: Prevent Automated Crime by Agents](https://ghollbeck.github.io/claude-coke-blog/)
+
+
+
 * [ | Derek Sivers | #1 : Island by Aldous Huxley | My life was changed by four sentences in four books | Derek Sivers](https://sive.rs/4s4b)
 
 
