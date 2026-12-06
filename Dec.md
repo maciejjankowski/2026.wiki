@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Unlimited SVG Works | Repository navigation | baidu/Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything](https://github.com/baidu/Unlimited-SVG/)
+
+
+
 * [ | Claude 
 Coke
 : Prevent
