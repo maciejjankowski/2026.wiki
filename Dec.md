@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | 21 Hardware Design Rules You Should NEVER Break | Rule #21 – NEVER Put Connectors on Opposite Edges of the Board | 21 Hardware Design Rules You Should NEVER Break](https://predictabledesigns.com/hardware-design-rules-never-break/)
+
+
+
 * [ | Polish what your agent writes before it goes out | Hand-off from your session | Draftmux: polish what your agent writes before it goes out](https://draftmux.raine.dev/)
 
 
