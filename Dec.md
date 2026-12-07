@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | µ-Wire – USB on an ATtiny 10 | AVR-GCC issues | µ-Wire – USB on an ATtiny 10 – Tim's Blog](https://cpldcpu.com/2014/03/19/%c2%b5-wire-usb-on-an-attiny-10/)
+
+
+
 * [ |  | Repository navigation | dojoe/noiseplug: The Noiseplug, an ATtiny9 µC playing a chiptune](https://github.com/dojoe/noiseplug)
 
 
