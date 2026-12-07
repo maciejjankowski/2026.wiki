@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Repository navigation | dojoe/noiseplug: The Noiseplug, an ATtiny9 µC playing a chiptune](https://github.com/dojoe/noiseplug)
+
+
+
 * [ | 21 Hardware Design Rules You Should NEVER Break | Rule #21 – NEVER Put Connectors on Opposite Edges of the Board | 21 Hardware Design Rules You Should NEVER Break](https://predictabledesigns.com/hardware-design-rules-never-break/)
 
 
