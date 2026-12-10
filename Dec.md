@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | iDroid | Repository navigation | tiann/iDroid: Open an app. You're in iOS.](https://github.com/tiann/iDroid)
+
+
+
 * [ | µ-Wire – USB on an ATtiny 10 | AVR-GCC issues | µ-Wire – USB on an ATtiny 10 – Tim's Blog](https://cpldcpu.com/2014/03/19/%c2%b5-wire-usb-on-an-attiny-10/)
 
 
