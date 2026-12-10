@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Repository navigation | QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
+
+
+
 * [ | iDroid | Repository navigation | tiann/iDroid: Open an app. You're in iOS.](https://github.com/tiann/iDroid)
 
 
