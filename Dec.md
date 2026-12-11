@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Behind the Curtain: Unsafe AI houses |  | Behind the Curtain: Unsafe AI houses](https://www.axios.com/2026/12/10/ai-nsa-safety-offices)
 
 
 * [ |  | Repository navigation | QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
