@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | CircuitPlan | Repository navigation | boraiks/circuitplan.com: Snap your schematic. Build it on a breadboard, step by step.](https://github.com/boraiks/circuitplan.com)
 
 
 * [ | How to Hack Time, With C2PA | Background | How to Hack Time, With C2PA | Blog](https://www.da.vidbuchanan.co.uk/blog/hacking-time.html)
