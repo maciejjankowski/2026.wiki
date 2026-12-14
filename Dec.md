@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ |  |  | Ask HN: What are your favorite niche books? | Hacker News](https://news.ycombinator.com/item?id=50865757)
+
 * [ | CircuitPlan | Repository navigation | boraiks/circuitplan.com: Snap your schematic. Build it on a breadboard, step by step.](https://github.com/boraiks/circuitplan.com)
 
 
