@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | 一加平板 2 Pro 运行原生 macOS | Repository navigation | yzddmr6/onepluspad-2pro-macos: 在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)](https://github.com/yzddmr6/onepluspad-2pro-macos)
 * [ | Behind the Curtain: Unsafe AI houses |  | Behind the Curtain: Unsafe AI houses](https://www.axios.com/2026/12/10/ai-nsa-safety-offices)
 
 
