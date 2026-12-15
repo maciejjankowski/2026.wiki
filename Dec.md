@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | pwb — PlainWeb | Repository navigation | plainprince/pwb: PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom compressed .pwb bundles](https://github.com/plainprince/pwb)
+
+
+
 * [ | SEARCH SMUGGLING: HOW YOUR AI RIGS ITS RESEARCH TO PROVE ITS POINT | The experiment | Search Smuggling: How Your AI Rigs Its Research to Prove Its Point | Dan Shapiro's Blog](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
 
 
