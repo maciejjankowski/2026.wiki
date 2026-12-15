@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | SEARCH SMUGGLING: HOW YOUR AI RIGS ITS RESEARCH TO PROVE ITS POINT | The experiment | Search Smuggling: How Your AI Rigs Its Research to Prove Its Point | Dan Shapiro's Blog](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
+
+
+
 * [ |  |  | Ask HN: What are your favorite niche books? | Hacker News](https://news.ycombinator.com/item?id=50865757)
 
 * [ | CircuitPlan | Repository navigation | boraiks/circuitplan.com: Snap your schematic. Build it on a breadboard, step by step.](https://github.com/boraiks/circuitplan.com)
