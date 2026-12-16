@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | This $799-a-month water heater uses two RTX 4090s to heat your shower and run AI workloads | Superheat says renting out the GPUs could bring the monthly cost down to $199 | This $799-a-month water heater uses two RTX 4090s to heat your shower and run AI workloads - TechSpot](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
 
 
 * [ |  | Repository navigation | Gradiated/grad: Open-source post-training stack for developers. Train, evaluate and ship task-specific models.](https://github.com/gradiated/grad)
