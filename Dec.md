@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | HACKADAY | 38 THOUGHTS ON “THE ESP32, AN SDR IN ITSELF” | The ESP32, An SDR In Itself | Hackaday](https://hackaday.com/2026/10/03/the-esp32-an-sdr-in-itself/)
+
 * [ | This $799-a-month water heater uses two RTX 4090s to heat your shower and run AI workloads | Superheat says renting out the GPUs could bring the monthly cost down to $199 | This $799-a-month water heater uses two RTX 4090s to heat your shower and run AI workloads - TechSpot](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
 
 
