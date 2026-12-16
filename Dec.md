@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Repository navigation | Gradiated/grad: Open-source post-training stack for developers. Train, evaluate and ship task-specific models.](https://github.com/gradiated/grad)
+
+
+
 * [ | pwb — PlainWeb | Repository navigation | plainprince/pwb: PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom compressed .pwb bundles](https://github.com/plainprince/pwb)
 
 
