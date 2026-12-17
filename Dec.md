@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | Details | Raspberry Pi OLED/LCD HAT, Onboard 2inch IPS LCD Main Screen and Dual 0.96inch Blue OLED Secondary Screens, With 40PIN GPIO Header, Compatible With Raspberry Pi Series Boards | OLED/LCD HAT (A)](https://www.waveshare.com/product/displays/oled/oled-3/oled-lcd-hat-a.htm)
+
+
+
 * [ | Głośnik 5W 8Ω - 100x45x21mm - 2szt. - Waveshare 14595 | Głośnik 5 W 8 Ω - 100 x 45 x 21 mm - 2 szt. - Waveshare 14595 | Głośnik 5W 8Ω - 100x45x21mm - 2szt. - Waveshare 14595 - Sklep Botland](https://botland.com.pl/glosniki-analogowe/16399-glosnik-5w-8-100x45x21mm-2szt-waveshare-14595-5904422378158.html)
 
 
