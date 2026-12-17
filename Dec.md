@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Upgrading a $50 Amazon Hotplate With an ESP32, a Color Screen and Reflow Profiles | Supplies | Upgrading a $50 Amazon Hotplate With an ESP32, a Color Screen and Reflow Profiles : 9 Steps (with Pictures) - Instructables](https://www.instructables.com/Upgrading-a-50-Amazon-Hotplate-With-an-ESP32-a-Col)
+
+
+
 * [ |  | Details | Raspberry Pi OLED/LCD HAT, Onboard 2inch IPS LCD Main Screen and Dual 0.96inch Blue OLED Secondary Screens, With 40PIN GPIO Header, Compatible With Raspberry Pi Series Boards | OLED/LCD HAT (A)](https://www.waveshare.com/product/displays/oled/oled-3/oled-lcd-hat-a.htm)
 
 
