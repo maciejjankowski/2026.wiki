@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Głośnik 5W 8Ω - 100x45x21mm - 2szt. - Waveshare 14595 | Głośnik 5 W 8 Ω - 100 x 45 x 21 mm - 2 szt. - Waveshare 14595 | Głośnik 5W 8Ω - 100x45x21mm - 2szt. - Waveshare 14595 - Sklep Botland](https://botland.com.pl/glosniki-analogowe/16399-glosnik-5w-8-100x45x21mm-2szt-waveshare-14595-5904422378158.html)
+
+
+
 * [ | HACKADAY | 38 THOUGHTS ON “THE ESP32, AN SDR IN ITSELF” | The ESP32, An SDR In Itself | Hackaday](https://hackaday.com/2026/10/03/the-esp32-an-sdr-in-itself/)
 
 * [ | This $799-a-month water heater uses two RTX 4090s to heat your shower and run AI workloads | Superheat says renting out the GPUs could bring the monthly cost down to $199 | This $799-a-month water heater uses two RTX 4090s to heat your shower and run AI workloads - TechSpot](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
