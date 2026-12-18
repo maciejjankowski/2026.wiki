@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | The table is set. |  | The Wisdom Table — Ask a question, hear history's wisest voices](https://wisdomtable.ai/)
 
 
 * [ | Upgrading a $50 Amazon Hotplate With an ESP32, a Color Screen and Reflow Profiles | Supplies | Upgrading a $50 Amazon Hotplate With an ESP32, a Color Screen and Reflow Profiles : 9 Steps (with Pictures) - Instructables](https://www.instructables.com/Upgrading-a-50-Amazon-Hotplate-With-an-ESP32-a-Col)
