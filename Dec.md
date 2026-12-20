@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | AI Undermines Decades of Research on Effective Problem Solving | On this page | AI Undermines Decades of Research on Effective Problem Solving – fast.ai](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 * [ | Lisperati 1000 DIY Build Instructions | Repository navigation | drcode/lisperati-1000-diy: DIY Instructions for Building a Lisperati1000 Computer](https://github.com/drcode/lisperati-1000-diy)
 * [ | Self-hosted photo and
 video management solution | Support Immich | Immich](https://immich.app/)
