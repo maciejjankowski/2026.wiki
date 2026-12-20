@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality | Junie | Qwen4-35B-A3B on a 12 GB GPU with full coding quality](https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/)
 * [ | Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks | How AI-powered attacks work | Manifold Open-Sources Chicane to Slow AI-Powered Attacks | Manifold](https://www.manifold.security/blog/chicane-open-source-web-decoy)
 * [ | Precision Clock XL |  | Precision Clock XL - mitxela.com](https://mitxela.com/projects/precision_clock_xl)
 * [ |  | Flipping 450 pixels with 9 solenoids and precision timing - open source mechanical display (ESP32) | (9) Flipping 450 pixels with 9 solenoids and precision timing - open source mechanical display (ESP32) - YouTube](https://www.youtube.com/watch?v=t78lDbjub_c)
