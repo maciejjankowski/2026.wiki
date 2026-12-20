@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Goals don’t work | Why | Goals don’t work | The Freight Train](https://adam.ci/train/goals-do-not-work/)
 * [ | Visualizing code helps a lot | Inspecting commits | Robi Möller](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 * [ | AI Undermines Decades of Research on Effective Problem Solving | On this page | AI Undermines Decades of Research on Effective Problem Solving – fast.ai](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 * [ | Lisperati 1000 DIY Build Instructions | Repository navigation | drcode/lisperati-1000-diy: DIY Instructions for Building a Lisperati1000 Computer](https://github.com/drcode/lisperati-1000-diy)
