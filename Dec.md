@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Simon Willison’s Weblog | Code-driven AI illustrations are more useful than images from dedicated image models | Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
 * [ | Goals don’t work | Why | Goals don’t work | The Freight Train](https://adam.ci/train/goals-do-not-work/)
 * [ | Visualizing code helps a lot | Inspecting commits | Robi Möller](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
 * [ | AI Undermines Decades of Research on Effective Problem Solving | On this page | AI Undermines Decades of Research on Effective Problem Solving – fast.ai](https://www.fast.ai/posts/2026-12-09-problem-finding/)
