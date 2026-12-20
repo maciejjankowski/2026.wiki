@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks | How AI-powered attacks work | Manifold Open-Sources Chicane to Slow AI-Powered Attacks | Manifold](https://www.manifold.security/blog/chicane-open-source-web-decoy)
 * [ | Precision Clock XL |  | Precision Clock XL - mitxela.com](https://mitxela.com/projects/precision_clock_xl)
 * [ |  | Flipping 450 pixels with 9 solenoids and precision timing - open source mechanical display (ESP32) | (9) Flipping 450 pixels with 9 solenoids and precision timing - open source mechanical display (ESP32) - YouTube](https://www.youtube.com/watch?v=t78lDbjub_c)
 * [ | DeepSeek V4.1 Flash | Pricing USD per million tokens | DeepSeek V4.1 Flash uncensored (abliterated) API pricing: $0.0938 input / $0.375 output per million tokens — Compute Cheap](https://compute.cheap/models/deepseek-v4-1-flash)
