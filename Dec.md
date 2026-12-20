@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | DeepSeek V4.1 Flash | Pricing USD per million tokens | DeepSeek V4.1 Flash uncensored (abliterated) API pricing: $0.0938 input / $0.375 output per million tokens — Compute Cheap](https://compute.cheap/models/deepseek-v4-1-flash)
 * [ | 0prompt | Repository navigation | maciejjankowski/0prompt](https://github.com/maciejjankowski/0prompt)
 * [ | AI Undermines Decades of Research on Effective Problem Solving | On this page | AI Undermines Decades of Research on Effective Problem Solving – fast.ai](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 * [ | The table is set. |  | The Wisdom Table — Ask a question, hear history's wisest voices](https://wisdomtable.ai/)
