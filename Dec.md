@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Lisperati 1000 DIY Build Instructions | Repository navigation | drcode/lisperati-1000-diy: DIY Instructions for Building a Lisperati1000 Computer](https://github.com/drcode/lisperati-1000-diy)
 * [ | Self-hosted photo and
 video management solution | Support Immich | Immich](https://immich.app/)
 * [ | Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality | Junie | Qwen4-35B-A3B on a 12 GB GPU with full coding quality](https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/)
