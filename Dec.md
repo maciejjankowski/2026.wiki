@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth | The Drive 🤝 your inbox. Every weekday | Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
 * [ |  |  | Show HN: A web browser for going down rabbit holes | Hacker News](https://news.ycombinator.com/item?id=50975131)
 * [ | Canvas browser
 Canvas browser | Your canvas, your internet
