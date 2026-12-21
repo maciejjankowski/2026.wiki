@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | Uitgelicht | Marktplaats - De plek om nieuwe en tweedehands spullen te kopen en verkopen](https://www.marktplaats.nl/)
 * [ |  | An FSK radio on a tiny open-source chip | FSK Radio Explainer](https://zerotoasiccourse.com/fsk-radio/#step=0)
 * [ | Simon Willison’s Weblog | Code-driven AI illustrations are more useful than images from dedicated image models | Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
 * [ | Goals don’t work | Why | Goals don’t work | The Freight Train](https://adam.ci/train/goals-do-not-work/)
