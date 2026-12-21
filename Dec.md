@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  |  | Show HN: A web browser for going down rabbit holes | Hacker News](https://news.ycombinator.com/item?id=50975131)
 * [ | Canvas browser
 Canvas browser | Your canvas, your internet
 Your canvas, your internet | Canvas browser](https://canvasbrowser.io/)
